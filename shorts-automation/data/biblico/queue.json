@@ -297,5 +297,43 @@
       "brollClips": 6,
       "cortes": 10
     }
+  },
+  {
+    "id": "sh_mx264vveg2m2",
+    "status": "draft",
+    "createdAt": "2026-11-29T18:24:25.178Z",
+    "theme": "A provação de Jó",
+    "title": "Jó: a escolha entre o desespero e a fé",
+    "hook": "Imagine perder tudo num piscar de olhos e ainda ter que decidir o que fazer.",
+    "script": "Jó era um homem rico, respeitado, com família grande. Num dia, tudo desmoronou: incêndios consumiram seus bens, seus filhos morreram, e uma doença cobriu sua pele de feridas. Seus amigos apareceram, mas só criticaram. O que Jó poderia fazer? Ceder ao ódio e amaldiçoar seu destino, ou permanecer calmo, apesar da dor? Ele decidiu não falar mal de Deus, embora sentisse raiva. Essa escolha custou-lhe noites de sofrimento, mas manteve sua integridade intacta até o fim.",
+    "cta": "Curioso sobre como decisões difíceis moldam histórias antigas? Inscreva‑se para mais relatos que revelam o lado humano da Bíblia.",
+    "visual": [
+      "desert ruins wind",
+      "ash ground burnt",
+      "storm clouds dramatic",
+      "sunrise desert horizon"
+    ],
+    "tags": [
+      "Bíblia",
+      "Jó",
+      "Provocação",
+      "Fé",
+      "História"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "biblia:jo-provacao",
+    "rationale": "História de Jó ilustra claramente uma decisão impossível entre o desespero e a fé, atendendo ao formato solicitado.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 32,
+      "previewFile": "data/biblico/previews/sh_mx264vveg2m2.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 8
+    }
   }
 ]
