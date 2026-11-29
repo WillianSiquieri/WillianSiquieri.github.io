@@ -89,6 +89,16 @@ function mergeStatic(group) {
   return out;
 }
 
+// Tenta de novo (0,5 s, 1,5 s, 3 s) quando um download falha.
+async function fetchRetry(get, waits = [500, 1500, 3000]) {
+  for (let k = 0; ; k++) {
+    try { return await get(); } catch (e) {
+      if (k >= waits.length) throw e;
+      await new Promise(r => setTimeout(r, waits[k]));
+    }
+  }
+}
+
 export class World3D {
   static supported() {
     try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (_) { return false; }
@@ -145,8 +155,10 @@ export class World3D {
     let done = 0;
     const tick = () => onProgress(++done / total);
     const texLoader = new THREE.TextureLoader();
+    // Até 3 novas tentativas por arquivo: o servidor do portal pode recusar alguns dos muitos
+    // pedidos feitos de uma vez no início, e um modelo que falha deixava a casa sem visual.
     await Promise.all([
-      ...files.map(f => loader.loadAsync(`assets/models/${f}.glb`).then(g => {
+      ...files.map(f => fetchRetry(() => loader.loadAsync(`assets/models/${f}.glb`)).then(g => {
         g.scene.traverse(o => {
           if (!o.isMesh) return;
           o.castShadow = true; o.receiveShadow = true;
@@ -165,7 +177,7 @@ export class World3D {
         });
         this.models.set(f, g.scene); tick();
       }).catch(e => { console.warn('[3d] modelo', f, e && e.message); tick(); })),
-      ...texFiles.map(f => texLoader.loadAsync(`assets/models/${f}.png`).then(t => {
+      ...texFiles.map(f => fetchRetry(() => texLoader.loadAsync(`assets/models/${f}.png`)).then(t => {
         t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; this.texVariants.set(f, shared(t)); tick();
       }).catch(() => tick())),
     ]);
