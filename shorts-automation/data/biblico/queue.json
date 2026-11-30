@@ -335,5 +335,37 @@
       "brollClips": 6,
       "cortes": 8
     }
+  },
+  {
+    "id": "sh_mx3vez2mbe3q",
+    "status": "draft",
+    "createdAt": "2026-11-30T22:59:52.462Z",
+    "theme": "O Filho Pródigo",
+    "title": "O retorno inesperado do filho pródigo",
+    "hook": "Ele chegou cansado, com as mãos vazias e o coração apertado.",
+    "script": "Todos lembram o fim: o pai abraça o filho que volta, e a festa começa. Mas antes disso, o jovem pediu a parte da herança, saiu da casa com sonhos de liberdade. Gastou tudo em festas, jogos, companhias duvidosas. Quando o dinheiro acabou, a fome bateu e ele teve que trabalhar para um fazendeiro que o alimentava. Sem nada, lembrou da mesa de seu pai, onde ainda havia comida, ainda que fosse a do servo. Decidiu voltar, esperando ao menos um emprego, mas encontrou perdão e celebração. A história mostra que, mesmo após escolhas ruins, há espaço para reconciliação, embora a vergonha ainda pese nos ombros.",
+    "cta": "Quer mais histórias que revelam o lado humano da Bíblia? Inscreva-se e acompanhe os próximos relatos.",
+    "visual": [
+      "road home sunset",
+      "pig farm mud",
+      "father embrace silhouette",
+      "celebration table feast"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "biblia:filho-prodigo",
+    "rationale": "Escolhi o filho pródigo porque permite iniciar pelo desfecho conhecido (o abraço e a festa) e recuar ao ponto de partida, atendendo ao formato “começa pelo fim” e mantendo o foco narrativo sem pregação.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 48,
+      "previewFile": "data/biblico/previews/sh_mx3vez2mbe3q.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 10
+    }
   }
 ]
