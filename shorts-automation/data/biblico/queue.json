@@ -367,5 +367,36 @@
       "brollClips": 6,
       "cortes": 10
     }
+  },
+  {
+    "id": "sh_mx5svk1n4e39",
+    "status": "draft",
+    "createdAt": "2026-12-02T07:24:19.643Z",
+    "theme": "A multiplicação dos pães",
+    "title": "Quando cinco pães alimentaram milhares",
+    "hook": "Já imaginou transformar um lanche simples em um banquete para cinco mil?",
+    "script": "É o primeiro século, na região da Galileia. As cidades eram pequenas, a gente vivia à mercê das colheitas e das caravanas que passavam. As estradas eram poeirentas, e a maioria das famílias mal tinha o que colocar na mesa. Um dia, Jesus chegou a um lugar isolado, onde uma multidão faminta o seguia, curiosa com seus ensinamentos. Entre a gente, estava um jovem que carregava apenas cinco pães de cevada e dois peixinhos, o que ele tinha para o próprio sustento. Ele se aproximou, ofereceu o que tinha, e Jesus pediu que distribuísse entre todos. Miraculosamente, o alimento se multiplicou, e todos comeram até se farta‑rem. Quando a última pessoa terminou, ainda sobrou cesto cheio de sobras. Naquele instante, a escassez do cotidiano deu lugar a um momento de abundância inesperada, mostrando como uma ação simples pode mudar tudo. O episódio ficou marcado como um dos maiores sinais de que algo maior estava em ação naquela terra.",
+    "cta": "",
+    "visual": [
+      "bread loaves rustic",
+      "fish basket market",
+      "crowd hillside gathering",
+      "sea of galilee shore"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "biblia:multiplicacao-paes",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 55,
+      "previewFile": "data/biblico/previews/sh_mx5svk1n4e39.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 10
+    }
   }
 ]
