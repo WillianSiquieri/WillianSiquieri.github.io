@@ -2123,5 +2123,140 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-01T14:04:58.155Z"
+  },
+  {
+    "id": "sh_mx5yau6na3xs",
+    "status": "published",
+    "createdAt": "2026-12-02T09:56:10.703Z",
+    "theme": "Chips da Nvidia desviados para a China",
+    "title": "Mito ou realidade: chips da Nvidia chegam à China?",
+    "hook": "Todo mundo acha que a Nvidia só produz para o mercado ocidental.",
+    "script": "Na verdade, o fundador da empresa chinesa Huang afirmou que lotes de chips da Nvidia foram desviados para a China. Essa denúncia quebra a narrativa de que a Nvidia controla rigorosamente sua cadeia. A confusão vem porque a maioria dos chips é vendida nos EUA, mas a China tem acordos de fabricação indireta. Agora, investidores de tecnologia precisam rever o risco geopolítico dos componentes. Fique de olho nos relatórios de exportação e ajuste sua exposição se precisar.",
+    "cta": "Quer entender como a geopolítica afeta seus investimentos? Se inscreva no canal e receba análises rápidas todos os dias.",
+    "tags": [
+      "tecnologia",
+      "mercado",
+      "geopolítica",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "Nvidia",
+      "chips",
+      "China",
+      "geopolítica",
+      "tecnologia"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/mundo/huang-afirma-que-chips-da-nvidia-foram-desviados-para-a-china/",
+    "rationale": "Formato mito vs realidade, tema atual e de alto interesse, conecta tecnologia e risco para o bolso.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_mx5yau6na3xs.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 7
+    },
+    "youtubeId": "UIw0Rv6321o",
+    "previewUrl": "https://youtube.com/shorts/UIw0Rv6321o",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-02T09:56:10.703Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mx5ybf1z325u",
+    "status": "published",
+    "createdAt": "2026-12-02T09:56:10.703Z",
+    "theme": "Como escolher ETF de renda fixa, ações ou global",
+    "title": "Escolher o ETF certo para sua carteira",
+    "hook": "Antes, a gente só pensava em fundo de renda fixa.",
+    "script": "Até pouco tempo, a maioria dos investidores brasileiros mantinha só fundos de renda fixa por segurança. Hoje, o mercado oferece ETFs de ações e globais, que trazem diversificação e menor custo. A mudança aconteceu porque as corretoras ampliaram o acesso a bolsas internacionais e o volume negociado disparou. Agora, quem quer balancear risco e retorno tem mais opções. O próximo marco: a abertura da bolsa de Lisboa para investidores domésticos, prevista para março próximo.",
+    "cta": "Se quer montar uma carteira mais diversificada, se inscreva no canal e acompanhe dicas práticas de investimento.",
+    "tags": [
+      "investimento",
+      "ETF",
+      "carteira",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [
+      "ETF",
+      "renda fixa",
+      "ações",
+      "global",
+      "diversificação"
+    ],
+    "sourceLink": "https://www.seudinheiro.com/2026/bolsa-dolar/etf-de-renda-fixa-de-acoes-ou-global-como-escolher-os-fundos-de-indice-que-devem-compor-sua-carteira-mlim/",
+    "rationale": "Formato antes e depois, esclarece escolha de ETF, tema relevante para investidores individuais.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/previews/sh_mx5ybf1z325u.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 7
+    },
+    "youtubeId": "yykrrY_GELU",
+    "previewUrl": "https://youtube.com/shorts/yykrrY_GELU",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-02T09:56:10.703Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mx5yc39039k",
+    "status": "published",
+    "createdAt": "2026-12-02T09:56:10.703Z",
+    "theme": "Criptomoedas com potencial de alta em dezembro",
+    "title": "Quem ganha e quem perde com as criptos que podem disparar",
+    "hook": "Sete cripto estão prontas para decolar em dezembro.",
+    "script": "Analistas apontam sete moedas que podem disparar no último mês do ano. Quem sai ganhando são os investidores de risco que já tinham posição nessas cripto ou que entram cedo, aproveitando a alta de volatilidade. Quem perde são quem ainda mantém só Bitcoin, já que ele pode ficar estagnado ou recuar enquanto as altcoins sobem. Também perdem quem não diversifica e deixa todo o capital em moedas de baixa liquidez. Em qual lado você está?",
+    "cta": "Curte ficar por dentro das oportunidades no cripto? Se inscreva no canal e receba análises diárias sem enrolação.",
+    "tags": [
+      "cripto",
+      "investimento",
+      "altcoins",
+      "mercado"
+    ],
+    "captionKeywords": [
+      "criptomoedas",
+      "dezembro",
+      "alta",
+      "investimento",
+      "altcoins"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/7-criptomoedas-que-podem-disparar-em-dezembro/",
+    "rationale": "Formato quem ganha e quem perde, aborda cripto de forma direta, evita monótono ao incluir pergunta final.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 38,
+      "previewFile": "data/previews/sh_mx5yc39039k.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "brollClips": 6,
+      "cortes": 8
+    },
+    "youtubeId": "_8C_jOaYKHA",
+    "previewUrl": "https://youtube.com/shorts/_8C_jOaYKHA",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-02T09:56:10.703Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
