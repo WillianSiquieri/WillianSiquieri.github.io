@@ -398,5 +398,37 @@
       "brollClips": 6,
       "cortes": 10
     }
+  },
+  {
+    "id": "sh_mx9bnnk92dad",
+    "status": "draft",
+    "createdAt": "2026-12-04T18:33:22.185Z",
+    "theme": "Os Dez Mandamentos",
+    "title": "Moisés",
+    "hook": "Imagine ter que escolher entre a sua vida tranquila e o destino de um povo inteiro.",
+    "script": "Moisés vivia como príncipe no Egito, rodeado de conforto e poder. Um dia, ao fugir por causa de um homicídio, ele se encontrou como pastor no deserto, cuidando das ovelhas de Jetro. Lá, uma sarça ardente apareceu, mas não se consumia. Deus falou, pedindo que Moisés voltasse ao Egito para libertar os israelitas da escravidão. Era a escolha entre permanecer na segurança de um palácio ou enfrentar o faraó, arriscar a própria vida e liderar milhares. Moisés aceitou, e a jornada começou, mas o custo foi a perda de sua identidade real e a constante batalha contra o medo e a dúvida.",
+    "cta": "Curioso sobre outras decisões que mudaram a história? Inscreva-se no canal e receba mais narrativas como esta todos os dias.",
+    "visual": [
+      "mountain summit clouds",
+      "stone tablets carved",
+      "thunderstorm lightning mountain",
+      "desert camp tents"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "biblia:dez-mandamentos",
+    "rationale": "Escolhi o tema dos Dez Mandamentos porque permite mostrar a decisão crucial de Moisés, alinhada ao formato 'a decisão impossível', atendendo ao pedido de narrativa adulta sem pregação.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 45,
+      "previewFile": "data/biblico/previews/sh_mx9bnnk92dad.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 10
+    }
   }
 ]
