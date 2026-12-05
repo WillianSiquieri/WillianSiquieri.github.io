@@ -430,5 +430,37 @@
       "brollClips": 6,
       "cortes": 10
     }
+  },
+  {
+    "id": "sh_mxar0rcrkcr0",
+    "status": "draft",
+    "createdAt": "2026-12-05T18:31:14.043Z",
+    "theme": "A Ressurreição",
+    "title": "A pedra rolou: o mistério da tumba vazia",
+    "hook": "A pedra foi encontrada fora do túmulo, e o sepulcro estava vazio.",
+    "script": "Os guardas ainda discutiam quem tinha movido a pedra quando Maria Madalena chegou, ofegante, e gritou que o corpo havia desaparecido. Pedro, ainda incrédulo, correu para ver com os próprios olhos. Dentro, nada: lençóis dobrados, o túmulo aberto. A notícia se espalhou rapidamente; alguns acharam que era um roubo, outros que era um sinal. Nos dias que se seguiram, os discípulos começaram a falar de encontros inesperados, mudando completamente a direção do movimento que eles lideravam.",
+    "cta": "Se curte descobrir o que esses fatos antigos ainda podem revelar, se inscreve no canal e acompanha as histórias que mexem com a gente.",
+    "visual": [
+      "stone tomb entrance",
+      "sunrise rays through clouds",
+      "empty cave light",
+      "olive garden morning"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "biblia:ressurreicao",
+    "rationale": "Escolhi a ressurreição porque permite iniciar pelo ponto mais impactante – a pedra fora do lugar – e depois recuar para mostrar a sequência de eventos, atendendo ao formato \"começa pelo fim\".",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 48,
+      "previewFile": "data/biblico/previews/sh_mxar0rcrkcr0.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "brollClips": 6,
+      "cortes": 10
+    }
   }
 ]
