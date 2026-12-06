@@ -462,5 +462,37 @@
       "brollClips": 6,
       "cortes": 10
     }
+  },
+  {
+    "id": "sh_mxc673n18nsl",
+    "status": "draft",
+    "createdAt": "2026-12-06T18:23:50.317Z",
+    "theme": "O nascimento de Jesus",
+    "title": "O pastor que viu a luz na noite de Belém",
+    "hook": "Ele nunca esperou ser o primeiro a entrar na manjedoura.",
+    "script": "Era noite fria em Belém. Os pastores cuidavam das ovelhas, cansados, mas atentos ao silêncio. De repente, o céu se abriu e uma luz inesperada brilhou sobre o campo. Um anjo apareceu, falando de um bebê recém-nascido num estábulo. O medo deu lugar à curiosidade; eles deixaram as ovelhas e seguiram o brilho. Chegaram ao estábulo, encontraram o menino enrolado em panos, rodeado por Maria e José. Enquanto os magos ainda não sabiam, aquele pastor viu o que poucos perceberiam: a simplicidade de um nascimento que mudaria gerações.",
+    "cta": "Se histórias como essa te intrigam, inscreva‑se no canal e descubra outros relatos que o tempo quase esqueceu.",
+    "visual": [
+      "stable barn night",
+      "star bright night sky",
+      "shepherd sheep night",
+      "bethlehem old town"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "biblia:natividade",
+    "rationale": "Escolhi o nascimento de Jesus e foquei no ponto de vista de um pastor, personagem secundário, cumprindo o formato \"o personagem esquecido\" e mantendo narrativa curta e direta.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/biblico/previews/sh_mxc673n18nsl.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 9
+    }
   }
 ]
