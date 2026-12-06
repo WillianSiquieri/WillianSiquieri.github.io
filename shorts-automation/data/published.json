@@ -2637,5 +2637,143 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-06T15:10:43.461Z"
+  },
+  {
+    "id": "sh_mxc93r05if28",
+    "status": "published",
+    "createdAt": "2026-12-06T19:45:12.821Z",
+    "theme": "Volatilidade das ações de IA e opções de longo prazo",
+    "title": "Ações de IA: mais de 30% de queda em um mês",
+    "hook": "Trinta por cento de queda em poucas semanas!",
+    "script": "Fundos de investimento viram as ações de inteligência artificial despencarem mais de trinta por cento nos últimos 30 dias. Para se proteger, eles estão comprando opções que vencem em 2027, buscando blindar a carteira contra mais oscilações. Na prática, isso significa que o risco de perda para o investidor comum pode ficar maior, porque os fundos passam a repassar custos de proteção. O efeito é mais volatilidade no preço das ações que você acompanha.",
+    "cta": "Quer entender como essas estratégias afetam seu bolso? Inscreva‑se no canal e receba análises curtas todos os dias.",
+    "tags": [
+      "inteligência artificial",
+      "mercado de ações",
+      "opções",
+      "investimento",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [
+      "IA",
+      "ações",
+      "volatilidade",
+      "opções",
+      "fundos"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
+    "rationale": "Número impactante de queda atrai atenção; explica proteção de longo prazo sem sensacionalismo, tema ainda não usado nos outros shorts.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxc93r05if28.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "nkWioT-YejE",
+    "previewUrl": "https://youtube.com/shorts/nkWioT-YejE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-06T19:45:12.821Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxc94b6d4bmd",
+    "status": "published",
+    "createdAt": "2026-12-06T19:45:12.821Z",
+    "theme": "Recuperação do Bitcoin após queda",
+    "title": "Por que o Bitcoin subiu 7% hoje?",
+    "hook": "Por que o Bitcoin disparou sete por cento?",
+    "script": "Ele voltou a subir depois de perder cerca de quinze por cento na semana passada. A alta vem de compradores que acreditam que a correção acabou e que o próximo suporte está firme. Além disso, notícias de que grandes exchanges não sofreram ataques aumentam a confiança. Em resumo, o preço está se estabilizando, mas ainda pode oscilar bastante.",
+    "cta": "Curte acompanhar o movimento das criptos? Inscreva‑se para receber as principais novidades diariamente.",
+    "tags": [
+      "bitcoin",
+      "criptomoeda",
+      "mercado financeiro",
+      "investimento",
+      "finanças digitais"
+    ],
+    "captionKeywords": [
+      "Bitcoin",
+      "criptomoedas",
+      "alta",
+      "recuperação",
+      "mercado"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/bitcoin-btc-tenta-recuperar-as-perdas-recentes-e-sobe-7-veja-o-que-mexe-com-as-criptomoedas-hoje-5-lils/",
+    "rationale": "Formato de pergunta e resposta direta, tema de cripto com alta recente, evita repetições e traz explicação prática.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 24,
+      "previewFile": "data/previews/sh_mxc94b6d4bmd.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "WbqGDQyygmk",
+    "previewUrl": "https://youtube.com/shorts/WbqGDQyygmk",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-06T19:45:12.821Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxc94sc8gm52",
+    "status": "published",
+    "createdAt": "2026-12-06T19:45:12.821Z",
+    "theme": "Declaração de Trump sobre juros vs expectativa do mercado",
+    "title": "Mito: corte de juros resolve tudo",
+    "hook": "Todo mundo acha que cortar juros salva a economia.",
+    "script": "A crença de que juros mais baixos sempre impulsionam crescimento não corresponde à realidade atual. O ex‑presidente Trump pediu um corte gigante, mas o mercado espera que o Fed aumente a taxa na quarta‑feira, justamente para conter a inflação. A confusão vem de períodos passados, quando a redução de juros estimulou o consumo. Hoje, com preços ainda altos, juros baixos podem gerar mais pressões inflacionárias. O que fazer? Fique atento à decisão do Fed e ajuste sua carteira para proteger contra possíveis alta de juros.",
+    "cta": "Quer saber como a política de juros afeta seu dinheiro? Inscreva‑se e acompanhe nossas análises econômicas diárias.",
+    "tags": [
+      "política monetária",
+      "Fed",
+      "taxa de juros",
+      "economia",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "juros",
+      "Fed",
+      "Trump",
+      "corte de juros",
+      "inflação"
+    ],
+    "sourceLink": "https://exame.com/invest/mercados/trump-pede-corte-gigante-de-juros-mas-mercado-espera-alta-do-fed-na-quarta/",
+    "rationale": "Desmistifica ideia comum, usando formato mito vs realidade, traz contexto atual e orienta o público sobre monitorar decisões do Fed.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 45,
+      "previewFile": "data/previews/sh_mxc94sc8gm52.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "brollClips": 6,
+      "cortes": 9
+    },
+    "youtubeId": "rDexKfUC1eY",
+    "previewUrl": "https://youtube.com/shorts/rDexKfUC1eY",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-06T19:45:12.821Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
