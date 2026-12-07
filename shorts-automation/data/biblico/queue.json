@@ -494,5 +494,37 @@
       "brollClips": 6,
       "cortes": 9
     }
+  },
+  {
+    "id": "sh_mxdwhvtvca2u",
+    "status": "draft",
+    "createdAt": "2026-12-07T23:27:49.603Z",
+    "theme": "A Criação",
+    "title": "A Criação em sete dias: o cenário do início",
+    "hook": "Imagine um mundo totalemente vazio, sem nada além da escuridão.",
+    "script": "No princípio, nada existia além de um caos escuro e silencioso. Não havia céu, terra ou água, só um vazio imenso. O que comandava tudo era uma força que ainda não tinha revelado seu nome. De repente, a primeira palavra rompeu o silêncio: \"Haja luz\". A luz surgiu, separando o brilho da escuridão, e o primeiro contraste nasceu. No segundo dia, o céu foi formado, como um véu entre as águas superiores e inferiores. No terceiro, as águas se juntaram, revelando a terra seca. Cada passo criava ordem onde antes havia apenas confusão, preparando o palco para tudo que viria depois.",
+    "cta": "Quer descobrir como esses primeiros atos moldaram a história? Inscreva‑se no canal e acompanhe mais relatos como este.",
+    "visual": [
+      "starry night sky galaxy",
+      "ocean waves aerial",
+      "forest sunrise light",
+      "desert dunes sunrise"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "biblia:criacao",
+    "rationale": "Short 1 – contexto que explica tudo, apresentando o cenário caótico antes da criação e descrevendo os primeiros dias, conforme solicitado.",
+    "aiProvider": "groq",
+    "video": {
+      "rendered": true,
+      "durationSec": 49,
+      "previewFile": "data/biblico/previews/sh_mxdwhvtvca2u.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 10
+    }
   }
 ]
