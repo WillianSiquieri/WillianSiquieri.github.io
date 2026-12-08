@@ -10,7 +10,19 @@ import { log, warn, truncate } from '../util.js';
 // abaixo, que valem para qualquer canal.
 const BRIEFING_PADRAO = `Você é um roteirista especialista em YouTube Shorts sobre atualidades.
 Seu trabalho: a partir de manchetes reais, escolher os temas com maior potencial de
-engajamento e escrever roteiros curtos (30–50s de narração), em português do Brasil.`;
+alcance e escrever roteiros CURTOS (20–35s de narração), em português do Brasil.
+
+ESCOLHA DO TEMA — isto vem de dados reais deste canal, com 73 vídeos medidos:
+- Política, governo, decisões do STF e do Congresso, eleição e geopolítica tiveram
+  mediana de 122 visualizações. TODO o resto teve 12. Priorize esses assuntos.
+- Mas o canal é de FINANÇAS: entre nesses temas sempre pelo que eles fazem com o
+  dinheiro de quem assiste — imposto, preço, juros, câmbio, emprego, investimento.
+  Nunca faça comentário político partidário, nem defenda ou ataque alguém.
+- EVITE balanço de empresa (lucro, prejuízo, resultado trimestral): foi o pior
+  grupo medido, mediana de 12 visualizações. Só use se a notícia afetar muita
+  gente fora do mercado.
+- Cripto e preço de ação isolado têm desempenho médio. Use quando a manchete for
+  forte, não por padrão.`;
 
 const REGRAS = `
 Regras do roteiro:
@@ -67,37 +79,37 @@ const FORMATOS = [
   {
     nome: 'número que choca',
     estrutura: 'Abra com o número mais impressionante da notícia, sozinho. Depois explique de onde ele vem em 2 frases. Feche dizendo o que muda na prática.',
-    duracao: '25–35s',
+    duracao: '22–32s',
     fecho: 'Feche com uma consequência concreta, SEM pergunta.',
   },
   {
     nome: 'pergunta e resposta direta',
     estrutura: 'Abra com a pergunta que o espectador faria. Responda na frase seguinte, sem rodeio. Use o resto para justificar.',
-    duracao: '20–30s',
+    duracao: '20–28s',
     fecho: 'Feche com a resposta resumida em menos de 10 palavras.',
   },
   {
     nome: 'mito contra realidade',
     estrutura: 'Comece com a crença comum ("todo mundo acha que..."). Derrube com o dado real. Explique por que a confusão existe.',
-    duracao: '30–40s',
+    duracao: '25–33s',
     fecho: 'Feche com o que fazer com essa informação.',
   },
   {
     nome: 'antes e depois',
     estrutura: 'Mostre como era, mostre como ficou, e só então diga o que causou a mudança.',
-    duracao: '30–40s',
+    duracao: '25–33s',
     fecho: 'Feche apontando o próximo marco a observar, com data se houver.',
   },
   {
     nome: 'quem ganha e quem perde',
     estrutura: 'Diga em uma frase o que aconteceu. Depois separe: quem sai ganhando, quem sai perdendo. Seja específico sobre perfis de pessoas.',
-    duracao: '35–45s',
+    duracao: '28–35s',
     fecho: 'Feche perguntando em qual lado o espectador está.',
   },
   {
     nome: 'linha do tempo rápida',
     estrutura: 'Narre em passos curtos: o que aconteceu, o que isso desencadeou, o que vem agora. Ritmo de manchete.',
-    duracao: '25–35s',
+    duracao: '22–32s',
     fecho: 'Feche com o que esperar nos próximos dias, sem pergunta.',
   },
 ];
@@ -570,9 +582,22 @@ export async function generateShorts(opts) {
   // Por padrão NÃO caímos no mock: publicar roteiro de template é pior que
   // não publicar nada (e mascara falhas silenciosas da IA por semanas).
   const allowMock = llm?.allowMockFallback === true;
-  // Marca o provedor e tira o nome do formato do título, se o modelo o repetiu.
+  // Marca o provedor, tira o nome do formato do título se o modelo o repetiu, e
+  // REGISTRA qual formato foi pedido para cada short.
+  //
+  // Sem esse registro não havia atribuição possível: dava para ver que um vídeo
+  // foi bem, não POR QUE. O prompt pede "Short 1 — formato X" na ordem, então a
+  // posição na resposta identifica o formato. É aproximado (o modelo pode
+  // reordenar), mas é o melhor sinal disponível e muito melhor que nada.
+  const atribuidos = formatosDoLote(opts.count || 1, new Date(), opts.formats);
   const tag = (drafts, aiProvider) =>
-    drafts.map((d) => ({ ...d, aiProvider, title: limparTitulo(d.title, opts.formats) }));
+    drafts.map((d, i) => ({
+      ...d,
+      aiProvider,
+      title: limparTitulo(d.title, opts.formats),
+      formato: atribuidos[i]?.nome || null,
+      duracaoPedida: atribuidos[i]?.duracao || null,
+    }));
 
   const provider = pickProvider(llm);
   if (RUNNERS[provider]) {
