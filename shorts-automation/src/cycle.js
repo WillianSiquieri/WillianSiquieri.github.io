@@ -145,6 +145,9 @@ async function main() {
       sourceLink: origem?.link || d.sourceLink,
       rationale: d.rationale,
       aiProvider: d.aiProvider || 'desconhecido',
+      // Variáveis do experimento, para atribuir causa depois.
+      formato: d.formato || null,
+      duracaoPedida: d.duracaoPedida || null,
       video: { rendered: false },
     };
 
