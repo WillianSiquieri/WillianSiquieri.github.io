@@ -46,6 +46,16 @@ Regras do roteiro:
     usado, mas só quando ele for o assunto. Se der para dizer "a corretora" ou
     "a gestora" e seguir, prefira isso.
   · Escreva número e porcentagem como se fossem lidos em voz alta.
+- Em "destaques", liste até 3 números-chave do roteiro para aparecerem NA TELA.
+  "quando" é o trecho EXATO da narração que dispara o destaque, copiado palavra
+  por palavra do hook ou do script (o sistema procura esse trecho na fala; se
+  não achar, o destaque é descartado). "mostrar" é o texto curto exibido, com
+  DÍGITOS e bem enxuto. Exemplos:
+  · { "quando": "batendo sessenta mil dólares", "mostrar": "US$ 60 MIL" }
+  · { "quando": "caiu dois por cento", "mostrar": "▼ 2%" }
+  · { "quando": "prejuízo de cinquenta e dois milhões", "mostrar": "-R$ 52 mi" }
+  Use só número que importa de verdade. Roteiro sem número relevante devolve
+  lista vazia — melhor nada que poluir a tela.
 - O nome do formato é instrução INTERNA. Nunca escreva o nome dele no "title",
   no "hook" nem no "script" — título como "Linha do tempo rápida da alta do
   IPCA" ou "Dólar: mito ou realidade?" entrega o molde e soa artificial. O
@@ -163,6 +173,18 @@ function outputToolSchema(count) {
               captionKeywords: { type: 'array', items: { type: 'string' }, description: '4–8 termos p/ legenda em tela.' },
               tags: { type: 'array', items: { type: 'string' } },
               sourceLink: { type: 'string' },
+              destaques: {
+                type: 'array',
+                description: 'Até 3 números-chave para aparecer na tela. "quando" é o trecho EXATO da narração que dispara, "mostrar" é o texto curto exibido.',
+                items: {
+                  type: 'object',
+                  properties: {
+                    quando: { type: 'string', description: 'Trecho exato do hook ou script, copiado palavra por palavra.' },
+                    mostrar: { type: 'string', description: 'Texto curto na tela, com dígitos. Ex.: "US$ 60 MIL", "▼ 2%", "R$ 52,9 mi".' },
+                  },
+                  required: ['quando', 'mostrar'],
+                },
+              },
               cta: { type: 'string', description: 'Convite curto para se inscrever no canal, escrito com as palavras DESTE roteiro. Uma frase.' },
               rationale: { type: 'string', description: 'Por que esse tema tende a performar.' },
             },
@@ -388,7 +410,7 @@ async function groqComplete(model, opts, size, budget) {
   const sys =
     systemPrompt(opts) +
     `\n\nResponda APENAS com um objeto JSON no formato ` +
-    `{"shorts":[{"theme","title","hook","script","cta","captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
+    `{"shorts":[{"theme","title","hook","script","cta","destaques":[{"quando","mostrar"}],"captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
     `contendo exatamente ${count} itens.`;
   const user = buildUserPrompt(opts, size);
   const payload = {
