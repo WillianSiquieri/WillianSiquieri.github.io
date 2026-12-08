@@ -16,6 +16,7 @@
     "backgroundStyle": "auto",
     "brollSegmentSec": 5,
     "brollMaxClips": 6,
+    "brollFotoRate": 0.35,
     "categoryId": "25"
   },
   "tts": {

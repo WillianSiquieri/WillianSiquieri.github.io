@@ -130,20 +130,43 @@ export function segmentCount(durationSec, segmentSec = 5) {
  */
 export function brollRenderArgs({ clips, segments, durationSec, width, height, assPath, audioPath, outPath }) {
   const segLen = durationSec / segments;
+  const fps = 30;
   const inputs = [];
   const filters = [];
   for (let i = 0; i < segments; i++) {
     const clip = clips[i % clips.length];
+    // Aceita tanto string (compatibilidade) quanto { path, tipo }.
+    const caminho = typeof clip === 'string' ? clip : clip.path;
+    const ehFoto = typeof clip !== 'string' && clip.tipo === 'foto';
     const volta = Math.floor(i / clips.length); // 0 na 1ª passada, 1 na 2ª…
-    // -stream_loop/-t antes do -i: cada entrada já sai com a duração do segmento,
-    // repetindo sozinha se o clipe for mais curto. Dispensa ffprobe.
-    inputs.push('-stream_loop', '-1', '-t', segLen.toFixed(3), '-i', clip);
-    filters.push(
-      `[${i}:v]scale=${width}:${height}:force_original_aspect_ratio=increase,` +
-        `crop=${width}:${height},setsar=1,fps=30` +
-        (volta % 2 === 1 ? ',hflip' : '') +
-        `,setpts=PTS-STARTPTS[v${i}]`
-    );
+
+    if (ehFoto) {
+      // Foto parada num short é morte: entra com movimento lento de câmera
+      // (Ken Burns). A direção alterna entre segmentos, para não virar tique.
+      inputs.push('-loop', '1', '-framerate', String(fps), '-t', segLen.toFixed(3), '-i', caminho);
+      const frames = Math.max(2, Math.round(segLen * fps));
+      // Pré-escala maior que a saída: zoompan precisa de pixels de sobra.
+      const pre = `scale=${width * 2}:${height * 2}:force_original_aspect_ratio=increase,crop=${width * 2}:${height * 2}`;
+      const zoomIn = i % 2 === 0;
+      const z = zoomIn
+        ? `'min(1+0.0012*on,1.18)'`
+        : `'max(1.18-0.0012*on,1)'`;
+      filters.push(
+        `[${i}:v]${pre},zoompan=z=${z}:d=${frames}:` +
+          `x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=${width}x${height}:fps=${fps},` +
+          `setsar=1${volta % 2 === 1 ? ',hflip' : ''},setpts=PTS-STARTPTS[v${i}]`
+      );
+    } else {
+      // -stream_loop/-t antes do -i: cada entrada já sai com a duração do segmento,
+      // repetindo sozinha se o clipe for mais curto. Dispensa ffprobe.
+      inputs.push('-stream_loop', '-1', '-t', segLen.toFixed(3), '-i', caminho);
+      filters.push(
+        `[${i}:v]scale=${width}:${height}:force_original_aspect_ratio=increase,` +
+          `crop=${width}:${height},setsar=1,fps=${fps}` +
+          (volta % 2 === 1 ? ',hflip' : '') +
+          `,setpts=PTS-STARTPTS[v${i}]`
+      );
+    }
   }
   const refs = Array.from({ length: segments }, (_, i) => `[v${i}]`).join('');
   // Escurece (scrim) para a legenda saltar, e queima o .ass sobre a sequência.
@@ -158,7 +181,7 @@ export function brollRenderArgs({ clips, segments, durationSec, width, height, a
   if (audioPath) args.push('-i', audioPath);
   args.push('-filter_complex', filters.join(';'), '-map', '[vout]');
   if (audioPath) args.push('-map', `${segments}:a:0`);
-  args.push('-t', String(durationSec), '-r', '30', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'veryfast');
+  args.push('-t', String(durationSec), '-r', String(fps), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'veryfast');
   if (audioPath) args.push('-c:a', 'aac', '-b:a', '160k', '-shortest');
   args.push('-y', outPath);
   return args;
@@ -249,7 +272,9 @@ export async function assembleVideo(draft, { config, workDir, previewDir }) {
   const maxClips = config.video?.brollMaxClips || 6;
   let brollPaths = [];
   if (style === 'stock' || style === 'auto') {
-    brollPaths = await fetchBrollClips(draft, dir, Math.min(segments, maxClips), width, height);
+    brollPaths = await fetchBrollClips(draft, dir, Math.min(segments, maxClips), width, height, {
+      fotoRate: config.video?.brollFotoRate ?? 0.35,
+    });
   }
 
   let args;
