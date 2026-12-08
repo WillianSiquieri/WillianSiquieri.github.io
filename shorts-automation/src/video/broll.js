@@ -53,28 +53,79 @@ function pickQueries(draft) {
 }
 
 export function brollAvailable() {
-  return Boolean(process.env.PEXELS_API_KEY);
+  return Boolean(process.env.PEXELS_API_KEY || process.env.PIXABAY_API_KEY);
 }
 
-async function searchPexels(key, q) {
-  const url = `https://api.pexels.com/videos/search?query=${encodeURIComponent(q)}&orientation=portrait&size=medium&per_page=25`;
+// --- Provedores ------------------------------------------------------------
+//
+// Cada provedor devolve candidatos num formato comum:
+//   { id, tipo: 'video'|'foto', url, w, h, fonte }
+// Assim o round-robin e o download não precisam saber de quem veio.
+//
+// Fotos entram de propósito: os acervos têm MUITO mais foto que vídeo, e para
+// assunto específico (uma commodity, um prédio, uma multidão) a foto encaixa
+// melhor. Com movimento lento de câmera parece intencional, não improviso.
+
+async function pexelsVideos(key, q) {
+  const url = `https://api.pexels.com/videos/search?query=${encodeURIComponent(q)}&orientation=portrait&size=medium&per_page=20`;
   const res = await fetch(url, { headers: { Authorization: key }, signal: AbortSignal.timeout(20000) });
-  if (!res.ok) {
-    warn(`Pexels HTTP ${res.status} para "${q}"`);
-    return [];
-  }
+  if (!res.ok) { warn(`Pexels vídeo HTTP ${res.status} para "${q}"`); return []; }
   const data = await res.json();
-  return (data.videos || []).filter((v) => v.video_files?.length);
+  return (data.videos || [])
+    .filter((v) => v.video_files?.length)
+    .map((v) => {
+      const f =
+        v.video_files.filter((x) => (x.height || 0) >= (x.width || 0))
+          .sort((a, b) => Math.abs((a.height || 0) - 1920) - Math.abs((b.height || 0) - 1920))[0] || v.video_files[0];
+      return { id: `pxv-${v.id}`, tipo: 'video', url: f.link, w: f.width, h: f.height, fonte: 'pexels' };
+    });
 }
 
-// Escolhe o arquivo vertical com altura mais próxima do alvo.
-function bestFile(video, height) {
-  return (
-    video.video_files
-      .filter((f) => (f.height || 0) >= (f.width || 0))
-      .sort((a, b) => Math.abs((a.height || 0) - height) - Math.abs((b.height || 0) - height))[0] ||
-    video.video_files[0]
-  );
+// Mesma chave do vídeo: fotos do Pexels não exigem secret novo.
+async function pexelsFotos(key, q) {
+  const url = `https://api.pexels.com/v1/search?query=${encodeURIComponent(q)}&orientation=portrait&per_page=20`;
+  const res = await fetch(url, { headers: { Authorization: key }, signal: AbortSignal.timeout(20000) });
+  if (!res.ok) { warn(`Pexels foto HTTP ${res.status} para "${q}"`); return []; }
+  const data = await res.json();
+  return (data.photos || [])
+    .filter((f) => f.src?.portrait || f.src?.original)
+    .map((f) => ({ id: `pxf-${f.id}`, tipo: 'foto', url: f.src.portrait || f.src.original, w: f.width, h: f.height, fonte: 'pexels' }));
+}
+
+async function pixabay(key, q, tipo) {
+  const base = tipo === 'video' ? 'https://pixabay.com/api/videos/' : 'https://pixabay.com/api/';
+  const extra = tipo === 'video' ? '' : '&image_type=photo';
+  const url = `${base}?key=${encodeURIComponent(key)}&q=${encodeURIComponent(q)}&orientation=vertical&per_page=20&safesearch=true${extra}`;
+  const res = await fetch(url, { signal: AbortSignal.timeout(20000) });
+  if (!res.ok) { warn(`Pixabay ${tipo} HTTP ${res.status} para "${q}"`); return []; }
+  const data = await res.json();
+  return (data.hits || [])
+    .map((h) => {
+      if (tipo === 'video') {
+        const v = h.videos?.large?.url ? h.videos.large : h.videos?.medium;
+        if (!v?.url) return null;
+        return { id: `pbv-${h.id}`, tipo: 'video', url: v.url, w: v.width, h: v.height, fonte: 'pixabay' };
+      }
+      const u = h.largeImageURL || h.webformatURL;
+      if (!u) return null;
+      return { id: `pbf-${h.id}`, tipo: 'foto', url: u, w: h.imageWidth, h: h.imageHeight, fonte: 'pixabay' };
+    })
+    .filter(Boolean);
+}
+
+// Busca o termo em todos os provedores disponíveis e junta os candidatos.
+async function buscarTudo(q, { fotoRate }) {
+  const px = process.env.PEXELS_API_KEY;
+  const pb = process.env.PIXABAY_API_KEY;
+  const tarefas = [];
+  if (px) tarefas.push(pexelsVideos(px, q));
+  if (pb) tarefas.push(pixabay(pb, q, 'video'));
+  if (fotoRate > 0) {
+    if (px) tarefas.push(pexelsFotos(px, q));
+    if (pb) tarefas.push(pixabay(pb, q, 'foto'));
+  }
+  const r = await Promise.all(tarefas.map((t) => t.catch(() => [])));
+  return shuffle(r.flat());
 }
 
 function shuffle(arr) {
@@ -86,64 +137,67 @@ function shuffle(arr) {
   return a;
 }
 
+const ext = (c) => (c.tipo === 'foto' ? 'jpg' : 'mp4');
+
 /**
- * Baixa até `want` clipes DISTINTOS para o diretório do draft.
- * Retorna os caminhos baixados (pode vir menos que `want`, ou vazio).
+ * Baixa até `want` peças DISTINTAS para o diretório do draft.
+ * Retorna [{ path, tipo }] — a montagem trata vídeo e foto de forma diferente.
  */
-export async function fetchBrollClips(draft, dir, want, width = 1080, height = 1920) {
-  const key = process.env.PEXELS_API_KEY;
-  if (!key) return [];
+export async function fetchBrollClips(draft, dir, want, width = 1080, height = 1920, opts = {}) {
+  if (!brollAvailable()) return [];
+  const fotoRate = opts.fotoRate ?? 0.35;
 
   const queries = pickQueries(draft);
-  const chosen = [];
-  const seen = new Set();
-
-  // Busca em paralelo os primeiros termos (um por clipe desejado, com folga),
-  // e depois distribui em ROUND-ROBIN: 1 clipe de cada busca por rodada. Antes o
-  // laço esgotava o primeiro termo e os 6 clipes vinham todos do mesmo visual.
   const usadas = queries.slice(0, Math.max(want, 4));
   const resultados = await Promise.all(
     usadas.map(async (q) => {
       try {
-        return { q, vids: shuffle(await searchPexels(key, q)) };
+        return { q, itens: await buscarTudo(q, { fotoRate }) };
       } catch (e) {
         warn(`Busca de b-roll "${q}" falhou: ${e.message}`);
-        return { q, vids: [] };
+        return { q, itens: [] };
       }
     })
   );
 
+  // Round-robin entre as BUSCAS, para o visual não vir todo do mesmo termo.
+  // A cota de fotos limita quantas peças podem ser imagem estática: foto é
+  // melhor para assunto específico, mas vídeo dá vida ao short.
+  const maxFotos = Math.round(want * fotoRate);
+  const chosen = [];
+  const seen = new Set();
+  let fotos = 0;
   for (let rodada = 0; chosen.length < want; rodada++) {
-    let achouAlgo = false;
-    for (const { q, vids } of resultados) {
+    let achou = false;
+    for (const { q, itens } of resultados) {
       if (chosen.length >= want) break;
-      const v = vids[rodada];
-      if (!v || seen.has(v.id)) continue;
-      seen.add(v.id);
-      chosen.push({ video: v, q });
-      achouAlgo = true;
+      // Dentro da busca, pega o próximo item que ainda cabe (respeitando a cota).
+      const cand = itens.find(
+        (c) => !seen.has(c.id) && (c.tipo === 'video' || fotos < maxFotos)
+      );
+      if (!cand) continue;
+      seen.add(cand.id);
+      if (cand.tipo === 'foto') fotos++;
+      itens.splice(itens.indexOf(cand), 1);
+      chosen.push({ ...cand, q });
+      achou = true;
     }
-    if (!achouAlgo) break; // acabaram os resultados de todas as buscas
+    if (!achou) break;
   }
 
   if (!chosen.length) {
-    warn('Pexels sem resultados — caindo no gradiente.');
+    warn('Nenhum provedor devolveu resultado — caindo no gradiente.');
     return [];
   }
 
-  // Baixa em paralelo: são arquivos pequenos e o ciclo inteiro tem orçamento curto.
   const results = await Promise.all(
-    chosen.map(async ({ video, q }, i) => {
-      const file = bestFile(video, height);
-      const out = `${dir}/broll-${i}.mp4`;
+    chosen.map(async (c, i) => {
+      const out = `${dir}/broll-${i}.${ext(c)}`;
       try {
-        const res = await fetch(file.link, { signal: AbortSignal.timeout(60000) });
-        if (!res.ok) {
-          warn(`Download b-roll HTTP ${res.status}`);
-          return null;
-        }
+        const res = await fetch(c.url, { signal: AbortSignal.timeout(60000) });
+        if (!res.ok) { warn(`Download b-roll HTTP ${res.status}`); return null; }
         await writeFile(out, Buffer.from(await res.arrayBuffer()));
-        return { path: out, q, size: `${file.width}x${file.height}` };
+        return { path: out, tipo: c.tipo, q: c.q, fonte: c.fonte };
       } catch (e) {
         warn(`Download b-roll falhou: ${e.message}`);
         return null;
@@ -153,7 +207,10 @@ export async function fetchBrollClips(draft, dir, want, width = 1080, height = 1
 
   const ok = results.filter(Boolean);
   if (ok.length) {
-    log(`B-roll Pexels: ${ok.length} clipes [${ok.map((r) => r.q).join(' | ')}]`);
+    const v = ok.filter((r) => r.tipo === 'video').length;
+    const f = ok.length - v;
+    const fontes = [...new Set(ok.map((r) => r.fonte))].join('+');
+    log(`B-roll ${fontes}: ${v} vídeo(s) + ${f} foto(s) [${ok.map((r) => r.q).join(' | ')}]`);
   }
-  return ok.map((r) => r.path);
+  return ok.map((r) => ({ path: r.path, tipo: r.tipo }));
 }
