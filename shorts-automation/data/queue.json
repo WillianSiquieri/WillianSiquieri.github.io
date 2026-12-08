@@ -422,5 +422,72 @@
     "publishError": "não foi possível apagar ZdFXGxH9b6w do YouTube",
     "publishErrorAt": "2026-12-08T17:36:53.420Z",
     "rejectReason": "expirou sem revisão (mais de 5 dias na fila)"
+  },
+  {
+    "id": "sh_mxfcxshyigtl",
+    "status": "draft",
+    "createdAt": "2026-12-08T23:55:51.814Z",
+    "theme": "Política fiscal e impacto no bolso",
+    "title": "Ajuste fiscal",
+    "hook": "O Congresso acabou de acelerar um ajuste fiscal que pode mexer no seu dinheiro.",
+    "script": "A Câmara aprovou a urgência do PL de ajuste fiscal com trezentos e dezoito votos a cento e cinquenta e três. Quem sai ganhando? O governo, que vai conseguir reduzir o déficit e evitar aumentos de impostos maiores no futuro. Quem perde? Contribuintes que já pagam bastante e investidores que temem mais pressão sobre a arrecadação. E você, está do lado que ganha ou perde?",
+    "cta": "Quer entender como as decisões do Congresso afetam o seu bolso? Inscreva-se no canal e receba análises rápidas como esta todos os dias.",
+    "destaques": [
+      {
+        "quando": "trezentos e dezoito votos",
+        "mostrar": "318 votos"
+      },
+      {
+        "quando": "cento e cinquenta e três",
+        "mostrar": "153 votos"
+      }
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/",
+    "rationale": "Tema de alta relevância política e econômica, conecta a decisão legislativa ao bolso do espectador, segue formato \"quem ganha e quem perde\" e inclui números chave para destaque.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxfcxshyigtl.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxfcyeb77r54",
+    "status": "draft",
+    "createdAt": "2026-12-08T23:55:51.814Z",
+    "theme": "Inovação financeira: salários em stablecoins via Pix",
+    "title": "MetaMask permite salários em stablecoins: como funciona?",
+    "hook": "Agora você pode receber seu salário em stablecoins direto no Pix.",
+    "script": "A MetaMask anunciou parceria com a MoonPay para receber salários em stablecoins via Pix. Primeiro, a empresa integrou a rede de pagamentos instantâneos ao seu app. Depois, usuários vinculam a conta bancária e escolhem a stablecoin que preferem. O próximo passo é a expansão para mais bancos e a adoção por empregadores. Nos próximos dias, espere mais empresas oferecendo essa opção, facilitando a conversão e reduzindo custos de transferência.",
+    "cta": "Curioso sobre como a cripto pode simplificar seu dia a dia? Inscreva-se no canal e acompanhe as novidades financeiras que chegam ao seu bolso.",
+    "destaques": [],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/metamask-passa-a-permitir-recebimento-de-salarios-em-stablecoins-via-pix-no-brasil/",
+    "rationale": "Notícia de tecnologia financeira que impacta diretamente o recebimento de renda, segue o formato \"linha do tempo rápida\" e traz um tema inovador sem ser meramente especulação de preço.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxfcyeb77r54.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "brollClips": 6,
+      "cortes": 7
+    }
   }
 ]
