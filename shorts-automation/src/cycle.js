@@ -137,6 +137,7 @@ async function main() {
       hook: d.hook,
       script: d.script,
       cta: d.cta || '',
+      destaques: Array.isArray(d.destaques) ? d.destaques.slice(0, 3) : [],
       // Termos visuais curados da fonte (catálogo bíblico), quando houver:
       // o b-roll prefere estes ao mapa de palavras-chave.
       visual: origem?.visual || undefined,
