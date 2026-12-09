@@ -274,6 +274,7 @@ export async function assembleVideo(draft, { config, workDir, previewDir }) {
   if (style === 'stock' || style === 'auto') {
     brollPaths = await fetchBrollClips(draft, dir, Math.min(segments, maxClips), width, height, {
       fotoRate: config.video?.brollFotoRate ?? 0.35,
+      wikimedia: config.video?.wikimedia ?? true,
     });
   }
 
@@ -322,6 +323,8 @@ export async function assembleVideo(draft, { config, workDir, previewDir }) {
 
     return { rendered: true, videoPath: outPath, previewFile, audioPath: tts?.audioPath || null, durationSec,
       ttsProvider: tts?.provider, ttsVoice: tts?.voice || null, ttsRate: tts?.rate || null, comCta,
+      // Créditos de imagem com licença que exige atribuição (CC-BY).
+      creditos: brollPaths.map((c) => c.credito).filter(Boolean),
       brollClips: brollPaths.length, cortes: brollPaths.length ? segments : 0 };
   } catch (err) {
     warn('Falha ao renderizar vídeo:', err.message);

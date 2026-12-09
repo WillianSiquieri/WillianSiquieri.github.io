@@ -113,8 +113,81 @@ async function pixabay(key, q, tipo) {
     .filter(Boolean);
 }
 
+// --- Wikimedia Commons ------------------------------------------------------
+//
+// Para PESSOA e EVENTO reais (político, autoridade, lugar noticiado) não existe
+// clipe de banco, e gerar a imagem por IA seria fabricar notícia — decisão
+// tomada com o usuário: isso não se faz. O Commons resolve o caso legítimo:
+// foto que JÁ existe e tem licença livre.
+//
+// LICENÇA É O PONTO CRÍTICO. O Commons mistura domínio público, CC0, CC-BY e
+// CC-BY-SA. Aqui só passam PD, CC0 e CC-BY:
+//   - CC-BY-SA pede "share-alike", cuja aplicação a um vídeo é ambígua. Fora.
+//   - Licença não reconhecida é descartada. Nunca "deve estar ok".
+// CC-BY exige crédito, então a atribuição é coletada e vai para a descrição.
+const LICENCAS_OK = [
+  /^cc0/i,
+  /^cc[ -]?by[ -]?\d/i,
+  /^cc[ -]?by$/i,
+  /public domain/i,
+  /^pd[- ]/i,
+  /^pd$/i,
+];
+const licencaLiberada = (nome) => {
+  const n = String(nome || '').trim();
+  if (!n) return false;
+  if (/sa\b|share[ -]?alike|nc\b|noncommercial|nd\b|noderiv/i.test(n)) return false;
+  return LICENCAS_OK.some((re) => re.test(n));
+};
+
+const limparHtml = (t) => String(t || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+
+async function wikimedia(q) {
+  const url =
+    'https://commons.wikimedia.org/w/api.php?action=query&generator=search' +
+    `&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}` +
+    '&gsrnamespace=6&gsrlimit=12&prop=imageinfo' +
+    '&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=1400&format=json';
+  const res = await fetch(url, {
+    // A Wikimedia exige User-Agent com contato identificável.
+    headers: { 'User-Agent': 'minuto-financeiro-bot/1.0 (https://github.com/WillianSiquieri/WillianSiquieri.github.io)' },
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!res.ok) {
+    warn(`Wikimedia HTTP ${res.status} para "${q}"${res.status === 429 ? ' (limite de requisições)' : ''}`);
+    return [];
+  }
+  const data = await res.json();
+  const pags = Object.values(data?.query?.pages || {});
+  const out = [];
+  for (const p of pags) {
+    const ii = (p.imageinfo || [])[0];
+    if (!ii) continue;
+    const em = ii.extmetadata || {};
+    const lic = em.LicenseShortName?.value;
+    if (!licencaLiberada(lic)) continue;
+    // Precisa ser razoavelmente grande: foto pequena fica borrada em 1080x1920.
+    if ((ii.width || 0) < 800) continue;
+    out.push({
+      id: `wm-${p.pageid}`,
+      tipo: 'foto',
+      url: ii.thumburl || ii.url,
+      w: ii.thumbwidth || ii.width,
+      h: ii.thumbheight || ii.height,
+      fonte: 'wikimedia',
+      credito: {
+        titulo: String(p.title || '').replace(/^File:/, ''),
+        autor: limparHtml(em.Artist?.value).slice(0, 80) || 'autor não informado',
+        licenca: limparHtml(lic),
+        pagina: `https://commons.wikimedia.org/?curid=${p.pageid}`,
+      },
+    });
+  }
+  return out;
+}
+
 // Busca o termo em todos os provedores disponíveis e junta os candidatos.
-async function buscarTudo(q, { fotoRate }) {
+async function buscarTudo(q, { fotoRate, usarWikimedia, termosWikimedia }) {
   const px = process.env.PEXELS_API_KEY;
   const pb = process.env.PIXABAY_API_KEY;
   const tarefas = [];
@@ -124,6 +197,10 @@ async function buscarTudo(q, { fotoRate }) {
     if (px) tarefas.push(pexelsFotos(px, q));
     if (pb) tarefas.push(pixabay(pb, q, 'foto'));
   }
+  // Wikimedia só com os termos de pessoa/evento que a IA marcou, não com os
+  // termos genéricos de banco — buscar "business people office" no Commons
+  // devolveria coisa aleatória.
+  if (usarWikimedia && termosWikimedia?.includes(q)) tarefas.push(wikimedia(q));
   const r = await Promise.all(tarefas.map((t) => t.catch(() => [])));
   return shuffle(r.flat());
 }
@@ -144,15 +221,20 @@ const ext = (c) => (c.tipo === 'foto' ? 'jpg' : 'mp4');
  * Retorna [{ path, tipo }] — a montagem trata vídeo e foto de forma diferente.
  */
 export async function fetchBrollClips(draft, dir, want, width = 1080, height = 1920, opts = {}) {
-  if (!brollAvailable()) return [];
   const fotoRate = opts.fotoRate ?? 0.35;
+  // Termos de pessoa/evento real vindos da IA: só eles vão ao Wikimedia.
+  const termosWikimedia = (draft.visualNoticia || []).filter(Boolean).slice(0, 2);
+  const usarWikimedia = (opts.wikimedia ?? true) && termosWikimedia.length > 0;
+  if (!brollAvailable() && !usarWikimedia) return [];
 
-  const queries = pickQueries(draft);
+  // Os termos de notícia entram na frente: é o visual que de fato casa com a
+  // manchete, e o banco de imagem cobre o resto.
+  const queries = [...new Set([...termosWikimedia, ...pickQueries(draft)])];
   const usadas = queries.slice(0, Math.max(want, 4));
   const resultados = await Promise.all(
     usadas.map(async (q) => {
       try {
-        return { q, itens: await buscarTudo(q, { fotoRate }) };
+        return { q, itens: await buscarTudo(q, { fotoRate, usarWikimedia, termosWikimedia }) };
       } catch (e) {
         warn(`Busca de b-roll "${q}" falhou: ${e.message}`);
         return { q, itens: [] };
@@ -172,12 +254,14 @@ export async function fetchBrollClips(draft, dir, want, width = 1080, height = 1
     for (const { q, itens } of resultados) {
       if (chosen.length >= want) break;
       // Dentro da busca, pega o próximo item que ainda cabe (respeitando a cota).
+      // Foto do Wikimedia não entra na cota: ela É o visual que casa com a
+      // manchete, não um substituto de clipe genérico.
       const cand = itens.find(
-        (c) => !seen.has(c.id) && (c.tipo === 'video' || fotos < maxFotos)
+        (c) => !seen.has(c.id) && (c.tipo === 'video' || c.fonte === 'wikimedia' || fotos < maxFotos)
       );
       if (!cand) continue;
       seen.add(cand.id);
-      if (cand.tipo === 'foto') fotos++;
+      if (cand.tipo === 'foto' && cand.fonte !== 'wikimedia') fotos++;
       itens.splice(itens.indexOf(cand), 1);
       chosen.push({ ...cand, q });
       achou = true;
@@ -197,7 +281,7 @@ export async function fetchBrollClips(draft, dir, want, width = 1080, height = 1
         const res = await fetch(c.url, { signal: AbortSignal.timeout(60000) });
         if (!res.ok) { warn(`Download b-roll HTTP ${res.status}`); return null; }
         await writeFile(out, Buffer.from(await res.arrayBuffer()));
-        return { path: out, tipo: c.tipo, q: c.q, fonte: c.fonte };
+        return { path: out, tipo: c.tipo, q: c.q, fonte: c.fonte, credito: c.credito || null };
       } catch (e) {
         warn(`Download b-roll falhou: ${e.message}`);
         return null;
@@ -212,5 +296,5 @@ export async function fetchBrollClips(draft, dir, want, width = 1080, height = 1
     const fontes = [...new Set(ok.map((r) => r.fonte))].join('+');
     log(`B-roll ${fontes}: ${v} vídeo(s) + ${f} foto(s) [${ok.map((r) => r.q).join(' | ')}]`);
   }
-  return ok.map((r) => ({ path: r.path, tipo: r.tipo }));
+  return ok.map((r) => ({ path: r.path, tipo: r.tipo, credito: r.credito || null }));
 }
