@@ -936,5 +936,170 @@
       "brollClips": 6,
       "cortes": 10
     }
+  },
+  {
+    "id": "sh_mxfdvj2fbdnf",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:22:05.895Z",
+    "theme": "Bolsa está barata, mas fator pode impedir Ibovespa de superar 240 mil pontos em 2027",
+    "title": "Ibovespa: o número que pode travar a alta",
+    "hook": "Duzentos mil pontos.",
+    "script": "Os analistas do BB Investimentos projetam que o Ibovespa pode ficar abaixo de duzentos mil pontos até 2027, apesar da expectativa de superar duzentos e quarenta mil. O motivo? Um gargalo de liquidez no mercado de crédito. Na prática, isso significa menos valorização para quem compra ações hoje.",
+    "cta": "Quer entender como esses cenários afetam seu investimento? Se inscreva no canal e acompanhe análises diárias que ajudam seu bolso.",
+    "destaques": [
+      {
+        "quando": "Duzentos mil pontos",
+        "mostrar": "200 mil"
+      },
+      {
+        "quando": "duzentos e quarenta mil",
+        "mostrar": "240 mil"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil",
+      "Bolsa de Valores de São Paulo"
+    ],
+    "tags": [
+      "Ibovespa",
+      "bolsa",
+      "investimento",
+      "crédito",
+      "Brasil"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://www.seudinheiro.com/2026/bolsa-dolar/bolsa-esta-barata-mas-tem-um-problema-no-caminho-o-que-pode-impedir-o-ibovespa-de-bater-novos-recordes-em-2027-lils/",
+    "rationale": "Tema de política/economia com impacto direto no investimento, atende ao formato 'número que choca' e traz números relevantes.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 23,
+      "previewFile": "data/previews/sh_mxfdvj2fbdnf.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Edifício \"Sede\" do Banco Central do Brasil em Brasília (cropped).jpg",
+          "autor": "Banco Central do Brasil",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=201638522"
+        },
+        {
+          "titulo": "São Paulo Stock Exchange (0001 17).jpg",
+          "autor": "Wilfredo Rodríguez (Wilfredor)",
+          "licenca": "CC0",
+          "pagina": "https://commons.wikimedia.org/?curid=142140532"
+        }
+      ],
+      "brollClips": 5,
+      "cortes": 5
+    }
+  },
+  {
+    "id": "sh_mxfdvwrtjnlj",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:22:05.895Z",
+    "theme": "MetaMask lança serviço no Brasil que permite receber pagamentos via Pix e ganhar rendimentos em dólar digital",
+    "title": "Pix em dólar digital: como funciona?",
+    "hook": "Posso receber Pix em dólar?",
+    "script": "Sim, a MetaMask agora aceita pagamentos via Pix e converte automaticamente para dólar digital. O valor fica na sua carteira e rende juros de até doze por cento ao ano, dependendo da stablecoin escolhida. Isso abre porta para quem quer proteger o dinheiro da inflação sem abrir conta no exterior.",
+    "cta": "Se o seu objetivo é blindar o patrimônio contra a inflação, se inscreva no canal e fique por dentro das novidades financeiras.",
+    "destaques": [
+      {
+        "quando": "doze por cento ao ano",
+        "mostrar": "12 % a.a."
+      }
+    ],
+    "visualNoticia": [
+      "MetaMask",
+      "Banco Central do Brasil"
+    ],
+    "tags": [
+      "MetaMask",
+      "Pix",
+      "dólar digital",
+      "rendimentos",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://livecoins.com.br/metamask-lanca-servico-no-brasil-que-permite-receber-pagamentos-via-pix-e-ganhar-rendimentos-em-dolar-digital/",
+    "rationale": "Formato de pergunta e resposta direta, tema de tecnologia financeira com impacto no bolso.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 26,
+      "previewFile": "data/previews/sh_mxfdvwrtjnlj.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Edifício \"Sede\" do Banco Central do Brasil em Brasília (cropped).jpg",
+          "autor": "Banco Central do Brasil",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=201638522"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxfdwcaccnk3",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:22:05.895Z",
+    "theme": "BlackRock, Coinbase e Galaxy apoiam plano de defesa quântica do Bitcoin",
+    "title": "Bitcoin é invulnerável? O mito e a realidade",
+    "hook": "Todo mundo acha que o Bitcoin nunca pode ser quebrado.",
+    "script": "Na verdade, a chegada dos computadores quânticos pode ameaçar a criptografia que protege o Bitcoin. Por isso, a BlackRock, a Coinbase e a Galaxy criaram o Bitcoin Security Consortium para desenvolver proteção contra ataques quânticos. A confusão nasce porque o Bitcoin ainda não foi hackeado, mas a tecnologia avança rápido. Use carteiras que já implementam atualizações quânticas para manter seus ativos seguros.",
+    "cta": "Quer acompanhar como a tecnologia afeta seus investimentos? Se inscreva no canal e receba análises diárias.",
+    "destaques": [
+      {
+        "quando": "computadores quânticos",
+        "mostrar": "Risco quântico"
+      }
+    ],
+    "visualNoticia": [
+      "Bitcoin",
+      "Banco Central do Brasil"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/blackrock-coinbase-e-galaxy-apoiam-plano-de-defesa-quantica-do-bitcoin/",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_mxfdwcaccnk3.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Bitcoin on Laptop Keyboard.jpg",
+          "autor": "Satheesh Sankaran",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=128702274"
+        },
+        {
+          "titulo": "Edifício \"Sede\" do Banco Central do Brasil em Brasília.jpg",
+          "autor": "Banco Central do Brasil",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=170249769"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 7
+    }
   }
 ]
