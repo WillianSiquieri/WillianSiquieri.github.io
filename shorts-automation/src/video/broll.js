@@ -140,6 +140,25 @@ const licencaLiberada = (nome) => {
   return LICENCAS_OK.some((re) => re.test(n));
 };
 
+// A busca do Commons e TEXTUAL, nao semantica: "BlackRock" devolveu uma rua
+// chamada Blackrock, e "Coinbase" devolveu screenshot de pagina de erro. Estes
+// padroes no titulo denunciam imagem que nao serve de b-roll, qualquer que
+// seja a licenca.
+const TITULO_LIXO =
+  /screenshot|captura de tela|\berror\b|\berro\b|logo|logotipo|\bicon\b|[ií]cone|\bstreet\b|\brua\b|avenida|\bmapa?\b|\bmap\b|diagram|chart|\bgraph\b|signature|assinatura|\bstamp\b|selo|coat of arms|bras[ãa]o|\bflag\b|bandeira|\bsvg\b|\bplaque?\b|placa|\bchip\b|circuit|\bPDF\b|scan\b|documento/i;
+
+// Pelo menos uma palavra significativa do termo tem de estar no titulo. Sem
+// isso, "Executivo chines" casava com "ROC Executive Yuan Agenda" (Taiwan).
+function tituloCombina(titulo, termo) {
+  const t = String(titulo || '').toLowerCase();
+  const palavras = String(termo || '')
+    .toLowerCase()
+    .split(/\s+/)
+    .filter((w) => w.length >= 4);
+  if (!palavras.length) return true;
+  return palavras.some((w) => t.includes(w));
+}
+
 const limparHtml = (t) => String(t || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 
 async function wikimedia(q) {
@@ -160,7 +179,7 @@ async function wikimedia(q) {
   const data = await res.json();
   const pags = Object.values(data?.query?.pages || {});
   const out = [];
-  const motivos = { semInfo: 0, licenca: 0, pequena: 0 };
+  const motivos = { semInfo: 0, licenca: 0, pequena: 0, lixo: 0, foraDoTema: 0 };
   const licencasVistas = [];
   for (const p of pags) {
     const ii = (p.imageinfo || [])[0];
@@ -171,6 +190,9 @@ async function wikimedia(q) {
     if (!licencaLiberada(lic)) { motivos.licenca++; continue; }
     // Precisa ser razoavelmente grande: foto pequena fica borrada em 1080x1920.
     if ((ii.width || 0) < 800) { motivos.pequena++; continue; }
+    const tituloArquivo = String(p.title || '').replace(/^File:/, '');
+    if (TITULO_LIXO.test(tituloArquivo)) { motivos.lixo++; continue; }
+    if (!tituloCombina(tituloArquivo, q)) { motivos.foraDoTema++; continue; }
     out.push({
       id: `wm-${p.pageid}`,
       tipo: 'foto',
@@ -191,7 +213,7 @@ async function wikimedia(q) {
   log(
     `Wikimedia "${q}": ${pags.length} resultado(s), ${out.length} liberado(s)` +
       (pags.length
-        ? ` [descartados: ${motivos.licenca} por licença, ${motivos.pequena} por tamanho, ${motivos.semInfo} sem info]` +
+        ? ` [descartados: ${motivos.licenca} licença, ${motivos.pequena} tamanho, ${motivos.lixo} título ruim, ${motivos.foraDoTema} fora do tema, ${motivos.semInfo} sem info]` +
           ` licenças vistas: ${[...new Set(licencasVistas)].slice(0, 6).join(', ')}`
         : '')
   );
