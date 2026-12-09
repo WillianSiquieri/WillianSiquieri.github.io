@@ -138,6 +138,7 @@ async function main() {
       script: d.script,
       cta: d.cta || '',
       destaques: Array.isArray(d.destaques) ? d.destaques.slice(0, 3) : [],
+      visualNoticia: Array.isArray(d.visualNoticia) ? d.visualNoticia.slice(0, 2) : [],
       // Termos visuais curados da fonte (catálogo bíblico), quando houver:
       // o b-roll prefere estes ao mapa de palavras-chave.
       visual: origem?.visual || undefined,
@@ -174,6 +175,7 @@ async function main() {
         rendered: asm.rendered, durationSec: asm.durationSec, previewFile: asm.previewFile || null,
         ttsProvider: asm.ttsProvider, ttsVoice: asm.ttsVoice || null, ttsRate: asm.ttsRate || null,
         comCta: asm.comCta ?? null,
+        creditos: asm.creditos || [],
         brollClips: asm.brollClips ?? null, cortes: asm.cortes ?? null,
       };
 

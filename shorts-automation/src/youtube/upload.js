@@ -53,10 +53,16 @@ export async function uploadShort(draft, videoPath, { privacyStatus = 'private',
   await assertCanal(auth, expectedChannel);
   const youtube = google.youtube({ version: 'v3', auth });
 
+  // CC-BY exige crédito. A prática em vídeo é creditar na descrição.
+  const creditos = (draft.video?.creditos || [])
+    .map((c) => `• ${c.titulo} — ${c.autor} (${c.licenca}) ${c.pagina}`)
+    .join('\n');
+
   const description = [
     draft.script,
     '',
     draft.sourceLink ? `Fonte: ${draft.sourceLink}` : '',
+    creditos ? `\nImagens (Wikimedia Commons):\n${creditos}` : '',
     '',
     (draft.tags || []).map((t) => `#${String(t).replace(/\s+/g, '')}`).join(' '),
     '#shorts',

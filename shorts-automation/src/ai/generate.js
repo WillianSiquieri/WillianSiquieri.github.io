@@ -46,6 +46,10 @@ Regras do roteiro:
     usado, mas só quando ele for o assunto. Se der para dizer "a corretora" ou
     "a gestora" e seguir, prefira isso.
   · Escreva número e porcentagem como se fossem lidos em voz alta.
+- Em "visualNoticia", liste até 2 nomes de PESSOA, LUGAR ou EVENTO real que o
+  short cita (ex.: "Lula", "Banco Central do Brasil", "Estreito de Ormuz"). O
+  sistema usa isso para buscar foto de licença livre daquele assunto, em vez de
+  clipe genérico. Deixe vazio se o short não cita nada concreto assim.
 - Em "destaques", liste até 3 números-chave do roteiro para aparecerem NA TELA.
   "quando" é o trecho EXATO da narração que dispara o destaque, copiado palavra
   por palavra do hook ou do script (o sistema procura esse trecho na fala; se
@@ -173,6 +177,11 @@ function outputToolSchema(count) {
               captionKeywords: { type: 'array', items: { type: 'string' }, description: '4–8 termos p/ legenda em tela.' },
               tags: { type: 'array', items: { type: 'string' } },
               sourceLink: { type: 'string' },
+              visualNoticia: {
+                type: 'array',
+                items: { type: 'string' },
+                description: 'Até 2 nomes de PESSOA, LUGAR ou EVENTO real citados, para buscar foto licenciada. Vazio se o short não cita nenhum.',
+              },
               destaques: {
                 type: 'array',
                 description: 'Até 3 números-chave para aparecer na tela. "quando" é o trecho EXATO da narração que dispara, "mostrar" é o texto curto exibido.',
@@ -410,7 +419,7 @@ async function groqComplete(model, opts, size, budget) {
   const sys =
     systemPrompt(opts) +
     `\n\nResponda APENAS com um objeto JSON no formato ` +
-    `{"shorts":[{"theme","title","hook","script","cta","destaques":[{"quando","mostrar"}],"captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
+    `{"shorts":[{"theme","title","hook","script","cta","visualNoticia":[],"destaques":[{"quando","mostrar"}],"captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
     `contendo exatamente ${count} itens.`;
   const user = buildUserPrompt(opts, size);
   const payload = {
