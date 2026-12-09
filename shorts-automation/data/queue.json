@@ -489,5 +489,73 @@
       "brollClips": 6,
       "cortes": 7
     }
+  },
+  {
+    "id": "sh_mxfd3jx0jay8",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:00:20.628Z",
+    "theme": "Política fiscal",
+    "title": "Mudanças no pacote fiscal de Lula: o prazo que pode mexer no seu bolso",
+    "hook": "48 horas",
+    "script": "A oposição quer mudar o pacote fiscal de Lula usando emendas. Eles pedem ao governo pelo menos quarenta e oito horas para analisar cada proposta. Se o prazo for cumprido, pode atrasar a aprovação de medidas que afetam impostos e gastos públicos. Na prática, isso pode adiar cortes de tarifa ou aumento de benefícios, mudando o fluxo de dinheiro que chega ao seu bolso.",
+    "cta": "Quer entender como decisões do Congresso podem mudar sua conta bancária? Inscreva‑se no canal e receba análise rápida de política e economia todos os dias.",
+    "destaques": [
+      {
+        "quando": "48 horas",
+        "mostrar": "48h"
+      }
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas/",
+    "rationale": "Tema político‑econômico com impacto direto em impostos e gastos, alta relevância para finanças pessoais.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 22,
+      "previewFile": "data/previews/sh_mxfd3jx0jay8.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "brollClips": 5,
+      "cortes": 5
+    }
+  },
+  {
+    "id": "sh_mxfd3y8v50oh",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:00:20.628Z",
+    "theme": "Investimentos",
+    "title": "Qual a melhor aposta para 2027 segundo a XP?",
+    "hook": "Onde devo investir em 2027?",
+    "script": "A XP recomenda manter a carteira neutra em ações e focar em títulos atrelados ao IPCA mais um. Eles acreditam que a inflação vai pesar e que a renda fixa protege o poder de compra. Essa estratégia reduz risco e garante retorno acima da inflação, sem precisar apostar em ações voláteis.",
+    "cta": "Quer mais dicas de investimento que protegem seu dinheiro? Inscreva‑se no canal e acompanhe as recomendações diárias.",
+    "destaques": [
+      {
+        "quando": "IPCA mais um",
+        "mostrar": "IPCA+1"
+      }
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://www.seudinheiro.com/2026/bolsa-dolar/neutro-em-acoes-e-focado-em-ipca-veja-onde-investir-em-2027-segundo-a-xp-mlim/",
+    "rationale": "Assunto de investimento com foco em renda fixa, alinhado ao interesse do público e sem tom partidário.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 28,
+      "previewFile": "data/previews/sh_mxfd3y8v50oh.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "brollClips": 6,
+      "cortes": 6
+    }
   }
 ]
