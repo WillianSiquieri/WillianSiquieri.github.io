@@ -689,5 +689,93 @@
       "brollClips": 6,
       "cortes": 6
     }
+  },
+  {
+    "id": "sh_mxfdlnp2dfv5",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:14:25.334Z",
+    "theme": "número que choca",
+    "title": "R$ 2,4 bi de vendas da C&A e o que isso traz ao seu bolso",
+    "hook": "Dois bilhões e quatrocentos milhões de reais.",
+    "script": "A C&A bateu R$ 2,4 bilhões em vendas no fim de 2025. Para acelerar a temporada, a rede já mudou a escala de trabalho para cinco dias, com dois dias de folga. Isso pode reduzir o preço de algumas peças, mas também pressiona a produção. Na prática, quem compra pode encontrar descontos mais cedo, enquanto os trabalhadores têm menos dias de descanso.",
+    "cta": "Quer entender como decisões das grandes redes afetam seu consumo? Inscreva‑se no canal e fique por dentro das movimentações que mexem com o seu bolso.",
+    "destaques": [
+      {
+        "quando": "Dois bilhões e quatrocentos milhões de reais",
+        "mostrar": "R$ 2,4 bi"
+      }
+    ],
+    "visualNoticia": [
+      "C&A"
+    ],
+    "tags": [
+      "C&A",
+      "vendas",
+      "consumo",
+      "emprego",
+      "economia"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://exame.com/invest/mercados/por-que-a-ca-antecipou-a-escala-5x2-antes-do-natal-apos-vender-r-24-bi-no-fim-de-2025/",
+    "rationale": "Tema de grande interesse (vendas de varejo) ligado ao consumo e ao emprego, dentro da mediana alta de visualizações. Formato 'número que choca' usado, sem foco em lucro de empresa, mas explicando impacto direto no consumidor.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mxfdlnp2dfv5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxfdm4x0h511",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:14:25.334Z",
+    "theme": "pergunta e resposta direta",
+    "title": "O que muda com o fim do atendimento da Coins.xyz para pessoa física?",
+    "hook": "A Coins.xyz vai fechar o acesso para quem é pessoa física?",
+    "script": "Sim, a corretora anunciou que encerra o atendimento a pessoas físicas no Brasil. A decisão foca no mercado B2B, onde a empresa vê maior oportunidade. Para quem ainda tem conta, o suporte continuará até o fim do prazo de transição, mas novas compras de cripto precisarão de outra corretora. Em resumo, quem investe por conta própria terá que migrar.",
+    "cta": "Se você acompanha o mundo das criptomoedas, inscreva‑se no canal para receber alertas sobre mudanças que podem afetar seus investimentos.",
+    "destaques": [
+      {
+        "quando": "encerrar o atendimento a pessoas físicas",
+        "mostrar": "Fim para PF"
+      }
+    ],
+    "visualNoticia": [
+      "Coins.xyz"
+    ],
+    "tags": [
+      "Coins.xyz",
+      "cripto",
+      "corretora",
+      "B2B",
+      "investimento"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://livecoins.com.br/corretora-coins-xyz-encerra-atendimento-para-pessoas-fisicas-no-brasil-e-passa-a-se-concentrar-no-mercado-b2b/",
+    "rationale": "Notícia de política econômica (regulação e operação de corretoras) com efeito direto nos investidores. Formato 'pergunta e resposta direta' aplicado, mantendo linguagem simples e foco no impacto ao bolso.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mxfdm4x0h511.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    }
   }
 ]
