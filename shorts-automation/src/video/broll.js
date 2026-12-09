@@ -160,14 +160,17 @@ async function wikimedia(q) {
   const data = await res.json();
   const pags = Object.values(data?.query?.pages || {});
   const out = [];
+  const motivos = { semInfo: 0, licenca: 0, pequena: 0 };
+  const licencasVistas = [];
   for (const p of pags) {
     const ii = (p.imageinfo || [])[0];
-    if (!ii) continue;
+    if (!ii) { motivos.semInfo++; continue; }
     const em = ii.extmetadata || {};
     const lic = em.LicenseShortName?.value;
-    if (!licencaLiberada(lic)) continue;
+    licencasVistas.push(String(lic || '(sem campo)'));
+    if (!licencaLiberada(lic)) { motivos.licenca++; continue; }
     // Precisa ser razoavelmente grande: foto pequena fica borrada em 1080x1920.
-    if ((ii.width || 0) < 800) continue;
+    if ((ii.width || 0) < 800) { motivos.pequena++; continue; }
     out.push({
       id: `wm-${p.pageid}`,
       tipo: 'foto',
@@ -183,6 +186,15 @@ async function wikimedia(q) {
       },
     });
   }
+  // Diagnóstico: sem isto não dá para saber se o provedor não serve, se a busca
+  // não achou nada, ou se o filtro de licença está rejeitando tudo.
+  log(
+    `Wikimedia "${q}": ${pags.length} resultado(s), ${out.length} liberado(s)` +
+      (pags.length
+        ? ` [descartados: ${motivos.licenca} por licença, ${motivos.pequena} por tamanho, ${motivos.semInfo} sem info]` +
+          ` licenças vistas: ${[...new Set(licencasVistas)].slice(0, 6).join(', ')}`
+        : '')
+  );
   return out;
 }
 
