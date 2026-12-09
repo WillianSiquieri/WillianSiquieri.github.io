@@ -212,9 +212,21 @@ async function buscarTudo(q, { fotoRate, usarWikimedia, termosWikimedia }) {
   // Wikimedia só com os termos de pessoa/evento que a IA marcou, não com os
   // termos genéricos de banco — buscar "business people office" no Commons
   // devolveria coisa aleatória.
-  if (usarWikimedia && termosWikimedia?.includes(q)) tarefas.push(wikimedia(q));
+  const ehTermoNoticia = usarWikimedia && termosWikimedia?.includes(q);
+  if (ehTermoNoticia) tarefas.push(wikimedia(q));
   const r = await Promise.all(tarefas.map((t) => t.catch(() => [])));
-  return shuffle(r.flat());
+  const todos = r.flat();
+
+  // Para termo de notícia, a foto do Wikimedia vem PRIMEIRO. Embaralhada junto
+  // com ~40 resultados de banco, a chance de ela ser escolhida era 2 em 42 — e
+  // ela é justamente o motivo de buscar esse termo. O banco fica como reserva
+  // para quando o Commons não tiver nada liberado.
+  if (ehTermoNoticia) {
+    const wm = shuffle(todos.filter((c) => c.fonte === 'wikimedia'));
+    const resto = shuffle(todos.filter((c) => c.fonte !== 'wikimedia'));
+    return [...wm, ...resto];
+  }
+  return shuffle(todos);
 }
 
 function shuffle(arr) {

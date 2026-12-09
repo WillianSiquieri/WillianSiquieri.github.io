@@ -46,10 +46,15 @@ Regras do roteiro:
     usado, mas só quando ele for o assunto. Se der para dizer "a corretora" ou
     "a gestora" e seguir, prefira isso.
   · Escreva número e porcentagem como se fossem lidos em voz alta.
-- Em "visualNoticia", liste até 2 nomes de PESSOA, LUGAR ou EVENTO real que o
-  short cita (ex.: "Lula", "Banco Central do Brasil", "Estreito de Ormuz"). O
-  sistema usa isso para buscar foto de licença livre daquele assunto, em vez de
-  clipe genérico. Deixe vazio se o short não cita nada concreto assim.
+- Em "visualNoticia", liste até 2 termos para buscar FOTO REAL do assunto, em
+  acervo livre, em vez de clipe genérico de banco. Serve para:
+  · pessoa pública com cargo (ex.: "Lula", "Christine Lagarde", "Jerome Powell")
+  · instituição com sede reconhecível (ex.: "Banco Central do Brasil",
+    "Supremo Tribunal Federal", "Federal Reserve")
+  · lugar ou evento geográfico (ex.: "Estreito de Ormuz", "Porto de Santos")
+  NÃO serve para marca de empresa, loja, startup ou criptomoeda: o acervo só tem
+  logotipo pequeno dessas, que não preenche a tela. Deixe VAZIO se o short não
+  cita pessoa pública, instituição ou lugar.
 - Em "destaques", liste até 3 números-chave do roteiro para aparecerem NA TELA.
   "quando" é o trecho EXATO da narração que dispara o destaque, copiado palavra
   por palavra do hook ou do script (o sistema procura esse trecho na fala; se
