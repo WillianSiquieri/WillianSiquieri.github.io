@@ -557,5 +557,137 @@
       "brollClips": 6,
       "cortes": 6
     }
+  },
+  {
+    "id": "sh_mxfdg6bzfebc",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:10:09.551Z",
+    "theme": "Multa de R$ 5 milhões em disputa de Bitcoin no Brasil",
+    "title": "Multa de 5 milhões na disputa de Bitcoin: entenda o impacto",
+    "hook": "Cinco milhões de reais em multa.",
+    "script": "Um juiz de São Paulo multou gestores de uma disputa envolvendo Bitcoin em cinco milhões de reais. A penalidade veio porque o Stark Bank não cumpriu ordem de prazo de 48 horas. Essa cobrança eleva o custo de processos judiciais no cripto, fazendo investidores repensarem a segurança de operar no Brasil. Agora, quem tem carteira de cripto deve ficar atento a possíveis custos adicionais em disputas legais.",
+    "cta": "Quer saber como decisões judiciais afetam seu investimento em cripto? Inscreva-se no canal e acompanhe as análises diárias.",
+    "destaques": [
+      {
+        "quando": "cinco milhões de reais",
+        "mostrar": "R$ 5 mi"
+      }
+    ],
+    "visualNoticia": [
+      "Stark Bank",
+      "juiz de São Paulo"
+    ],
+    "tags": [
+      "cripto",
+      "multas",
+      "Stark Bank",
+      "justiça",
+      "investimento"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://livecoins.com.br/disputa-na-brasil-bitcoin-gera-multa-pessoal-de-r-5-milhoes-a-gestores-e-prazo-de-48h-ao-stark-bank/",
+    "rationale": "Notícia de política econômica que afeta diretamente investidores de cripto, trazendo número relevante e impacto no bolso.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxfdg6bzfebc.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxfdh3236obv",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:10:09.551Z",
+    "theme": "Bolsas de Nova York sobem esperando decisão do Fed",
+    "title": "Wall Street sobe: por que o Fed muda seu bolso?",
+    "hook": "Por que a bolsa americana está em alta?",
+    "script": "As bolsas de Nova York fecharam em alta depois que o mercado sentiu alívio no setor de tecnologia. O motivo principal foi a expectativa de que o Federal Reserve possa reduzir a taxa de juros em breve. Quando o Fed baixa a taxa, o crédito fica mais barato, impulsionando empresas e, consequentemente, ações. Isso pode melhorar rendimentos de fundos que você acompanha.",
+    "cta": "Quer entender como a política do Fed influencia seus investimentos? Inscreva‑se no canal e receba análises como esta todos os dias.",
+    "destaques": [],
+    "visualNoticia": [
+      "Federal Reserve"
+    ],
+    "tags": [
+      "bolsa",
+      "Fed",
+      "taxa de juros",
+      "investimento",
+      "Wall Street"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-alta-com-alivio-do-setor-de-tecnologia-e-a-espera-do-fed-davs/",
+    "rationale": "Tema de política monetária internacional com repercussão nos mercados, relevante para investidores brasileiros.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mxfdh3236obv.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxfdhtj8jxc1",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:10:09.551Z",
+    "theme": "Amazon aposta em entrega ultra‑rápida no Natal",
+    "title": "Mito da entrega lenta da Amazon: a realidade do Natal",
+    "hook": "Todo mundo acha que a Amazon entrega tudo em dias.",
+    "script": "Muitos pensam que a Amazon não consegue acelerar entregas no período natalino. Na verdade, a empresa vai lançar um serviço que entrega produtos em quinze minutos, incluindo brinquedos de até setenta reais. Essa velocidade vem de centros logísticos perto das grandes cidades e de parceria com transportadoras locais. O efeito é que você pode comprar presentes de última hora sem risco de atrasos, mas o preço pode subir em itens de entrega ultra‑rápida.",
+    "cta": "Quer ficar por dentro de como grandes empresas mudam a forma de comprar? Inscreva‑se no canal e acompanhe as novidades do mercado.",
+    "destaques": [
+      {
+        "quando": "quinze minutos",
+        "mostrar": "15 min"
+      },
+      {
+        "quando": "setenta reais",
+        "mostrar": "R$ 70"
+      }
+    ],
+    "visualNoticia": [
+      "Amazon"
+    ],
+    "tags": [
+      "Amazon",
+      "logística",
+      "Natal",
+      "entrega rápida",
+      "consumo"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://exame.com/invest/mercados/da-uva-passa-em-15-minutos-ao-brinquedo-de-ate-r-70-como-a-amazon-vai-superar-os-rivais-no-natal/",
+    "rationale": "Notícia de economia e consumo que mostra mudança de estratégia de grande empresa, com números claros e impacto direto no consumidor.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 29,
+      "previewFile": "data/previews/sh_mxfdhtj8jxc1.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    }
   }
 ]
