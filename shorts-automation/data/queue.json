@@ -777,5 +777,164 @@
       "brollClips": 6,
       "cortes": 6
     }
+  },
+  {
+    "id": "sh_mxfdpe5zfuc5",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:17:19.607Z",
+    "theme": "geopolítica e tecnologia",
+    "title": "Execução chinesa de chips da Nvidia: risco ao mercado brasileiro",
+    "hook": "Um bilhão de dólares em chips desviados.",
+    "script": "Autoridades dos Estados Unidos abriram investigação sobre um executivo chinês que teria enviado chips da Nvidia para a China. O valor estimado do desvio passa de um bilhão de dólares. Isso pode gerar sanções e restrições ao comércio de tecnologia. Para quem investe em ações de tecnologia, a volatilidade pode subir. Fique atento ao risco de perdas no seu portfólio.",
+    "cta": "Quer entender como essas tensões afetam seu dinheiro? Inscreva-se no canal e receba análises diárias sobre o impacto global nos seus investimentos.",
+    "destaques": [
+      {
+        "quando": "Um bilhão de dólares em chips desviados",
+        "mostrar": "US$ 1 bi"
+      }
+    ],
+    "visualNoticia": [
+      "Executivo chinês",
+      "Nvidia"
+    ],
+    "tags": [
+      "geopolítica",
+      "tecnologia",
+      "Nvidia",
+      "investimento",
+      "sanções"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
+    "rationale": "Tema de alta relevância política e econômico, conecta risco de mercado ao bolso do investidor.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 26,
+      "previewFile": "data/previews/sh_mxfdpe5zfuc5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "ROC Executive Yuan Sittings Agenda 1134 19690821.jpg",
+          "autor": "Solomon203",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=38591065"
+        },
+        {
+          "titulo": "Nintendo Switch 2 NVIDIA SoC GMLX30-A1.jpg",
+          "autor": "Bechology",
+          "licenca": "CC BY 4.0",
+          "pagina": "https://commons.wikimedia.org/?curid=180770813"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxfdq06giyd1",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:17:19.607Z",
+    "theme": "previdência e finanças pessoais",
+    "title": "Calendário do INSS 2027: quando seu benefício será depositado?",
+    "hook": "Você sabia que o depósito do INSS tem data fixa?",
+    "script": "O INSS divulgou o calendário de pagamentos para 2027. Cada benefício será creditado conforme o número final do NIS, começando no dia cinco de janeiro. Quem tem NIS terminando em zero a quatro recebe no primeiro lote, de cinco a nove no segundo. Isso significa que você pode planejar suas contas mensais com antecedência, evitando surpresas no fluxo de caixa.",
+    "cta": "Quer organizar seu dinheiro e não perder nenhuma data importante? Inscreva-se no canal e receba dicas de finanças pessoais todos os dias.",
+    "destaques": [
+      {
+        "quando": "cinco de janeiro",
+        "mostrar": "05/01"
+      }
+    ],
+    "visualNoticia": [
+      "Instituto Nacional do Seguro Social"
+    ],
+    "tags": [
+      "INSS",
+      "previdência",
+      "calendário",
+      "finanças pessoais",
+      "benefício"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://exame.com/invest/minhas-financas/inss-divulga-calendario-de-2027-veja-cronograma/",
+    "rationale": "Assunto de política pública com impacto direto no bolso dos aposentados e pensionistas.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 37,
+      "previewFile": "data/previews/sh_mxfdq06giyd1.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Fachada do Instituto Nacional do Seguro Social (INSS) (47095608621).jpg",
+          "autor": "Senado Federal",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=77248992"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 8
+    }
+  },
+  {
+    "id": "sh_mxfdqtsj5xmu",
+    "status": "draft",
+    "createdAt": "2026-12-09T00:17:19.607Z",
+    "theme": "cripto e segurança digital",
+    "title": "Bitcoin: mito de invulnerabilidade vs realidade da defesa quântica",
+    "hook": "Todo mundo acha que o Bitcoin é impossível de ser hackeado.",
+    "script": "A verdade é que, com a chegada da computação quântica, até o Bitcoin pode ficar vulnerável. Por isso, a Bitcoin Security Consortium, apoiada por BlackRock, Coinbase e Galaxy, lançou um plano de defesa quântica. O projeto inclui atualização de protocolos e financiamento de pesquisas para garantir a criptografia. Não é um mito: a segurança do Bitcoin depende de evoluções tecnológicas. Fique de olho nas atualizações e proteja sua carteira usando softwares atualizados.",
+    "cta": "Curioso sobre como proteger seus criptoativos? Inscreva-se no canal e acompanhe as novidades de segurança e investimentos em criptomoedas.",
+    "destaques": [
+      {
+        "quando": "computação quântica",
+        "mostrar": "Computação Quântica"
+      }
+    ],
+    "visualNoticia": [
+      "BlackRock",
+      "Coinbase"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 48,
+      "previewFile": "data/previews/sh_mxfdqtsj5xmu.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Blackrock street.jpg",
+          "autor": "autor não informado",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=660011"
+        },
+        {
+          "titulo": "Coinbase-create-account-error.jpg",
+          "autor": "Xtvl.1971",
+          "licenca": "CC0",
+          "pagina": "https://commons.wikimedia.org/?curid=146171936"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 10
+    }
   }
 ]
