@@ -76,6 +76,27 @@ export function graficoCoerente(grafico) {
   return true;
 }
 
+// O modelo escreveu "R$ 6 mi" para seis MIL reais, num grafico cujo valor era
+// 6000. Na tela isso vira um erro de fato: "mi" le-se milhoes. A abreviacao e
+// conferivel contra o proprio valor da barra, entao da para corrigir sem
+// adivinhar nada.
+function corrigeEscala(nota, valor) {
+  const t = String(nota ?? '');
+  if (!t || valor === null) return nota;
+  const abs = Math.abs(valor);
+  if (/\bmi\b/i.test(t) && abs >= 1000 && abs < 1e6) {
+    const certo = t.replace(/\bmi\b/i, 'mil');
+    warn(`Nota do gráfico "${t}" corrigida para "${certo}": o valor é ${valor}, não milhões.`);
+    return certo;
+  }
+  if (/\bmil\b/i.test(t) && abs >= 1e6) {
+    const certo = t.replace(/\bmil\b/i, 'mi');
+    warn(`Nota do gráfico "${t}" corrigida para "${certo}": o valor é ${valor}, não milhares.`);
+    return certo;
+  }
+  return nota;
+}
+
 /**
  * Eventos ASS de um gráfico de barras revelado em sequência.
  * `grafico` = { titulo, itens: [{ rotulo, valor, nota? }] }.
@@ -83,7 +104,10 @@ export function graficoCoerente(grafico) {
  */
 export function eventosGrafico(grafico, janela, msToAss, assEscape) {
   const itens = (grafico?.itens || [])
-    .map((it) => ({ rotulo: String(it?.rotulo || '').trim().slice(0, 28), valor: num(it?.valor), nota: it?.nota }))
+    .map((it) => {
+      const valor = num(it?.valor);
+      return { rotulo: String(it?.rotulo || '').trim().slice(0, 28), valor, nota: corrigeEscala(it?.nota, valor) };
+    })
     .filter((it) => it.rotulo && it.valor !== null)
     .slice(0, 4);
   if (itens.length < 2) {

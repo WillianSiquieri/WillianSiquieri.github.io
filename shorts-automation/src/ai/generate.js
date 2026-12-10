@@ -323,6 +323,8 @@ forma — os valores entre < > são os do SEU exemplo, não copie nada daqui:
 Neste short as barras devem comparar ${(educativo.conceito?.grafico?.itens || []).join(' x ')}${educativo.conceito?.grafico?.titulo ? `, algo como "${educativo.conceito.grafico.titulo}"` : ''} — com os números DO SEU
 exemplo, os mesmos que você falar no "script". Item sem número não é desenhado,
 e gráfico que não bate com o texto é pior que gráfico nenhum.
+Em "nota", abrevie como se lê: "mil" é mil e "mi" é milhão — seis mil reais é
+"R$ 6 mil", nunca "R$ 6 mi".
 Em "quando", o trecho da narração onde o gráfico deve entrar.
 Os formatos abaixo valem para os shorts 2 em diante.
 
