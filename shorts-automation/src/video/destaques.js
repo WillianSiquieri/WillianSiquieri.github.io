@@ -24,7 +24,7 @@ const norm = (t) =>
  * Casa cada destaque com a janela de tempo em que o gatilho é falado.
  * Devolve [{ texto, start, end }] em ms, já ordenado e sem sobreposição.
  */
-export function localizarDestaques(destaques, cues, { maxDestaques = 3, minMs = 1200 } = {}) {
+export function localizarDestaques(destaques, cues, { maxDestaques = 4, minMs = 1100 } = {}) {
   if (!destaques?.length || !cues?.length) return [];
   const palavras = cues.map((c) => norm(c.part));
   const achados = [];

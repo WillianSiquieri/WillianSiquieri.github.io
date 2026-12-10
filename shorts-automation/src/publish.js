@@ -89,6 +89,14 @@ async function main() {
           remaining.push({ ...d, publishError: motivo, publishErrorAt: now });
           continue;
         }
+      } else if (youtube && !d.youtubeId) {
+        // Aprovar algo sem vídeo criaria entrada publicada que não existe no
+        // canal — a "entrada fantasma" que já apareceu duas vezes aqui.
+        const motivo = 'aprovado mas não tem vídeo no YouTube (gerado em ciclo de teste); não pode ser publicado';
+        warn(`${d.id}: ${motivo}`);
+        falhas.push(`${d.id}: ${motivo}`);
+        remaining.push({ ...d, status: 'draft', publishError: motivo, publishErrorAt: now });
+        continue;
       } else {
         log(`Aprovado (sem YouTube conectado): ${d.id} marcado como publicado localmente.`);
       }

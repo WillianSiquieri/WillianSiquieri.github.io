@@ -70,8 +70,11 @@ export const settings = () => readJson(join(DATA, 'settings.json'), { mode: 'app
 export const queue = () => readJson(join(DATA, 'queue.json'), []);
 export const published = () => readJson(join(DATA, 'published.json'), []);
 export const feedback = () => readJson(join(DATA, 'feedback.json'), []);
+// Saída de ciclo com --no-upload. Fica FORA da fila de aprovação de propósito.
+export const testes = () => readJson(join(DATA, 'testes.json'), []);
 
 export const saveSettings = (v) => writeJson(join(DATA, 'settings.json'), v);
 export const saveQueue = (v) => writeJson(join(DATA, 'queue.json'), v);
 export const savePublished = (v) => writeJson(join(DATA, 'published.json'), v);
 export const saveFeedback = (v) => writeJson(join(DATA, 'feedback.json'), v);
+export const saveTestes = (v) => writeJson(join(DATA, 'testes.json'), v);
