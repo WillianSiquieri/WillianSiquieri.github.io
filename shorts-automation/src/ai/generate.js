@@ -195,6 +195,26 @@ function outputToolSchema(count) {
               captionKeywords: { type: 'array', items: { type: 'string' }, description: '4–8 termos p/ legenda em tela.' },
               tags: { type: 'array', items: { type: 'string' } },
               sourceLink: { type: 'string' },
+              grafico: {
+                type: 'object',
+                description: 'SÓ no short educativo: dados para o gráfico de barras na tela.',
+                properties: {
+                  titulo: { type: 'string', description: 'Até 42 caracteres. Ex.: "R$ 1.000 a 10% ao ano".' },
+                  quando: { type: 'string', description: 'Trecho exato da narração onde o gráfico deve aparecer.' },
+                  itens: {
+                    type: 'array',
+                    items: {
+                      type: 'object',
+                      properties: {
+                        rotulo: { type: 'string', description: 'Até 14 caracteres. Ex.: "Ano 10".' },
+                        valor: { type: 'number', description: 'Número puro, para a altura da barra.' },
+                        nota: { type: 'string', description: 'Como o valor aparece. Ex.: "R$ 2.590".' },
+                      },
+                      required: ['rotulo', 'valor'],
+                    },
+                  },
+                },
+              },
               visual: {
                 type: 'array',
                 items: { type: 'string' },
@@ -231,7 +251,7 @@ function outputToolSchema(count) {
 
 // O free tier da Groq limita ~8k tokens por minuto, então o prompt precisa ser
 // enxuto. `size` permite encolher ainda mais caso a API responda 413.
-function buildUserPrompt({ items, preferences, topPerformers, worstPerformers, count, niche, formats }, size = {}) {
+function buildUserPrompt({ items, preferences, topPerformers, worstPerformers, count, niche, formats, educativo }, size = {}) {
   const maxItems = size.maxItems ?? 15;
   const summaryLen = size.summaryLen ?? 90;
   const headlines = items
@@ -278,7 +298,21 @@ ${piores}
 Retenção é o que decide se o YouTube distribui: um vídeo com muitas views e
 retenção baixa performou pior do que parece.
 
-FORMATO DE CADA SHORT — um formato por short, na ordem. NÃO use o mesmo formato
+${
+  educativo
+    ? `SHORT 1 — EDUCATIVO, não notícia. Tema: "${educativo.title}"
+Pergunta a responder: ${educativo.summary}
+Explique o mecanismo de forma simples, com UM exemplo numérico concreto, como se
+explicasse a um amigo que não é do mercado. Sem jargão, sem recomendar
+investimento. O sourceLink deste short é exatamente "${educativo.link}".
+Preencha "grafico" com a comparação que ILUSTRA o exemplo (2 a 4 barras),
+sugestão de forma: ${JSON.stringify(educativo.conceito?.grafico || {})}.
+Em "quando", o trecho da narração onde o gráfico deve entrar.
+Os formatos abaixo valem para os shorts 2 em diante.
+
+`
+    : ''
+}FORMATO DE CADA SHORT — um formato por short, na ordem. NÃO use o mesmo formato
 em dois shorts deste lote:
 ${fs_
   .map(
@@ -293,7 +327,7 @@ Selecione os ${count} melhores temas dentre as manchetes acima (evite os indesej
 e entregue os shorts via a ferramenta 'entregar_shorts'.`;
 }
 
-async function generateWithClaude({ items, preferences, topPerformers, count, niche, llm, prompt, formats }) {
+async function generateWithClaude({ items, preferences, topPerformers, count, niche, llm, prompt, formats, educativo }) {
   const { default: Anthropic } = await import('@anthropic-ai/sdk');
   const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
   const tool = outputToolSchema(count);
@@ -304,7 +338,7 @@ async function generateWithClaude({ items, preferences, topPerformers, count, ni
     system: systemPrompt({ prompt }),
     tools: [tool],
     tool_choice: { type: 'tool', name: tool.name },
-    messages: [{ role: 'user', content: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats }) }],
+    messages: [{ role: 'user', content: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo }) }],
   });
 
   const block = resp.content.find((b) => b.type === 'tool_use');
@@ -340,11 +374,11 @@ const GEMINI_DEFAULT_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-2
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Uma chamada a um modelo específico do Gemini.
-async function callGemini(model, { items, preferences, topPerformers, count, niche, prompt, formats }) {
+async function callGemini(model, { items, preferences, topPerformers, count, niche, prompt, formats, educativo }) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`;
   const body = {
     system_instruction: { parts: [{ text: systemPrompt({ prompt }) }] },
-    contents: [{ role: 'user', parts: [{ text: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats }) }] }],
+    contents: [{ role: 'user', parts: [{ text: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo }) }] }],
     generationConfig: { responseMimeType: 'application/json', responseSchema: geminiSchema(), temperature: 0.9, maxOutputTokens: 4096 },
   };
   const res = await fetch(url, {
@@ -442,7 +476,7 @@ async function groqComplete(model, opts, size, budget) {
   const sys =
     systemPrompt(opts) +
     `\n\nResponda APENAS com um objeto JSON no formato ` +
-    `{"shorts":[{"theme","title","hook","script","cta","visual":[],"visualNoticia":[],"destaques":[{"quando","mostrar"}],"captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
+    `{"shorts":[{"theme","title","hook","script","cta","visual":[],"visualNoticia":[],"grafico":null,"destaques":[{"quando","mostrar"}],"captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
     `contendo exatamente ${count} itens.`;
   const user = buildUserPrompt(opts, size);
   const payload = {

@@ -8,6 +8,9 @@
   "cta": {
     "subscribeRate": 0.4
   },
+  "educativo": {
+    "rate": 0.25
+  },
   "video": {
     "type": "faceless",
     "width": 1080,
