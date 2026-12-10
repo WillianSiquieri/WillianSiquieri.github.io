@@ -639,5 +639,137 @@
       "brollClips": 6,
       "cortes": 7
     }
+  },
+  {
+    "id": "sh_mxgvk0yz5o7m",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:24:48.490Z",
+    "theme": "Finanças – Ordem de compra",
+    "title": "Como funciona a ordem de compra na bolsa",
+    "hook": "Aperta o botão e, de repente, a ação aparece na sua carteira.",
+    "script": "Quando você confirma a compra, o corretor envia a ordem ao mercado. O preço que você vê pode mudar um pouquinho até encontrar um vendedor. Se a ordem for de R$ 100 por ação, o sistema busca alguém disposto a vender a esse valor. Quem ganha? O investidor que conseguiu preço justo e o vendedor que recebeu o valor esperado. Quem perde? O corretor que paga a taxa de negociação e o investidor que aceitou um preço acima da média. Em que lado você está?",
+    "cta": "Quer entender mais sobre o que acontece nos bastidores do mercado? Inscreva‑se no canal e receba explicações simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 100 por ação",
+        "mostrar": "R$ 100"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Tempo de cada etapa",
+      "itens": [
+        "Envio",
+        "Casamento",
+        "Liquidação"
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "trading floor screens",
+      "server room blue lights",
+      "smartphone trading app",
+      "data center racks"
+    ],
+    "tags": [
+      "finanças",
+      "investimento",
+      "bolsa",
+      "ordem de compra",
+      "educativo"
+    ],
+    "captionKeywords": [
+      "ordem de compra",
+      "bolsa de valores",
+      "investimento",
+      "corretora"
+    ],
+    "sourceLink": "edu:ordem-mercado",
+    "rationale": "Escolha educativa que explica mecanismo financeiro sem viés político, atendendo ao pedido de conteúdo simples e relevante.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_mxgvk0yz5o7m.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxgvks1edtvn",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:24:48.490Z",
+    "theme": "Política monetária – Selic 12,50% em 2027",
+    "title": "Selic a 12,5% até 2027: o que muda no seu bolso",
+    "hook": "A taxa básica de juros vai ficar em 12,5% pelos próximos seis meses.",
+    "script": "O Banco Central decidiu manter a Selic em doze vírgula cinco por cento até o final de 2027. Primeiro, isso encarece o crédito, então empréstimos e financiamentos ficam mais caros. Depois, a poupança rende menos, reduzindo a renda dos investidores de renda fixa. Por fim, o dólar tende a subir, afetando o preço de importados. Nos próximos dias, fique de olho nas taxas de financiamento de carro e casa.",
+    "cta": "Quer saber como as mudanças nos juros impactam seu dinheiro? Inscreva‑se no canal e acompanhe as análises diárias.",
+    "destaques": [
+      {
+        "quando": "doze vírgula cinco por cento",
+        "mostrar": "12,5%"
+      },
+      {
+        "quando": "seis meses",
+        "mostrar": "6 meses"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "central bank building interior",
+      "interest rate chart rising",
+      "person reviewing loan contract",
+      "calculator with numbers",
+      "dollar bills on table"
+    ],
+    "tags": [
+      "juros",
+      "Selic",
+      "economia",
+      "finanças pessoais",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "Selic",
+      "juros",
+      "crédito",
+      "dólar",
+      "economia"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/selic-nas-alturas-por-mais-seis-meses-bv-aponta-quando-os-juros-devem-voltar-a-cair-jcav/",
+    "rationale": "Notícia de política monetária tem alta relevância para finanças pessoais, conecta juros, crédito e câmbio, seguindo formato de linha do tempo rápida.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxgvks1edtvn.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Central Bank of Brazil.jpg",
+          "autor": "Senado Federal",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=44812366"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    }
   }
 ]
