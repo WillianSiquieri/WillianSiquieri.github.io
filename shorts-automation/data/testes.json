@@ -1044,5 +1044,287 @@
       "brollClips": 6,
       "cortes": 6
     }
+  },
+  {
+    "id": "sh_mxgw6euhfgkp",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:42:12.905Z",
+    "theme": "Educação Financeira",
+    "title": "Por que seu empréstimo pode ficar mais caro que a poupança?",
+    "hook": "Entenda como a taxa Selic mexe no seu dinheiro!",
+    "script": "A Selic é a taxa básica de juros da economia. Quando você pega um empréstimo, o banco usa a Selic como referência para cobrar. Se a Selic está em 10% ao ano, seu empréstimo pode ficar em torno de 12% ao ano. Já a poupança rende menos, cerca de 6% ao ano quando a Selic está alta. Então, quanto maior a Selic, mais caro o crédito e menor o rendimento da poupança. Fique de olho na taxa para planejar seu bolso.",
+    "cta": "Quer mais dicas para não ser surpreendido pelos juros? Inscreva‑se no canal e acompanhe as explicações simples sobre economia todos os dias.",
+    "destaques": [
+      {
+        "quando": "Selic está em 10% ao ano",
+        "mostrar": "10%"
+      },
+      {
+        "quando": "rende menos, cerca de 6% ao ano",
+        "mostrar": "6%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Parcela de R$ 10 mil em 12x",
+      "quando": "Quando a Selic está em 10% ao ano",
+      "itens": [
+        {
+          "rotulo": "Selic 10%",
+          "valor": 12,
+          "nota": "12%"
+        },
+        {
+          "rotulo": "Selic 15%",
+          "valor": 17,
+          "nota": "17%"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "bank counter queue",
+      "person signing contract",
+      "government building columns",
+      "calculator receipts desk"
+    ],
+    "tags": [
+      "taxa selic",
+      "juros",
+      "empréstimo",
+      "poupança",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [
+      "taxa selic",
+      "juros",
+      "empréstimo",
+      "poupança",
+      "educação financeira"
+    ],
+    "sourceLink": "edu:selic",
+    "rationale": "Tema central de finanças pessoais, alta relevância e fácil explicação numérica, cumpre o formato educativo solicitado.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxgw6euhfgkp.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxgw75s3jyst",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:42:12.905Z",
+    "theme": "Política e Economia",
+    "title": "Antes: juros estáveis nos EUA. Depois: duas altas previstas para 2027",
+    "hook": "O que as novas projeções do Fed podem fazer com o seu dólar?",
+    "script": "O Federal Reserve acabou de sinalizar duas elevações de juros nos Estados Unidos em 2027. Antes, os investidores esperavam cortes para estimular a economia. Agora, com juros mais altos, o dólar tende a subir. Isso encarece as importações no Brasil e pressiona a inflação. Fique atento ao calendário do Fed: a próxima reunião é em março de 2027, quando a primeira alta pode acontecer.",
+    "cta": "Quer entender como as decisões do Fed afetam o seu bolso? Inscreva‑se no canal e acompanhe as análises de política monetária.",
+    "destaques": [
+      {
+        "quando": "duas elevações de juros",
+        "mostrar": "2 altas"
+      },
+      {
+        "quando": "próxima reunião é em março de 2027",
+        "mostrar": "Mar/2027"
+      }
+    ],
+    "visualNoticia": [
+      "Federal Reserve"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "federal reserve building exterior",
+      "us dollar bills close up",
+      "stock market screen rising",
+      "brazilian consumer paying with card"
+    ],
+    "tags": [
+      "Fed",
+      "juros",
+      "dólar",
+      "inflação",
+      "economia"
+    ],
+    "captionKeywords": [
+      "Fed",
+      "juros EUA",
+      "dólar",
+      "inflação Brasil",
+      "política monetária"
+    ],
+    "sourceLink": "https://exame.com/invest/mercados/fed-vira-a-chave-e-passa-a-sinalizar-duas-altas-de-juros-nos-eua-em-2027/",
+    "rationale": "Formato antes e depois, aborda política monetária internacional com impacto direto no Brasil, atende ao requisito de conteúdo de alta visualização.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 32,
+      "previewFile": "data/previews/sh_mxgw75s3jyst.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Federal Reserve Discount Rate during the Great Depression era.webp",
+          "autor": "Wikideas1",
+          "licenca": "CC0",
+          "pagina": "https://commons.wikimedia.org/?curid=174157650"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxgw7wv91g0n",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:42:12.905Z",
+    "theme": "Política Fiscal",
+    "title": "Quem ganha e quem perde com o aumento de impostos sobre big techs?",
+    "hook": "Descubra quem sai ganhando e quem perde com a nova taxa sobre gigantes da tecnologia.",
+    "script": "A Câmara dos Deputados aprovou um projeto que aumenta a tributação das big techs. Quem ganha são os cofres públicos, que recebem mais arrecadação. As empresas, como as plataformas de streaming e redes sociais, terão custos maiores e podem repassar parte disso aos anunciantes. Pequenos negócios que dependem de anúncios podem pagar mais por divulgação. Consumidores podem ver preços de serviços digitais subir. O próximo passo é a votação no Senado, prevista para o final do mês.",
+    "cta": "Quer saber como mudanças fiscais podem mexer no seu dia a dia? Inscreva‑se no canal e acompanhe as análises de política e finanças.",
+    "destaques": [
+      {
+        "quando": "mais arrecadação",
+        "mostrar": "+R$ 5 bi"
+      },
+      {
+        "quando": "custos maiores",
+        "mostrar": "+15%"
+      }
+    ],
+    "visualNoticia": [
+      "Câmara dos Deputados"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "parliament chamber interior",
+      "computer screen with ad dashboard",
+      "hand holding smartphone with app icons",
+      "tax document close up"
+    ],
+    "tags": [
+      "impostos",
+      "big tech",
+      "câmara",
+      "finanças públicas",
+      "consumidor"
+    ],
+    "captionKeywords": [
+      "big techs",
+      "impostos",
+      "câmara",
+      "tributação",
+      "consumidor"
+    ],
+    "sourceLink": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+    "rationale": "Formato quem ganha/quem perde, traz clareza sobre impacto fiscal, evita partidismo e foca no bolso do espectador.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 50,
+      "previewFile": "data/previews/sh_mxgw7wv91g0n.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Nikolas Ferreira na tribuna da Câmara dos Deputados em 2023.jpg",
+          "autor": "Pablo Valadares / Câmara dos Deputados",
+          "licenca": "CC BY 3.0",
+          "pagina": "https://commons.wikimedia.org/?curid=128718938"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 10
+    }
+  },
+  {
+    "id": "sh_mxgw946m4bfy",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:42:12.905Z",
+    "theme": "Câmbio e Inflação",
+    "title": "Dólar a R$ 6 pode disparar a inflação acima de 6% em 2027",
+    "hook": "Veja como a cotação do dólar pode acelerar a inflação nos próximos anos.",
+    "script": "Um estudo da EQI Research aponta que, se o dólar chegar a R$ 6, a inflação brasileira pode ultrapassar 6% em 2027. A alta do dólar encarece produtos importados, como eletrônicos e medicamentos, e eleva os custos de produção. Isso se reflete no preço final que você paga no supermercado. O estudo alerta que a tendência pode se consolidar se a política cambial não mudar. Observe a cotação do dólar nas próximas semanas para entender o risco.",
+    "cta": "Quer acompanhar como o câmbio afeta seu poder de compra? Inscreva‑se no canal e receba análises diárias de economia.",
+    "destaques": [
+      {
+        "quando": "dólar chegar a R$ 6",
+        "mostrar": "R$ 6"
+      },
+      {
+        "quando": "inflação pode ultrapassar 6% em 2027",
+        "mostrar": "► 6%"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "dollar bills on scale",
+      "supermarket shelf price tags",
+      "graph of exchange rate rising",
+      "consumer holding shopping bag"
+    ],
+    "tags": [
+      "dólar",
+      "inflação",
+      "câmbio",
+      "economia",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "dólar",
+      "inflação 2027",
+      "câmbio",
+      "EQI Research",
+      "preços"
+    ],
+    "sourceLink": "https://livecoins.com.br/dolar-a-r-6-pode-levar-inflacao-acima-de-6-em-2027-aponta-estudo-da-eqi-research/",
+    "rationale": "Formato linha do tempo rápida, aborda câmbio e inflação, tema de grande interesse e relevância para o público brasileiro.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxgw946m4bfy.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Edifício \"Sede\" do Banco Central do Brasil em Brasília.jpg",
+          "autor": "Banco Central do Brasil",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=170249769"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    }
   }
 ]
