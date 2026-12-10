@@ -631,9 +631,32 @@ async function generateWithGroq(opts) {
 // português natural e reescrever faria mais mal que bem.
 const escapeRe = (t) => String(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
+// Andaime do formato no título: "Mito: X – Realidade: Y", "Antes: X – Depois: Y",
+// "Passo 1: ... Passo 2: ...". A regra no prompt reduziu, mas não resolveu —
+// dois shorts foram publicados assim em 10/12. O segundo termo é o que carrega
+// a notícia, então é ele que vira o título.
+const ANDAIMES = [
+  /^\s*mito\s*:.*?[–—\-|.]\s*realidade\s*:\s*(.+)$/i,
+  /^\s*antes\s*:.*?[–—\-|.]\s*depois\s*:\s*(.+)$/i,
+  /^\s*passo\s*1\s*:.*?[–—\-|.]\s*passo\s*2\s*:\s*(.+)$/i,
+];
+
+function tiraAndaime(t) {
+  for (const re of ANDAIMES) {
+    const m = t.match(re);
+    // Sobra curta demais não é título: melhor manter o original.
+    if (m && m[1].trim().length >= 15) return m[1].trim();
+  }
+  return t;
+}
+
 export function limparTitulo(titulo, formatos) {
   const lista = (formatos?.length ? formatos : FORMATOS).map((f) => f.nome).filter(Boolean);
-  let t = String(titulo || '').trim();
+  const original = String(titulo || '').trim();
+  // Tirar o andaime já produz um título válido: ele passa a ser a base, e é
+  // para ele que os cortes abaixo desistem — não para o original com "Mito:".
+  const base = tiraAndaime(original);
+  let t = base;
   for (const nome of lista) {
     const n = escapeRe(nome);
     const prefixo = new RegExp(`^${n}\\s*(?::|[-—,]|d[aeo]s?|da|do|de|na|no|em)?\\s*`, 'i');
@@ -642,15 +665,15 @@ export function limparTitulo(titulo, formatos) {
     if (prefixo.test(t)) { t = t.replace(prefixo, ''); break; }
   }
   t = t.replace(/^[\s:,\-—]+/, '').trim();
-  if (!t) return String(titulo || '').trim();
+  if (!t) return base;
   // Se o que sobrou começa por conectivo, o corte deixou a frase manca
   // ("Quem ganha e quem perde com a alta do Bitcoin" → "Com a alta do Bitcoin").
   // Nesse caso o título original é melhor: desiste.
   if (/^(com|de|da|do|das|dos|em|na|no|nas|nos|para|por|sobre|ap[óo]s|entre|e|ou|que|a|o|as|os)\b/i.test(t)) {
-    return String(titulo || '').trim();
+    return base.charAt(0).toUpperCase() + base.slice(1);
   }
   const limpo = t.charAt(0).toUpperCase() + t.slice(1);
-  if (limpo !== String(titulo || '').trim()) warn(`Título tinha o nome do formato; ajustado para "${limpo}"`);
+  if (limpo !== original) warn(`Título tinha o molde do formato; ajustado para "${limpo}"`);
   return limpo;
 }
 
