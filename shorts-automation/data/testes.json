@@ -1,171 +1,5 @@
 [
   {
-    "id": "sh_mxfd3y8v50oh",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:00:20.628Z",
-    "theme": "Investimentos",
-    "title": "Qual a melhor aposta para 2027 segundo a XP?",
-    "hook": "Onde devo investir em 2027?",
-    "script": "A XP recomenda manter a carteira neutra em ações e focar em títulos atrelados ao IPCA mais um. Eles acreditam que a inflação vai pesar e que a renda fixa protege o poder de compra. Essa estratégia reduz risco e garante retorno acima da inflação, sem precisar apostar em ações voláteis.",
-    "cta": "Quer mais dicas de investimento que protegem seu dinheiro? Inscreva‑se no canal e acompanhe as recomendações diárias.",
-    "destaques": [
-      {
-        "quando": "IPCA mais um",
-        "mostrar": "IPCA+1"
-      }
-    ],
-    "tags": [],
-    "captionKeywords": [],
-    "sourceLink": "https://www.seudinheiro.com/2026/bolsa-dolar/neutro-em-acoes-e-focado-em-ipca-veja-onde-investir-em-2027-segundo-a-xp-mlim/",
-    "rationale": "Assunto de investimento com foco em renda fixa, alinhado ao interesse do público e sem tom partidário.",
-    "aiProvider": "groq",
-    "formato": "pergunta e resposta direta",
-    "duracaoPedida": "20–28s",
-    "video": {
-      "rendered": true,
-      "durationSec": 28,
-      "previewFile": "data/previews/sh_mxfd3y8v50oh.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-AntonioNeural",
-      "ttsRate": "+12%",
-      "comCta": true,
-      "brollClips": 6,
-      "cortes": 6
-    }
-  },
-  {
-    "id": "sh_mxfdg6bzfebc",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:10:09.551Z",
-    "theme": "Multa de R$ 5 milhões em disputa de Bitcoin no Brasil",
-    "title": "Multa de 5 milhões na disputa de Bitcoin: entenda o impacto",
-    "hook": "Cinco milhões de reais em multa.",
-    "script": "Um juiz de São Paulo multou gestores de uma disputa envolvendo Bitcoin em cinco milhões de reais. A penalidade veio porque o Stark Bank não cumpriu ordem de prazo de 48 horas. Essa cobrança eleva o custo de processos judiciais no cripto, fazendo investidores repensarem a segurança de operar no Brasil. Agora, quem tem carteira de cripto deve ficar atento a possíveis custos adicionais em disputas legais.",
-    "cta": "Quer saber como decisões judiciais afetam seu investimento em cripto? Inscreva-se no canal e acompanhe as análises diárias.",
-    "destaques": [
-      {
-        "quando": "cinco milhões de reais",
-        "mostrar": "R$ 5 mi"
-      }
-    ],
-    "visualNoticia": [
-      "Stark Bank",
-      "juiz de São Paulo"
-    ],
-    "tags": [
-      "cripto",
-      "multas",
-      "Stark Bank",
-      "justiça",
-      "investimento"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://livecoins.com.br/disputa-na-brasil-bitcoin-gera-multa-pessoal-de-r-5-milhoes-a-gestores-e-prazo-de-48h-ao-stark-bank/",
-    "rationale": "Notícia de política econômica que afeta diretamente investidores de cripto, trazendo número relevante e impacto no bolso.",
-    "aiProvider": "groq",
-    "formato": "número que choca",
-    "duracaoPedida": "22–32s",
-    "video": {
-      "rendered": true,
-      "durationSec": 34,
-      "previewFile": "data/previews/sh_mxfdg6bzfebc.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "+6%",
-      "comCta": true,
-      "creditos": [],
-      "brollClips": 6,
-      "cortes": 7
-    }
-  },
-  {
-    "id": "sh_mxfdh3236obv",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:10:09.551Z",
-    "theme": "Bolsas de Nova York sobem esperando decisão do Fed",
-    "title": "Wall Street sobe: por que o Fed muda seu bolso?",
-    "hook": "Por que a bolsa americana está em alta?",
-    "script": "As bolsas de Nova York fecharam em alta depois que o mercado sentiu alívio no setor de tecnologia. O motivo principal foi a expectativa de que o Federal Reserve possa reduzir a taxa de juros em breve. Quando o Fed baixa a taxa, o crédito fica mais barato, impulsionando empresas e, consequentemente, ações. Isso pode melhorar rendimentos de fundos que você acompanha.",
-    "cta": "Quer entender como a política do Fed influencia seus investimentos? Inscreva‑se no canal e receba análises como esta todos os dias.",
-    "destaques": [],
-    "visualNoticia": [
-      "Federal Reserve"
-    ],
-    "tags": [
-      "bolsa",
-      "Fed",
-      "taxa de juros",
-      "investimento",
-      "Wall Street"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://www.moneytimes.com.br/bolsas-de-ny-fecham-em-alta-com-alivio-do-setor-de-tecnologia-e-a-espera-do-fed-davs/",
-    "rationale": "Tema de política monetária internacional com repercussão nos mercados, relevante para investidores brasileiros.",
-    "aiProvider": "groq",
-    "formato": "pergunta e resposta direta",
-    "duracaoPedida": "20–28s",
-    "video": {
-      "rendered": true,
-      "durationSec": 27,
-      "previewFile": "data/previews/sh_mxfdh3236obv.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "-4%",
-      "comCta": false,
-      "creditos": [],
-      "brollClips": 6,
-      "cortes": 6
-    }
-  },
-  {
-    "id": "sh_mxfdhtj8jxc1",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:10:09.551Z",
-    "theme": "Amazon aposta em entrega ultra‑rápida no Natal",
-    "title": "Mito da entrega lenta da Amazon: a realidade do Natal",
-    "hook": "Todo mundo acha que a Amazon entrega tudo em dias.",
-    "script": "Muitos pensam que a Amazon não consegue acelerar entregas no período natalino. Na verdade, a empresa vai lançar um serviço que entrega produtos em quinze minutos, incluindo brinquedos de até setenta reais. Essa velocidade vem de centros logísticos perto das grandes cidades e de parceria com transportadoras locais. O efeito é que você pode comprar presentes de última hora sem risco de atrasos, mas o preço pode subir em itens de entrega ultra‑rápida.",
-    "cta": "Quer ficar por dentro de como grandes empresas mudam a forma de comprar? Inscreva‑se no canal e acompanhe as novidades do mercado.",
-    "destaques": [
-      {
-        "quando": "quinze minutos",
-        "mostrar": "15 min"
-      },
-      {
-        "quando": "setenta reais",
-        "mostrar": "R$ 70"
-      }
-    ],
-    "visualNoticia": [
-      "Amazon"
-    ],
-    "tags": [
-      "Amazon",
-      "logística",
-      "Natal",
-      "entrega rápida",
-      "consumo"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://exame.com/invest/mercados/da-uva-passa-em-15-minutos-ao-brinquedo-de-ate-r-70-como-a-amazon-vai-superar-os-rivais-no-natal/",
-    "rationale": "Notícia de economia e consumo que mostra mudança de estratégia de grande empresa, com números claros e impacto direto no consumidor.",
-    "aiProvider": "groq",
-    "formato": "mito contra realidade",
-    "duracaoPedida": "25–33s",
-    "video": {
-      "rendered": true,
-      "durationSec": 29,
-      "previewFile": "data/previews/sh_mxfdhtj8jxc1.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "+12%",
-      "comCta": false,
-      "creditos": [],
-      "brollClips": 6,
-      "cortes": 6
-    }
-  },
-  {
     "id": "sh_mxfdlnp2dfv5",
     "status": "draft",
     "createdAt": "2026-12-09T00:14:25.334Z",
@@ -1820,6 +1654,276 @@
       "creditos": [],
       "brollClips": 6,
       "cortes": 8
+    }
+  },
+  {
+    "id": "sh_mxgws44o8rv3",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:59:05.448Z",
+    "theme": "Spread bancário",
+    "title": "Por que o banco paga 2% e cobra 12%?",
+    "hook": "Você sabia que o banco paga menos do que cobra?",
+    "script": "Imagine que você deixa R$ 1 mil na poupança e recebe 2% ao ano, ou seja, R$ 20. Agora, peça um empréstimo de R$ 1 mil e o banco cobra 12% ao ano, R$ 120. A diferença, R$ 100, é o spread. Esse valor cobre custos operacionais, risco e ainda gera lucro para a instituição. No seu bolso, isso significa que você paga muito mais para financiar compras do que ganha guardando dinheiro.",
+    "cta": "Quer entender mais truques que afetam seu dinheiro? Inscreva-se no canal e fique por dentro das explicações simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 1 mil",
+        "mostrar": "R$ 1 mil"
+      },
+      {
+        "quando": "2% ao ano",
+        "mostrar": "2 %"
+      },
+      {
+        "quando": "12% ao ano",
+        "mostrar": "12 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "O que o banco paga e cobra",
+      "quando": "A diferença, R$ 100, é o spread.",
+      "itens": [
+        {
+          "rotulo": "Paga",
+          "valor": 20,
+          "nota": "R$ 20"
+        },
+        {
+          "rotulo": "Cobra",
+          "valor": 120,
+          "nota": "R$ 120"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "bank facade building",
+      "atm machine person",
+      "contract papers pen",
+      "city financial district"
+    ],
+    "tags": [
+      "spread",
+      "banco",
+      "juros",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "spread bancário",
+      "juros",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:spread",
+    "rationale": "Explicação clara de conceito financeiro central, alto interesse e impacto direto no bolso do espectador.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxgws44o8rv3.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxgwsqtmf1gl",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:59:05.448Z",
+    "theme": "Selic 12,5% em 2027",
+    "title": "Selic a 12,5%: o que muda no seu investimento?",
+    "hook": "A taxa de juros vai ficar em 12,5% até 2027!",
+    "script": "O Banco Central projetou a Selic em doze ponto cinco por cento ao ano pelos próximos seis meses. Com juros altos, o rendimento da renda fixa sobe, mas o crédito fica mais caro. Quem tem dinheiro investido em títulos públicos ganha mais. Já quem precisa de empréstimo paga mais nas parcelas. Fique de olho: o próximo ajuste pode aparecer no Copom de junho.",
+    "cta": "Se você acompanha como a taxa Selic afeta seus investimentos, inscreva-se no canal e receba análises diárias.",
+    "destaques": [
+      {
+        "quando": "doze ponto cinco por cento",
+        "mostrar": "12,5 %"
+      },
+      {
+        "quando": "seis meses",
+        "mostrar": "6 meses"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "central bank building",
+      "interest rate board",
+      "person holding bond certificate",
+      "calculator on desk"
+    ],
+    "tags": [
+      "selic",
+      "juros",
+      "investimento",
+      "economia"
+    ],
+    "captionKeywords": [
+      "Selic 2027",
+      "juros altos",
+      "renda fixa"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/selic-nas-alturas-por-mais-seis-meses-bv-aponta-quando-os-juros-devem-voltar-a-cair-jcav/",
+    "rationale": "Tema de política monetária com forte repercussão e impacto direto nos rendimentos e custos de crédito dos espectadores.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxgwsqtmf1gl.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Edifício sede do Banco Central do Brasil (16011635094).jpg",
+          "autor": "Senado Federal",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=40450474"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxgwtfs08ai6",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:59:05.448Z",
+    "theme": "Fed sinaliza duas altas de juros em 2027",
+    "title": "Fed aumenta juros: Bitcoin despenca 10%",
+    "hook": "O Fed acabou de anunciar outra alta de juros nos EUA!",
+    "script": "A decisão unânime elevou a taxa para quatro ponto dois e cinco por cento, sinalizando mais duas subidas ainda em 2027. O custo de capital nos EUA sobe, reduzindo o apetite por ativos de risco. O Bitcoin reagiu imediatamente, caindo cerca de dez por cento, de US$ 55 mil para US$ 49,5 mil. Investidores que preferem estabilidade perderam, enquanto quem busca oportunidades de compra viu chance. E você, está preparado para a volatilidade?",
+    "cta": "Quer entender como decisões externas mexem no seu portfólio? Inscreva-se no canal e acompanhe as análises diárias.",
+    "destaques": [
+      {
+        "quando": "quatro ponto dois e cinco por cento",
+        "mostrar": "4,25 %"
+      },
+      {
+        "quando": "dez por cento",
+        "mostrar": "▼ 10 %"
+      },
+      {
+        "quando": "US$ 55 mil",
+        "mostrar": "US$ 55 mil"
+      }
+    ],
+    "visualNoticia": [
+      "Federal Reserve"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "federal reserve building",
+      "stock market ticker",
+      "bitcoin chart falling",
+      "person watching screen"
+    ],
+    "tags": [
+      "fed",
+      "juros",
+      "bitcoin",
+      "mercado"
+    ],
+    "captionKeywords": [
+      "Fed",
+      "juros EUA",
+      "Bitcoin",
+      "volatilidade"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/fed-sobe-juros-nos-eua-e-sinaliza-mais-duas-altas-em-2027-bitcoin-cai-e-perde-os-us-50-mil/",
+    "rationale": "Combina política monetária internacional com cripto, gerando alto interesse e explicação de efeito no bolso.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 38,
+      "previewFile": "data/previews/sh_mxgwtfs08ai6.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Federal Reserve balance sheet.png",
+          "autor": "FRED",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=111567210"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 8
+    }
+  },
+  {
+    "id": "sh_mxgwu703k007",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:59:05.448Z",
+    "theme": "Dólar a R$ 6 e inflação 2027",
+    "title": "Dólar a seis reais pode levar a inflação acima de seis por cento",
+    "hook": "Um dólar a seis reais pode mudar tudo na sua conta!",
+    "script": "Um estudo da EQI Research mostrou que, se o dólar fechar em seis reais, a pressão inflacionária pode subir para mais de seis por cento em 2027. A moeda mais cara encarece produtos importados, energia e alimentos. Seu poder de compra diminui e o custo de vida sobe. Fique atento ao câmbio: ele pode ser o primeiro sinal de que os preços vão acelerar nos próximos anos.",
+    "cta": "Quer saber como o câmbio afeta seu bolso? Inscreva-se no canal e acompanhe as previsões econômicas diariamente.",
+    "destaques": [
+      {
+        "quando": "seis reais",
+        "mostrar": "R$ 6"
+      },
+      {
+        "quando": "seis por cento",
+        "mostrar": "6 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "exchange rate board",
+      "shopping cart with price tags",
+      "family budgeting table",
+      "city skyline"
+    ],
+    "tags": [
+      "dólar",
+      "inflação",
+      "câmbio",
+      "economia"
+    ],
+    "captionKeywords": [
+      "dólar",
+      "inflação 2027",
+      "câmbio"
+    ],
+    "sourceLink": "https://livecoins.com.br/dolar-a-r-6-pode-levar-inflacao-acima-de-6-em-2027-aponta-estudo-da-eqi-research/",
+    "rationale": "Aborda moeda e inflação, tema de alta relevância para o público brasileiro, com impacto direto no custo de vida.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 26,
+      "previewFile": "data/previews/sh_mxgwu703k007.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
     }
   }
 ]
