@@ -68,6 +68,16 @@ export function brollAvailable() {
 // assunto específico (uma commodity, um prédio, uma multidão) a foto encaixa
 // melhor. Com movimento lento de câmera parece intencional, não improviso.
 
+// Imagem datada envelhece o short na hora. O acervo gratuito esta cheio de
+// material de 2020-2021: uma explicacao sobre Selic veio ilustrada com pessoas
+// de mascara cirurgica, o que nao tem nada a ver com o texto e marca o video
+// como requentado. O slug da pagina do Pexels descreve a cena ("a-woman-wearing
+// -a-face-mask-..."), entao da para barrar pelo proprio endereco.
+const CENA_DATADA =
+  /face[-_ ]?mask|wearing[-_ ]a[-_ ]mask|surgical[-_ ]mask|covid|corona[-_ ]?virus|pandemic|quarantine|lockdown|social[-_ ]distan|hand[-_ ]sanitiz|vaccin|\bppe\b/i;
+
+const cenaDatada = (u) => CENA_DATADA.test(String(u || ''));
+
 async function pexelsVideos(key, q) {
   const url = `https://api.pexels.com/videos/search?query=${encodeURIComponent(q)}&orientation=portrait&size=medium&per_page=20`;
   const res = await fetch(url, { headers: { Authorization: key }, signal: AbortSignal.timeout(20000) });
@@ -75,6 +85,7 @@ async function pexelsVideos(key, q) {
   const data = await res.json();
   return (data.videos || [])
     .filter((v) => v.video_files?.length)
+    .filter((v) => !cenaDatada(v.url))
     .map((v) => {
       const f =
         v.video_files.filter((x) => (x.height || 0) >= (x.width || 0))
@@ -91,6 +102,7 @@ async function pexelsFotos(key, q) {
   const data = await res.json();
   return (data.photos || [])
     .filter((f) => f.src?.portrait || f.src?.original)
+    .filter((f) => !cenaDatada(f.url) && !cenaDatada(f.alt))
     .map((f) => ({ id: `pxf-${f.id}`, tipo: 'foto', url: f.src.portrait || f.src.original, w: f.width, h: f.height, fonte: 'pexels' }));
 }
 
@@ -193,7 +205,7 @@ async function wikimedia(q) {
     // Precisa ser razoavelmente grande: foto pequena fica borrada em 1080x1920.
     if ((ii.width || 0) < 800) { motivos.pequena++; continue; }
     const tituloArquivo = String(p.title || '').replace(/^File:/, '');
-    if (TITULO_LIXO.test(tituloArquivo)) { motivos.lixo++; continue; }
+    if (TITULO_LIXO.test(tituloArquivo) || cenaDatada(tituloArquivo)) { motivos.lixo++; continue; }
     if (!tituloCombina(tituloArquivo, q)) { motivos.foraDoTema++; continue; }
     out.push({
       id: `wm-${p.pageid}`,
