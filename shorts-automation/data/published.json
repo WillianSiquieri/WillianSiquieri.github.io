@@ -3058,5 +3058,238 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-10T12:49:21.142Z"
+  },
+  {
+    "id": "sh_mxi6tepi5dh",
+    "status": "published",
+    "createdAt": "2026-12-10T23:27:48.150Z",
+    "theme": "Câmbio",
+    "title": "Por que o dólar pode passar de R$5,00 para R$6,00 em um dia?",
+    "hook": "Quer entender por que o dólar pula todo dia?",
+    "script": "O preço do dólar muda a cada minuto porque compradores e vendedores negociam em tempo real. Se a procura por dólares sobe – por exemplo, exportadores precisam converter mais lucro – o preço sobe. Imagine que hoje você compra US$1.000 por R$5,00 cada, gastando R$5 mil. Amanhã, com mais gente querendo dólares, o preço chega a R$6,00. Seu mesmo US$1.000 agora custa R$6 mil. Essa variação afeta o preço de importados, viagens e até a conta de luz, que vem em dólar.",
+    "cta": "Quer saber como essas oscilações mexem no seu bolso? Inscreva‑se no canal e fique por dentro das variações do câmbio todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$5,00 cada",
+        "mostrar": "R$ 5,00"
+      },
+      {
+        "quando": "R$6,00",
+        "mostrar": "R$ 6,00"
+      },
+      {
+        "quando": "US$1.000",
+        "mostrar": "US$ 1 000"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Custo de US$ 1.000 em reais",
+      "quando": "Seu mesmo US$1.000 agora custa R$6 mil",
+      "itens": [
+        {
+          "rotulo": "R$5,00",
+          "valor": 5000,
+          "nota": "R$ 5 mil"
+        },
+        {
+          "rotulo": "R$6,00",
+          "valor": 6000,
+          "nota": "R$ 6 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "currency exchange office",
+      "traveler airport counter",
+      "cargo port container",
+      "hands counting cash"
+    ],
+    "tags": [
+      "câmbio",
+      "dólar",
+      "finanças",
+      "Brasil",
+      "economia"
+    ],
+    "captionKeywords": [
+      "câmbio",
+      "dólar",
+      "variação",
+      "preço",
+      "importação"
+    ],
+    "sourceLink": "edu:cambio",
+    "rationale": "Educa o público sobre o mecanismo diário do dólar, usando exemplo numérico simples e destaca impacto direto no bolso, atendendo ao pedido de conteúdo educativo sem recomendação de investimento.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 32,
+      "previewFile": "data/previews/sh_mxi6tepi5dh.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 7
+    },
+    "youtubeId": "S9ynpwt6ObE",
+    "previewUrl": "https://youtube.com/shorts/S9ynpwt6ObE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-10T23:27:48.150Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxi6u49ic95",
+    "status": "published",
+    "createdAt": "2026-12-10T23:27:48.150Z",
+    "theme": "Ajuste Fiscal",
+    "title": "Mito: o ajuste fiscal corta seu salário – Realidade: só R$ 100 bi no bolso do governo",
+    "hook": "Todo mundo acha que o ajuste fiscal vai reduzir seu salário imediatamente.",
+    "script": "A crença popular é que o novo ajuste fiscal vai cortar gastos e baixar seu contracheque. Na prática, o Congresso aprovou um pacote de R$ 100 bilhões para equilibrar as contas. Esse valor representa menos de 0,5% do PIB e será usado principalmente para pagar juros da dívida e melhorar a arrecadação. Portanto, a maioria das despesas do seu dia a dia – como saúde e educação – não sente corte imediato. O que você pode fazer? Aproveite para revisar seu planejamento financeiro, pois a estabilidade fiscal pode evitar surpresas com juros mais altos no futuro.",
+    "cta": "Quer entender como as decisões do Congresso podem afetar seu orçamento? Inscreva‑se no canal e acompanhe as notícias que realmente impactam seu bolso.",
+    "destaques": [
+      {
+        "quando": "R$ 100 bilhões",
+        "mostrar": "R$ 100 bi"
+      },
+      {
+        "quando": "menos de 0,5% do PIB",
+        "mostrar": "<0,5%>"
+      }
+    ],
+    "visualNoticia": [
+      "Câmara dos Deputados"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "parliament building interior",
+      "hands holding bills",
+      "calculator with numbers",
+      "government budget document",
+      "person reviewing personal finances"
+    ],
+    "tags": [
+      "ajuste fiscal",
+      "política",
+      "economia",
+      "Brasil",
+      "finanças"
+    ],
+    "captionKeywords": [
+      "ajuste fiscal",
+      "governo",
+      "orçamento",
+      "impostos",
+      "Brasil"
+    ],
+    "sourceLink": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+    "rationale": "Aplica o formato mito vs realidade a um tema político‑econômico de alto interesse, explicando o impacto real no bolso sem tom partidário, atendendo ao foco de finanças do canal.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 50,
+      "previewFile": "data/previews/sh_mxi6u49ic95.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 10
+    },
+    "youtubeId": "TWkcg1wlASI",
+    "previewUrl": "https://youtube.com/shorts/TWkcg1wlASI",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-10T23:27:48.150Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxi6ux3w93cm",
+    "status": "published",
+    "createdAt": "2026-12-10T23:27:48.150Z",
+    "theme": "Capacidade de Mercado da BlackRock",
+    "title": "Antes: mercado limitado – Depois: a BlackRock vê capacidade extraordinária no Brasil",
+    "hook": "O Brasil acabou de ganhar um voto de confiança de um dos maiores gestores de ativos do mundo.",
+    "script": "Até pouco tempo, analistas diziam que o mercado local era pequeno demais para atrair fundos gigantes. Hoje, Axel Christensen, da BlackRock, afirma que o Brasil tem capacidade de mercado extraordinária, com potencial de captar dezenas de bilhões de reais em novos investimentos. Essa mudança vem da combinação de juros ainda atrativos, estabilidade institucional e um público de investidores cada vez mais sofisticado. O próximo marco? A expectativa de novos fundos internacionais entrando no país ainda em 2027.",
+    "cta": "Quer acompanhar como esses grandes fundos podem mudar a rentabilidade dos seus investimentos? Inscreva‑se no canal e receba análises como esta diariamente.",
+    "destaques": [
+      {
+        "quando": "capacidade de mercado extraordinária",
+        "mostrar": "Cap. extraordinária"
+      },
+      {
+        "quando": "dezenas de bilhões de reais",
+        "mostrar": "≈ R$ 10 bi+"
+      },
+      {
+        "quando": "2027",
+        "mostrar": "2027"
+      }
+    ],
+    "visualNoticia": [
+      "BlackRock headquarters"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "skyscraper office building",
+      "financial analyst looking at screen",
+      "chart with upward arrow",
+      "investment fund logo blurred",
+      "Brazil flag overlay on market graph"
+    ],
+    "tags": [
+      "BlackRock",
+      "investimentos",
+      "Brasil",
+      "mercado financeiro",
+      "finanças"
+    ],
+    "captionKeywords": [
+      "BlackRock",
+      "investimento",
+      "Brasil",
+      "mercado",
+      "capacidade"
+    ],
+    "sourceLink": "https://exame.com/invest/mercados/brasil-tem-capacidade-de-mercado-local-extraordinaria-diz-estrategista-da-blackrock/",
+    "rationale": "Utiliza o formato antes e depois para mostrar a mudança de percepção sobre o mercado brasileiro, ligando a notícia ao impacto potencial nos investidores, mantendo o foco em finanças e evitando viés político.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 43,
+      "previewFile": "data/previews/sh_mxi6ux3w93cm.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 9
+    },
+    "youtubeId": "HWUeOdY_T90",
+    "previewUrl": "https://youtube.com/shorts/HWUeOdY_T90",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-10T23:27:48.150Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
