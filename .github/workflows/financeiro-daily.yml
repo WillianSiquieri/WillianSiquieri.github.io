@@ -1,0 +1,52 @@
+name: Minuto Financeiro · Ciclo diário
+
+# Chamador fino para o canal financeiro, no mesmo molde do Minuto Bíblico.
+#
+# Por que este arquivo existe: o agendamento do canal financeiro morava dentro
+# de shorts-daily.yml, que também é `workflow_call`. Esse era o ÚNICO workflow
+# do repositório que acumulava as duas coisas — e era o único cujo `schedule`
+# parou de disparar (nada nos dias 01, 09 e 10/12), enquanto Roupas, Bíblico e
+# "Publicar aprovados" dispararam normalmente nos mesmos dias. Não havia run
+# cancelado, pulado nem na fila: o GitHub simplesmente não criava o run.
+# Separar o agendamento do workflow reutilizável segue o padrão que comprovada-
+# mente funciona aqui.
+#
+# São quatro horários porque o agendamento do GitHub é "melhor esforço" e já
+# atrasou horas neste repositório. Disparo repetido é inofensivo: a trava de
+# cota no cycle.js gera só o que falta para `shortsPerDay` no dia e encerra em
+# silêncio quando o dia já está completo.
+on:
+  schedule:
+    - cron: '23 11 * * *' # ~08:23 BRT
+    - cron: '41 15 * * *' # ~12:41 BRT
+    - cron: '17 20 * * *' # ~17:17 BRT
+    - cron: '09 23 * * *' # ~20:09 BRT — última rede do dia
+  workflow_dispatch:
+    inputs:
+      count:
+        description: 'Quantos shorts gerar (sobrescreve a config)'
+        required: false
+        default: ''
+      force:
+        description: 'Gerar mesmo com o modo pausado / cota cumprida'
+        type: boolean
+        required: false
+        default: false
+      no_upload:
+        description: 'Não enviar ao YouTube (só render/preview, para testes)'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  ciclo:
+    uses: ./.github/workflows/shorts-daily.yml
+    secrets: inherit
+    with:
+      channel: financeiro
+      count: ${{ github.event.inputs.count || '' }}
+      force: ${{ github.event.inputs.force == 'true' }}
+      no_upload: ${{ github.event.inputs.no_upload == 'true' }}

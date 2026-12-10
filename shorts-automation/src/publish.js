@@ -25,11 +25,24 @@ async function setPublic(youtube, videoId) {
   });
 }
 
+// Vídeo que não existe mais é o estado que a rejeição queria: tratar isso como
+// falha travava o workflow para sempre. Onze rejeições antigas, cujos vídeos já
+// tinham sumido do YouTube, faziam "Publicar aprovados" terminar com exit 1 a
+// cada seis horas — e, como nunca davam certo, nunca saíam da fila.
+const sumiu = (e) =>
+  e?.code === 404 ||
+  e?.response?.status === 404 ||
+  /cannot be found|videoNotFound|not found/i.test(e?.message || '');
+
 async function deleteVideo(youtube, videoId) {
   try {
     await youtube.videos.delete({ id: videoId });
     return true;
   } catch (e) {
+    if (sumiu(e)) {
+      log(`${videoId} já não existe no YouTube — rejeição considerada aplicada.`);
+      return true;
+    }
     warn(`Não foi possível deletar ${videoId}:`, e.message);
     return false;
   }
