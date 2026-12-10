@@ -5,6 +5,8 @@
 // IA é paga, e não há rasterizador garantido no runner — então o gráfico é
 // desenhado em vetor dentro do ASS, que o pipeline já queima no vídeo.
 //
+import { warn } from '../util.js';
+
 // O ASS aceita path de desenho ({\p1}m x y l ...{\p0}), posicionamento absoluto
 // e tempo por evento. Dá barra, rótulo e valor sem dependência nova e sem custo.
 
@@ -34,7 +36,15 @@ export function eventosGrafico(grafico, janela, msToAss, assEscape) {
     .map((it) => ({ rotulo: String(it?.rotulo || '').slice(0, 14), valor: num(it?.valor), nota: it?.nota }))
     .filter((it) => it.rotulo && it.valor !== null)
     .slice(0, 4);
-  if (itens.length < 2) return ''; // um dado só não é comparação
+  if (itens.length < 2) {
+    const crus = (grafico?.itens || []).length;
+    if (crus >= 2) {
+      // Já aconteceu: o modelo devolveu os rótulos como strings puras, copiando
+      // o exemplo do prompt, e nenhum item tinha número.
+      warn(`Gráfico "${grafico?.titulo || '?'}" não desenhado: ${crus} item(ns) sem valor numérico.`);
+    }
+    return '';
+  }
 
   const { start, end } = janela;
   const dur = Math.max(1500, end - start);

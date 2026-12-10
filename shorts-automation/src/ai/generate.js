@@ -305,8 +305,14 @@ Pergunta a responder: ${educativo.summary}
 Explique o mecanismo de forma simples, com UM exemplo numérico concreto, como se
 explicasse a um amigo que não é do mercado. Sem jargão, sem recomendar
 investimento. O sourceLink deste short é exatamente "${educativo.link}".
-Preencha "grafico" com a comparação que ILUSTRA o exemplo (2 a 4 barras),
-sugestão de forma: ${JSON.stringify(educativo.conceito?.grafico || {})}.
+Preencha "grafico" com a comparação que ILUSTRA o exemplo, 2 a 4 barras. Cada
+item precisa de "rotulo" (curto), "valor" (NÚMERO, define a altura da barra) e
+"nota" (como o valor aparece na tela). Exatamente nesta forma:
+  {"titulo":"R$ 1.000 a 10% ao ano","quando":"depois de dez anos",
+   "itens":[{"rotulo":"Ano 1","valor":1000,"nota":"R$ 1.000"},
+            {"rotulo":"Ano 10","valor":2590,"nota":"R$ 2.590"}]}
+O gráfico deste short deve comparar: ${(educativo.conceito?.grafico?.itens || []).join(' x ')}${educativo.conceito?.grafico?.titulo ? ` (título sugerido: "${educativo.conceito.grafico.titulo}")` : ''}.
+Os VALORES são você quem calcula — item sem número não é desenhado.
 Em "quando", o trecho da narração onde o gráfico deve entrar.
 Os formatos abaixo valem para os shorts 2 em diante.
 
@@ -553,7 +559,11 @@ async function generateWithGroq(opts) {
   for (let i = 0; i < models.length; i++) {
     const model = models[i];
     // Saída: 1200 tokens cobrem com folga 1 roteiro em JSON.
-    let budget = Math.min(1200, 400 * Math.max(1, count) + 400);
+    // O schema cresceu (visual, visualNoticia, destaques, grafico), e 1200 tokens
+    // truncavam o lote: pedindo 4 shorts vinham 2. Entrada medida com o bloco
+    // educativo e 12 manchetes fica em ~3.700, logo 2.400 de saída mantém o
+    // total em ~6.100, abaixo do ITPM de 7.000 e do TPM de 8.000.
+    let budget = Math.min(2400, 500 * Math.max(1, count) + 500);
     let size = { maxItems: 12, summaryLen: 55 };
 
     for (let attempt = 1; attempt <= 4; attempt++) {
