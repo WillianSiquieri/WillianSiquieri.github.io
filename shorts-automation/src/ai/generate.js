@@ -81,7 +81,10 @@ Regras do roteiro:
 - O nome do formato é instrução INTERNA. Nunca escreva o nome dele no "title",
   no "hook" nem no "script" — título como "Linha do tempo rápida da alta do
   IPCA" ou "Dólar: mito ou realidade?" entrega o molde e soa artificial. O
-  formato define a ESTRUTURA do roteiro, não o texto que aparece.
+  formato define a ESTRUTURA do roteiro, não o texto que aparece. Isso vale
+  também para o andaime do formato: nada de título em "Antes: X. Depois: Y",
+  "Mito: ... Realidade: ..." ou "Passo 1 ... Passo 2". Escreva o título como
+  uma frase só, do jeito que uma pessoa contaria a novidade.
 - Varie o ASSUNTO dentro do lote. Nunca dois shorts sobre o mesmo ativo, a mesma
   empresa ou o mesmo indicador — nem em recortes diferentes. Se a lista permitir,
   prefira assuntos de naturezas diferentes entre si.
