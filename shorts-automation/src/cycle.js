@@ -141,7 +141,10 @@ async function main() {
       visualNoticia: Array.isArray(d.visualNoticia) ? d.visualNoticia.slice(0, 2) : [],
       // Termos visuais curados da fonte (catálogo bíblico), quando houver:
       // o b-roll prefere estes ao mapa de palavras-chave.
-      visual: origem?.visual || undefined,
+      // Prioridade: termos curados da fonte (catálogo bíblico) > termos que a IA
+      // escreveu para ESTE roteiro > mapa de palavras-chave no broll.js.
+      // O mapa é coarse e era a causa de vídeo que não casava com o texto.
+      visual: origem?.visual || (Array.isArray(d.visual) && d.visual.length ? d.visual.slice(0, 6) : undefined),
       tags: d.tags || [],
       captionKeywords: d.captionKeywords || [],
       sourceLink: origem?.link || d.sourceLink,
@@ -212,7 +215,17 @@ async function main() {
   const publishedNow = newEntries.filter((e) => e.status === 'published');
   const stillDraft = newEntries.filter((e) => e.status !== 'published');
 
-  await store.saveQueue([...queue, ...stillDraft]);
+  // Ciclo de teste (--no-upload) NÃO entra na fila de aprovação: sem upload não
+  // há vídeo no YouTube, então aprovar pelo painel criaria entrada publicada sem
+  // vídeo. Isso já aconteceu: 14 drafts de teste ficaram na fila parecendo
+  // pendentes, e um deles aprovado virou entrada fantasma em published.json.
+  if (argFlag('no-upload')) {
+    const antigos = await store.testes();
+    await store.saveTestes([...antigos, ...stillDraft].slice(-30));
+    log(`Teste: ${stillDraft.length} short(s) em data/testes.json — fora da fila de aprovação.`);
+  } else {
+    await store.saveQueue([...queue, ...stillDraft]);
+  }
   if (publishedNow.length) {
     await store.savePublished([...published, ...publishedNow.map((e) => ({ ...e, views: 0, likes: 0, comments: 0, score: 0 }))]);
   }

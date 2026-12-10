@@ -147,12 +147,19 @@ export function brollRenderArgs({ clips, segments, durationSec, width, height, a
       const frames = Math.max(2, Math.round(segLen * fps));
       // Pré-escala maior que a saída: zoompan precisa de pixels de sobra.
       const pre = `scale=${width * 2}:${height * 2}:force_original_aspect_ratio=increase,crop=${width * 2}:${height * 2}`;
+      // d=1 é OBRIGATÓRIO aqui. No zoompan, `d` são quadros de SAÍDA por quadro
+      // de ENTRADA — e a entrada (-loop 1 -t segLen) já tem segLen*fps quadros.
+      // Passar d=frames multiplicava: 132 x 132 = 581s num segmento só, então a
+      // primeira foto devorava o vídeo inteiro e o -t cortava o resto. Era a
+      // causa do vídeo "estacionar numa imagem até o fim".
+      const ZOOM = 0.18;
+      const passo = (ZOOM / frames).toFixed(6);
       const zoomIn = i % 2 === 0;
       const z = zoomIn
-        ? `'min(1+0.0012*on,1.18)'`
-        : `'max(1.18-0.0012*on,1)'`;
+        ? `'min(1+${passo}*on,${(1 + ZOOM).toFixed(2)})'`
+        : `'max(${(1 + ZOOM).toFixed(2)}-${passo}*on,1)'`;
       filters.push(
-        `[${i}:v]${pre},zoompan=z=${z}:d=${frames}:` +
+        `[${i}:v]${pre},zoompan=z=${z}:d=1:` +
           `x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=${width}x${height}:fps=${fps},` +
           `setsar=1${volta % 2 === 1 ? ',hflip' : ''},setpts=PTS-STARTPTS[v${i}]`
       );

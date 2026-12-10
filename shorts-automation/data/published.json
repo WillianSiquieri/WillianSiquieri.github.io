@@ -599,52 +599,6 @@
     "analyticsUpdatedAt": "2026-12-10T01:11:27.201Z"
   },
   {
-    "id": "sh_mwfcfmv03zb5",
-    "status": "published",
-    "createdAt": "2026-11-13T19:02:02.364Z",
-    "theme": "Resultados da Cyrela (CYRE3) no 3º trimestre",
-    "title": "Cyrela vê ações subirem 4% após resultados: quem ganha e quem perde?",
-    "hook": "A Cyrela acabou de soltar números que fizeram a bolsa tremer.",
-    "script": "A construtora reportou lucro maior que o esperado no terceiro trimestre. As ações subiram mais de 4% logo após o anúncio. Quem sai ganhando? Investidores de curto prazo que já tinham a ação na carteira, e fundos de renda variável que buscam oportunidades de valorização rápida. Quem perde? Os concorrentes que ainda não entregam resultados consistentes e os compradores de imóveis que agora enfrentam preços possivelmente mais altos nas próximas fases dos empreendimentos. Em resumo, o resultado reforça a confiança no setor de construção, mas pode pressionar o bolso de quem está planejando comprar um apartamento nos próximos meses.",
-    "cta": "Se você quer entender como resultados de empresas podem mexer no seu investimento, se inscreve aí.",
-    "tags": [
-      "#Cyrela",
-      "#Bolsa",
-      "#Investimento",
-      "#Finanças",
-      "#Ações"
-    ],
-    "captionKeywords": [
-      "Cyrela",
-      "ações",
-      "lucro",
-      "construção",
-      "investimento"
-    ],
-    "sourceLink": "https://www.infomoney.com.br/mercados/cyrela-cyre3-acoes-registram-ganhos-apos-resultados-do-3o-tri/",
-    "rationale": "Notícia de alta relevância para investidores, com claro impacto nos papéis e no bolso dos consumidores, encaixa no formato \"quem ganha e quem perde\" e tem potencial de engajamento.",
-    "aiProvider": "groq",
-    "video": {
-      "rendered": true,
-      "durationSec": 45,
-      "previewFile": null,
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "-4%",
-      "comCta": false,
-      "brollClips": 6,
-      "cortes": 9
-    },
-    "decidedAt": "2026-11-13T23:13:51.893Z",
-    "privacyStatus": "public",
-    "publishedAt": "2026-11-13T23:14:07.870Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "score": 0,
-    "publishError": null
-  },
-  {
     "id": "sh_mwgooxlg6qq9",
     "status": "published",
     "createdAt": "2026-11-14T17:32:15.027Z",
@@ -1227,52 +1181,6 @@
     "avgViewPct": 17.8,
     "avgViewSec": 8,
     "analyticsUpdatedAt": "2026-12-10T01:11:27.201Z"
-  },
-  {
-    "id": "sh_mws5uk431jse",
-    "status": "published",
-    "createdAt": "2026-11-22T18:18:41.619Z",
-    "theme": "Impostos sobre combustíveis",
-    "title": "ICMS do diesel disparou 735% desde 2002 – o que isso traz para o seu bolso?",
-    "hook": "Por que o diesel está cada vez mais caro?",
-    "script": "O ICMS sobre o diesel subiu 735,7% nos últimos 22 anos, bem acima da inflação. Esse aumento reflete no preço da bomba, encarecendo o frete de mercadorias e o custo do transporte público. Como consequência, o preço dos alimentos e de produtos industrializados também sobe, já que tudo depende de caminhões. Em resumo: mais imposto, preço maior na sua conta.",
-    "cta": "Se quiser entender como esses impostos afetam seu dia a dia, se inscreve aqui.",
-    "tags": [
-      "economia",
-      "impostos",
-      "combustível",
-      "finanças pessoais",
-      "Brasil"
-    ],
-    "captionKeywords": [
-      "ICMS",
-      "diesel",
-      "preço do combustível",
-      "inflação",
-      "custo de vida"
-    ],
-    "sourceLink": "https://www.infomoney.com.br/economia/icms-sobre-o-diesel-acumula-alta-de-7357-desde-2002-acima-da-inflacao-acumulada/",
-    "rationale": "Notícia de alto impacto financeiro que afeta diretamente o consumidor brasileiro, alinhada ao nicho de finanças pessoais e economia, com potencial de engajamento por ser relevante e atual.",
-    "aiProvider": "groq",
-    "video": {
-      "rendered": true,
-      "durationSec": 38,
-      "previewFile": null,
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-AntonioNeural",
-      "ttsRate": "-4%",
-      "comCta": true,
-      "brollClips": 5,
-      "cortes": 8
-    },
-    "decidedAt": "2026-11-24T02:13:32.716Z",
-    "privacyStatus": "public",
-    "publishedAt": "2026-11-24T02:13:49.509Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "score": 0,
-    "publishError": null
   },
   {
     "id": "sh_mwv88r4ygpdm",
@@ -3080,51 +2988,5 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-10T01:11:27.201Z"
-  },
-  {
-    "id": "sh_mxfcxshyigtl",
-    "status": "published",
-    "createdAt": "2026-12-08T23:55:51.814Z",
-    "theme": "Política fiscal e impacto no bolso",
-    "title": "Ajuste fiscal",
-    "hook": "O Congresso acabou de acelerar um ajuste fiscal que pode mexer no seu dinheiro.",
-    "script": "A Câmara aprovou a urgência do PL de ajuste fiscal com trezentos e dezoito votos a cento e cinquenta e três. Quem sai ganhando? O governo, que vai conseguir reduzir o déficit e evitar aumentos de impostos maiores no futuro. Quem perde? Contribuintes que já pagam bastante e investidores que temem mais pressão sobre a arrecadação. E você, está do lado que ganha ou perde?",
-    "cta": "Quer entender como as decisões do Congresso afetam o seu bolso? Inscreva-se no canal e receba análises rápidas como esta todos os dias.",
-    "destaques": [
-      {
-        "quando": "trezentos e dezoito votos",
-        "mostrar": "318 votos"
-      },
-      {
-        "quando": "cento e cinquenta e três",
-        "mostrar": "153 votos"
-      }
-    ],
-    "tags": [],
-    "captionKeywords": [],
-    "sourceLink": "https://www.infomoney.com.br/politica/camara-aprova-urgencia-para-pl-do-ajuste-fiscal-por-318-votos-a-153/",
-    "rationale": "Tema de alta relevância política e econômica, conecta a decisão legislativa ao bolso do espectador, segue formato \"quem ganha e quem perde\" e inclui números chave para destaque.",
-    "aiProvider": "groq",
-    "formato": "quem ganha e quem perde",
-    "duracaoPedida": "28–35s",
-    "video": {
-      "rendered": true,
-      "durationSec": 30,
-      "previewFile": null,
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-ThalitaNeural",
-      "ttsRate": "-4%",
-      "comCta": false,
-      "brollClips": 6,
-      "cortes": 6
-    },
-    "decidedAt": "2026-12-10T01:10:56.246Z",
-    "privacyStatus": "public",
-    "publishedAt": "2026-12-10T01:11:24.198Z",
-    "views": 0,
-    "likes": 0,
-    "comments": 0,
-    "score": 0,
-    "publishError": null
   }
 ]

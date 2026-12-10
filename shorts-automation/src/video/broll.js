@@ -44,7 +44,9 @@ function pickQueries(draft) {
   // mandam: é o que garante que a imagem combine com o que está sendo contado,
   // em vez de depender de um mapa de palavras-chave adivinhar o assunto.
   const curados = (draft.visual || []).filter(Boolean);
-  if (curados.length) return [...new Set(curados)];
+  // Genéricas na cauda como rede: se as buscas específicas não encherem a cota,
+  // é melhor um clipe amplo do que cair no gradiente.
+  if (curados.length) return [...new Set([...curados, ...FALLBACK_QUERIES])];
 
   const hay = [draft.theme, draft.title, ...(draft.tags || []), ...(draft.captionKeywords || [])].join(' ');
   const hits = QUERY_MAP.filter((m) => m.re.test(hay)).flatMap((m) => m.qs);

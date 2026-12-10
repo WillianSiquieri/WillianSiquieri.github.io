@@ -46,6 +46,16 @@ Regras do roteiro:
     usado, mas só quando ele for o assunto. Se der para dizer "a corretora" ou
     "a gestora" e seguir, prefira isso.
   · Escreva número e porcentagem como se fossem lidos em voz alta.
+- Em "visual", dê de 4 a 6 termos de busca EM INGLÊS para as imagens de fundo,
+  específicos DESTE roteiro e ordenados do mais concreto ao mais geral. É o que
+  decide se o vídeo combina com o que está sendo dito, então pense no que a
+  CÂMERA veria, não em conceito abstrato:
+  · roteiro sobre alta do diesel → "fuel pump close up", "truck highway night",
+    "cargo truck loading", "gas station attendant"
+  · roteiro sobre juros e crédito → "person signing contract", "bank counter
+    queue", "calculator receipts desk", "house keys handover" (NÃO: "economy")
+  Evite termo vago como "business", "money", "finance" sozinho: devolve imagem
+  genérica que não casa com nada.
 - Em "visualNoticia", liste até 2 termos para buscar FOTO REAL do assunto, em
   acervo livre, em vez de clipe genérico de banco. Serve para:
   · pessoa pública com cargo (ex.: "Lula", "Christine Lagarde", "Jerome Powell")
@@ -63,8 +73,11 @@ Regras do roteiro:
   · { "quando": "batendo sessenta mil dólares", "mostrar": "US$ 60 MIL" }
   · { "quando": "caiu dois por cento", "mostrar": "▼ 2%" }
   · { "quando": "prejuízo de cinquenta e dois milhões", "mostrar": "-R$ 52 mi" }
-  Use só número que importa de verdade. Roteiro sem número relevante devolve
-  lista vazia — melhor nada que poluir a tela.
+  REGRA: tem de ser NÚMERO, data ou valor — nunca um rótulo de tema. "Computação
+  Quântica" não é destaque; "US$ 6,3 bi" é. E escreva o roteiro de forma a TER
+  números concretos para destacar: valor, percentual, prazo, quantidade. É o que
+  dá vida ao vídeo, e dois a quatro por short é o ideal. Só devolva lista vazia
+  se realmente não houver nenhum número no assunto.
 - O nome do formato é instrução INTERNA. Nunca escreva o nome dele no "title",
   no "hook" nem no "script" — título como "Linha do tempo rápida da alta do
   IPCA" ou "Dólar: mito ou realidade?" entrega o molde e soa artificial. O
@@ -182,6 +195,11 @@ function outputToolSchema(count) {
               captionKeywords: { type: 'array', items: { type: 'string' }, description: '4–8 termos p/ legenda em tela.' },
               tags: { type: 'array', items: { type: 'string' } },
               sourceLink: { type: 'string' },
+              visual: {
+                type: 'array',
+                items: { type: 'string' },
+                description: '4 a 6 termos de busca EM INGLÊS para o vídeo de fundo, específicos DESTE roteiro, do concreto ao geral.',
+              },
               visualNoticia: {
                 type: 'array',
                 items: { type: 'string' },
@@ -424,7 +442,7 @@ async function groqComplete(model, opts, size, budget) {
   const sys =
     systemPrompt(opts) +
     `\n\nResponda APENAS com um objeto JSON no formato ` +
-    `{"shorts":[{"theme","title","hook","script","cta","visualNoticia":[],"destaques":[{"quando","mostrar"}],"captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
+    `{"shorts":[{"theme","title","hook","script","cta","visual":[],"visualNoticia":[],"destaques":[{"quando","mostrar"}],"captionKeywords":[],"tags":[],"sourceLink","rationale"}]} ` +
     `contendo exatamente ${count} itens.`;
   const user = buildUserPrompt(opts, size);
   const payload = {
