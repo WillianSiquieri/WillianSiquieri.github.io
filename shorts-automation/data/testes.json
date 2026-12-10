@@ -1,68 +1,5 @@
 [
   {
-    "id": "sh_mxfcyeb77r54",
-    "status": "draft",
-    "createdAt": "2026-12-08T23:55:51.814Z",
-    "theme": "Inovação financeira: salários em stablecoins via Pix",
-    "title": "MetaMask permite salários em stablecoins: como funciona?",
-    "hook": "Agora você pode receber seu salário em stablecoins direto no Pix.",
-    "script": "A MetaMask anunciou parceria com a MoonPay para receber salários em stablecoins via Pix. Primeiro, a empresa integrou a rede de pagamentos instantâneos ao seu app. Depois, usuários vinculam a conta bancária e escolhem a stablecoin que preferem. O próximo passo é a expansão para mais bancos e a adoção por empregadores. Nos próximos dias, espere mais empresas oferecendo essa opção, facilitando a conversão e reduzindo custos de transferência.",
-    "cta": "Curioso sobre como a cripto pode simplificar seu dia a dia? Inscreva-se no canal e acompanhe as novidades financeiras que chegam ao seu bolso.",
-    "destaques": [],
-    "tags": [],
-    "captionKeywords": [],
-    "sourceLink": "https://portaldobitcoin.uol.com.br/metamask-passa-a-permitir-recebimento-de-salarios-em-stablecoins-via-pix-no-brasil/",
-    "rationale": "Notícia de tecnologia financeira que impacta diretamente o recebimento de renda, segue o formato \"linha do tempo rápida\" e traz um tema inovador sem ser meramente especulação de preço.",
-    "aiProvider": "groq",
-    "formato": "linha do tempo rápida",
-    "duracaoPedida": "22–32s",
-    "video": {
-      "rendered": true,
-      "durationSec": 33,
-      "previewFile": "data/previews/sh_mxfcyeb77r54.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "-4%",
-      "comCta": false,
-      "brollClips": 6,
-      "cortes": 7
-    }
-  },
-  {
-    "id": "sh_mxfd3jx0jay8",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:00:20.628Z",
-    "theme": "Política fiscal",
-    "title": "Mudanças no pacote fiscal de Lula: o prazo que pode mexer no seu bolso",
-    "hook": "48 horas",
-    "script": "A oposição quer mudar o pacote fiscal de Lula usando emendas. Eles pedem ao governo pelo menos quarenta e oito horas para analisar cada proposta. Se o prazo for cumprido, pode atrasar a aprovação de medidas que afetam impostos e gastos públicos. Na prática, isso pode adiar cortes de tarifa ou aumento de benefícios, mudando o fluxo de dinheiro que chega ao seu bolso.",
-    "cta": "Quer entender como decisões do Congresso podem mudar sua conta bancária? Inscreva‑se no canal e receba análise rápida de política e economia todos os dias.",
-    "destaques": [
-      {
-        "quando": "48 horas",
-        "mostrar": "48h"
-      }
-    ],
-    "tags": [],
-    "captionKeywords": [],
-    "sourceLink": "https://www.infomoney.com.br/politica/oposicao-diz-que-vai-propor-mudancas-no-pacote-fiscal-de-lula-por-meio-de-emendas/",
-    "rationale": "Tema político‑econômico com impacto direto em impostos e gastos, alta relevância para finanças pessoais.",
-    "aiProvider": "groq",
-    "formato": "número que choca",
-    "duracaoPedida": "22–32s",
-    "video": {
-      "rendered": true,
-      "durationSec": 22,
-      "previewFile": "data/previews/sh_mxfd3jx0jay8.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "+12%",
-      "comCta": false,
-      "brollClips": 5,
-      "cortes": 5
-    }
-  },
-  {
     "id": "sh_mxfd3y8v50oh",
     "status": "draft",
     "createdAt": "2026-12-09T00:00:20.628Z",
@@ -1606,6 +1543,276 @@
       "rendered": true,
       "durationSec": 39,
       "previewFile": "data/previews/sh_mxgwfrje8dy5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 8
+    }
+  },
+  {
+    "id": "sh_mxgwlpc178em",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:54:06.337Z",
+    "theme": "Reserva de emergência",
+    "title": "Quantos meses de despesas você precisa guardar antes de investir?",
+    "hook": "Quer saber o valor exato para começar a investir sem medo?",
+    "script": "Especialistas recomendam ter de três a seis meses de despesas guardados. Imagine que seu gasto mensal é de R$ 2 mil. Guardar três meses dá R$ 6 mil, já é o mínimo. O ideal é seis meses, ou R$ 12 mil, para enfrentar imprevistos. Assim, seu investimento não será interrompido quando surgir uma emergência. Comece a separar esse valor hoje e proteja seu futuro.",
+    "cta": "Quer mais dicas práticas para organizar seu dinheiro? Inscreva‑se no canal e receba novidades todos os dias.",
+    "destaques": [
+      {
+        "quando": "gasto mensal é de R$ 2 mil",
+        "mostrar": "R$ 2 mi"
+      },
+      {
+        "quando": "três meses dá R$ 6 mil",
+        "mostrar": "R$ 6 mi"
+      },
+      {
+        "quando": "seis meses, ou R$ 12 mil",
+        "mostrar": "R$ 12 mi"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Meses de gasto guardados",
+      "quando": "O ideal é seis meses, ou R$ 12 mil",
+      "itens": [
+        {
+          "rotulo": "Mínimo",
+          "valor": 6000,
+          "nota": "R$ 6 mi"
+        },
+        {
+          "rotulo": "Recomendado",
+          "valor": 12000,
+          "nota": "R$ 12 mi"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "piggy bank coins",
+      "car repair garage",
+      "hospital corridor",
+      "family kitchen table"
+    ],
+    "tags": [
+      "finanças pessoais",
+      "educação financeira",
+      "reserva de emergência",
+      "dinheiro"
+    ],
+    "captionKeywords": [
+      "reserva de emergência",
+      "quanto guardar",
+      "investimento seguro"
+    ],
+    "sourceLink": "edu:reserva-emergencia",
+    "rationale": "Tema educativo que responde a dúvida direta do público, contém números claros para destaques e gráfico, atendendo ao formato solicitado.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxgwlpc178em.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxgwmh4g9vka",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:54:06.337Z",
+    "theme": "Política monetária",
+    "title": "Selic a 12,5% até 2027: o que muda na sua conta?",
+    "hook": "A taxa de juros vai ficar alta por mais tempo?",
+    "script": "A BV projeta a Selic em 12,5% até 2027, mantendo os juros elevados por cerca de seis meses. Antes, a expectativa era de cortes já no próximo trimestre. Agora, o crédito fica mais caro, o financiamento de imóveis e veículos perde força, e a renda fixa atrai mais investidores por rendimentos maiores. Fique atento ao próximo comunicado do Copom em julho, que pode indicar o início da redução.",
+    "cta": "Quer entender como as decisões do Banco Central afetam seu bolso? Inscreva‑se no canal e acompanhe as análises diárias.",
+    "destaques": [
+      {
+        "quando": "Selic em 12,5% até 2027",
+        "mostrar": "12,5 %"
+      },
+      {
+        "quando": "cerca de seis meses",
+        "mostrar": "6 meses"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "central bank building exterior Brazil",
+      "person looking at loan offer document",
+      "close up of interest rate chart on screen",
+      "hand signing mortgage contract"
+    ],
+    "tags": [
+      "juros",
+      "Selic",
+      "Banco Central",
+      "crédito",
+      "finanças"
+    ],
+    "captionKeywords": [
+      "Selic 12,5%",
+      "juros altos",
+      "impacto no crédito"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/selic-nas-alturas-por-mais-seis-meses-bv-aponta-quando-os-juros-devem-voltar-a-cair-jcav/",
+    "rationale": "Notícia de política monetária que impacta diretamente custos de crédito e investimentos, formato antes e depois, com foco no bolso do espectador.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 40,
+      "previewFile": "data/previews/sh_mxgwmh4g9vka.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Edifício sede do Banco Central do Brasil (16011634694).jpg",
+          "autor": "Senado Federal",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=40450476"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 8
+    }
+  },
+  {
+    "id": "sh_mxgwng04bbhe",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:54:06.337Z",
+    "theme": "Mercado internacional",
+    "title": "Fed eleva juros: quem ganha e quem perde agora?",
+    "hook": "A alta dos juros nos EUA acabou de mudar o jogo.",
+    "script": "O Federal Reserve subiu a taxa para 4,25% e sinalizou mais duas elevações em 2027. Quem ganha? Investidores de renda fixa nos EUA, que agora recebem rendimentos maiores. Quem perde? O Bitcoin, que despencou 10%, e os importadores brasileiros, que sentem o dólar subir. No Brasil, isso pode elevar os custos de crédito e pressionar a inflação. Você está do lado dos investidores de renda fixa ou dos cripto entusiastas?",
+    "cta": "Quer acompanhar como as decisões do Fed mexem com seu dinheiro? Inscreva‑se no canal e receba as novidades em primeira mão.",
+    "destaques": [
+      {
+        "quando": "taxa para 4,25%",
+        "mostrar": "4,25 %"
+      },
+      {
+        "quando": "Bitcoin despencou 10%",
+        "mostrar": "▼ 10 %"
+      }
+    ],
+    "visualNoticia": [
+      "Federal Reserve"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "federal reserve building washington",
+      "bitcoin chart falling",
+      "person checking exchange rate on phone",
+      "investment portfolio document"
+    ],
+    "tags": [
+      "Fed",
+      "juros EUA",
+      "Bitcoin",
+      "câmbio",
+      "investimentos"
+    ],
+    "captionKeywords": [
+      "Fed juros",
+      "Bitcoin queda",
+      "renda fixa",
+      "dólar alto"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/fed-sobe-juros-nos-eua-e-sinaliza-mais-duas-altas-em-2027-bitcoin-cai-e-perde-os-us-50-mil/",
+    "rationale": "Formato ‘quem ganha e quem perde’, com números claros, foco em impactos ao bolso brasileiro, evita discurso partidário.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxgwng04bbhe.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Federal Reserve balance sheet.png",
+          "autor": "FRED",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=111567210"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxgwob0ces9v",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:54:06.337Z",
+    "theme": "Câmbio e inflação",
+    "title": "Dólar a R$ 6 pode levar a inflação acima de 6% em 2027",
+    "hook": "Um dólar mais caro pode inflacionar seu carrinho de compras.",
+    "script": "Um estudo da EQI Research mostra que, se o dólar alcançar R$ 6, a inflação brasileira pode subir para mais de 6% em 2027. Primeiro, o dólar sobe por pressão externa e política monetária dos EUA. Depois, os preços de importados, como eletrônicos e combustíveis, aumentam. Por fim, a inflação geral acompanha esse repasse. Nos próximos meses, acompanhe o índice do dólar e a agenda de política do Banco Central.",
+    "cta": "Quer saber como proteger seu orçamento da alta do dólar? Inscreva‑se no canal e fique por dentro das estratégias de proteção.",
+    "destaques": [
+      {
+        "quando": "dólar alcançar R$ 6",
+        "mostrar": "R$ 6"
+      },
+      {
+        "quando": "inflação pode subir para mais de 6%",
+        "mostrar": "▶ 6 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "dollar bill close up",
+      "price tag on supermarket shelf",
+      "inflation graph rising",
+      "person watching exchange rate on laptop"
+    ],
+    "tags": [
+      "dólar",
+      "inflação",
+      "câmbio",
+      "economia",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "dólar R$6",
+      "inflação 2027",
+      "câmbio",
+      "proteção financeira"
+    ],
+    "sourceLink": "https://livecoins.com.br/dolar-a-r-6-pode-levar-inflacao-acima-de-6-em-2027-aponta-estudo-da-eqi-research/",
+    "rationale": "Notícia de câmbio com forte impacto no bolso, formato linha do tempo rápida, cumpre requisitos de número e relevância.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 38,
+      "previewFile": "data/previews/sh_mxgwob0ces9v.mp4",
       "ttsProvider": "edge",
       "ttsVoice": "pt-BR-ThalitaNeural",
       "ttsRate": "+12%",
