@@ -771,5 +771,278 @@
       "brollClips": 6,
       "cortes": 6
     }
+  },
+  {
+    "id": "sh_mxgvosfdgb8n",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:28:30.697Z",
+    "theme": "Finanças pessoais",
+    "title": "Spread bancário",
+    "hook": "Já se perguntou por que o banco te paga pouco e cobra muito?",
+    "script": "Os bancos recebem o dinheiro que você deposita e pagam um rendimento pequeno, enquanto cobram juros altos nos empréstimos. Quem ganha? O banco, que lucra com a diferença. Quem perde? Você, que recebe poucos juros e paga muito quando precisa de crédito. No seu próximo financiamento, pense no spread. Em qual lado do jogo você está?",
+    "cta": "Quer entender melhor como o dinheiro circula nos bancos? Se inscreva no canal e receba dicas práticas para seu bolso.",
+    "destaques": [
+      {
+        "quando": "paga um rendimento pequeno",
+        "mostrar": "2%"
+      },
+      {
+        "quando": "cobram juros altos",
+        "mostrar": "12%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "O que o banco paga e cobra",
+      "quando": "Quem perde? Você, que recebe poucos juros e paga muito quando precisa de crédito.",
+      "itens": [
+        {
+          "rotulo": "Rendimento depósito",
+          "valor": 2,
+          "nota": "2%"
+        },
+        {
+          "rotulo": "Juros empréstimo",
+          "valor": 12,
+          "nota": "12%"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "bank facade building",
+      "atm machine person",
+      "contract papers pen",
+      "city financial district"
+    ],
+    "tags": [
+      "finanças",
+      "banco",
+      "spread",
+      "juros",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "spread bancário",
+      "juros",
+      "rendimento",
+      "financiamento",
+      "banco"
+    ],
+    "sourceLink": "edu:spread",
+    "rationale": "Tema de alta relevância e diretamente ligado ao bolso do espectador, usando formato 'quem ganha e quem perde' conforme solicitado.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxgvosfdgb8n.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxgvpjzcidy5",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:28:30.697Z",
+    "theme": "Política monetária",
+    "title": "Selic 12,5% em 2027: o que vem depois?",
+    "hook": "A Selic deve ficar em 12,5% até 2027, segundo a BV.",
+    "script": "A previsão indica que a taxa de juros ficará alta por mais seis meses. Primeiro, os custos de empréstimos permanecem elevados, puxando a inflação para cima. Depois, o mercado aguarda sinais de corte, mas o risco de recessão aumenta. Agora, investidores ficam atentos ao próximo Copom. Nos próximos dias, acompanhe a decisão do Banco Central para ajustar suas estratégias de renda fixa.",
+    "cta": "Quer saber como a Selic afeta seus investimentos? Inscreva‑se no canal e fique por dentro das mudanças de juros.",
+    "destaques": [
+      {
+        "quando": "12,5% até 2027",
+        "mostrar": "12,5%"
+      },
+      {
+        "quando": "seis meses",
+        "mostrar": "6 meses"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "central bank building interior",
+      "graph of interest rate line",
+      "person looking at financial news on phone",
+      "calculator with numbers"
+    ],
+    "tags": [
+      "selic",
+      "juros",
+      "economia",
+      "investimentos",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "Selic",
+      "juros",
+      "BV",
+      "corte de juros",
+      "recessão"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/selic-nas-alturas-por-mais-seis-meses-bv-aponta-quando-os-juros-devem-voltar-a-cair-jcav/",
+    "rationale": "Notícia política/econômica com impacto direto em juros, custo de crédito e investimentos, usando formato de linha do tempo rápida.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 36,
+      "previewFile": "data/previews/sh_mxgvpjzcidy5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Banco Central do Brasil 1966.jpg",
+          "autor": "Governo do Brasil/Banco Central do Brasil/Museu de Valores do Banco Central do B",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=84634544"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 8
+    }
+  },
+  {
+    "id": "sh_mxgvqiu6ldx5",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:28:30.697Z",
+    "theme": "Inflação e câmbio",
+    "title": "Dólar a R$ 6 pode disparar a inflação acima de 6 % em 2027",
+    "hook": "Um dólar a seis reais pode fazer a inflação subir mais de seis por cento.",
+    "script": "Um estudo da EQI Research mostra que, se o câmbio chegar a seis reais, a pressão sobre os preços de alimentos e energia pode elevar a inflação para mais de seis por cento em 2027. O número vem da projeção de aumento de custos de importação. Na prática, isso significa contas de luz e supermercado mais caras para você. Prepare seu orçamento para absorver esse choque.",
+    "cta": "Quer acompanhar como o dólar afeta seu custo de vida? Inscreva‑se no canal e receba alertas de mudanças cambiais.",
+    "destaques": [
+      {
+        "quando": "seis reais",
+        "mostrar": "R$ 6"
+      },
+      {
+        "quando": "inflação acima de seis por cento",
+        "mostrar": "▶ 6 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "dollar bills close up",
+      "shopping cart groceries",
+      "electricity meter reading",
+      "inflation chart rising"
+    ],
+    "tags": [
+      "dólar",
+      "inflação",
+      "câmbio",
+      "economia",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "dólar",
+      "inflação",
+      "câmbio",
+      "EQI Research",
+      "2027"
+    ],
+    "sourceLink": "https://livecoins.com.br/dolar-a-r-6-pode-levar-inflacao-acima-de-6-em-2027-aponta-estudo-da-eqi-research/",
+    "rationale": "Notícia de grande impacto econômico, formato 'número que choca' focado no valor do dólar e sua consequência inflacionária.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 29,
+      "previewFile": "data/previews/sh_mxgvqiu6ldx5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxgvrc961bau",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:28:30.697Z",
+    "theme": "Política monetária internacional",
+    "title": "Fed sinaliza duas altas de juros em 2027: o que muda?",
+    "hook": "O Fed anunciou que vai subir os juros duas vezes em 2027.",
+    "script": "A decisão vem após a última alta para 4,25% ao ano. Primeiro, o aumento eleva o custo do crédito nos Estados Unidos, encarecendo empréstimos e cartões. Segundo, atrai investidores estrangeiros, fortalecendo o dólar. Para quem tem dívida em dólar, o pagamento fica mais caro. Resumindo: juros mais altos, dívida mais cara, dólar forte.",
+    "cta": "Quer entender como a política do Fed impacta seu dinheiro? Inscreva‑se no canal e acompanhe as análises diárias.",
+    "destaques": [
+      {
+        "quando": "4,25% ao ano",
+        "mostrar": "4,25 %"
+      },
+      {
+        "quando": "duas vezes em 2027",
+        "mostrar": "2 altas"
+      }
+    ],
+    "visualNoticia": [
+      "Federal Reserve"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "federal reserve building",
+      "us dollar bills spread",
+      "person looking at credit card statement",
+      "graph of interest rate upward"
+    ],
+    "tags": [
+      "Fed",
+      "juros",
+      "câmbio",
+      "economia",
+      "Estados Unidos"
+    ],
+    "captionKeywords": [
+      "Fed",
+      "juros",
+      "dólar",
+      "crédito",
+      "2027"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/fed-sobe-juros-nos-eua-e-sinaliza-mais-duas-altas-em-2027-bitcoin-cai-e-perde-os-us-50-mil/",
+    "rationale": "Notícia de política monetária internacional com efeito direto em juros e câmbio, usando o formato de pergunta e resposta direta conforme solicitado.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mxgvrc961bau.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Federal Reserve Discount Rate during the Great Depression era.webp",
+          "autor": "Wikideas1",
+          "licenca": "CC0",
+          "pagina": "https://commons.wikimedia.org/?curid=174157650"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    }
   }
 ]
