@@ -46,6 +46,36 @@ function quebrar(rotulo, porLinha, maxLinhas = 3) {
   return linhas.filter(Boolean);
 }
 
+// O exemplo do prompt ja foi copiado ao pe da letra num short sobre outro
+// assunto: a voz falava de rendimento real e a tela mostrava "R$ 1.000 a 10% ao
+// ano / Ano 1 / Ano 10". A correcao de verdade foi tirar o exemplo concreto do
+// prompt; isto aqui e a rede de seguranca para o que sobrou — o molde antigo e
+// os placeholders "<...>" da nova forma, se o modelo devolver um deles cru.
+//
+// Deliberadamente NAO tenta conferir se os numeros do grafico aparecem na
+// narracao: o roteiro escreve numero por extenso ("doze virgula cinco por
+// cento") tanto quanto em digitos, entao essa checagem descartaria grafico bom.
+const MOLDE_ANTIGO = /^R\$ ?1\.000 a 10% ao ano$/i;
+const PLACEHOLDER = /[<>]/;
+
+/**
+ * Descarta gráfico que é o exemplo do prompt em vez do exemplo do short.
+ */
+export function graficoCoerente(grafico) {
+  if (!grafico) return false;
+  const titulo = String(grafico.titulo || '');
+  const campos = [titulo, ...(grafico.itens || []).flatMap((it) => [String(it?.rotulo || ''), String(it?.nota || '')])];
+  if (campos.some((c) => PLACEHOLDER.test(c))) {
+    warn(`Gráfico "${titulo}" descartado: veio com os placeholders do prompt.`);
+    return false;
+  }
+  if (MOLDE_ANTIGO.test(titulo.trim())) {
+    warn(`Gráfico "${titulo}" descartado: é o exemplo do prompt, não o exemplo do short.`);
+    return false;
+  }
+  return true;
+}
+
 /**
  * Eventos ASS de um gráfico de barras revelado em sequência.
  * `grafico` = { titulo, itens: [{ rotulo, valor, nota? }] }.

@@ -314,14 +314,15 @@ investimento. O sourceLink deste short é exatamente "${educativo.link}".
 O "title" NÃO pode ser só o nome do conceito ("${educativo.title}" sozinho não
 serve): escreva uma pergunta ou uma promessa concreta, de preferência com o
 número do exemplo. Ex.: "Por que o banco te paga 2% e cobra 12%?".
-Preencha "grafico" com a comparação que ILUSTRA o exemplo, 2 a 4 barras. Cada
-item precisa de "rotulo" (curto), "valor" (NÚMERO, define a altura da barra) e
-"nota" (como o valor aparece na tela). Exatamente nesta forma:
-  {"titulo":"R$ 1.000 a 10% ao ano","quando":"depois de dez anos",
-   "itens":[{"rotulo":"Ano 1","valor":1000,"nota":"R$ 1.000"},
-            {"rotulo":"Ano 10","valor":2590,"nota":"R$ 2.590"}]}
-O gráfico deste short deve comparar: ${(educativo.conceito?.grafico?.itens || []).join(' x ')}${educativo.conceito?.grafico?.titulo ? ` (título sugerido: "${educativo.conceito.grafico.titulo}")` : ''}.
-Os VALORES são você quem calcula — item sem número não é desenhado.
+Preencha "grafico" com a comparação que ILUSTRA o exemplo, 2 a 4 barras, nesta
+forma — os valores entre < > são os do SEU exemplo, não copie nada daqui:
+  {"titulo":"<o que as barras comparam, até 42 caracteres>",
+   "quando":"<trecho exato da sua narração onde o gráfico deve entrar>",
+   "itens":[{"rotulo":"<nome curto da barra>","valor":<NÚMERO sem aspas, define a altura>,"nota":"<como o valor aparece na tela>"},
+            {"rotulo":"<nome curto da barra>","valor":<NÚMERO sem aspas>,"nota":"<como aparece na tela>"}]}
+Neste short as barras devem comparar ${(educativo.conceito?.grafico?.itens || []).join(' x ')}${educativo.conceito?.grafico?.titulo ? `, algo como "${educativo.conceito.grafico.titulo}"` : ''} — com os números DO SEU
+exemplo, os mesmos que você falar no "script". Item sem número não é desenhado,
+e gráfico que não bate com o texto é pior que gráfico nenhum.
 Em "quando", o trecho da narração onde o gráfico deve entrar.
 Os formatos abaixo valem para os shorts 2 em diante.
 

@@ -13,7 +13,7 @@ import { hasFfmpeg, run } from './ffmpeg.js';
 import { synthesize, variantFor } from './tts.js';
 import { aplicar as aplicarPronuncia, restaurarCues } from './pronuncia.js';
 import { localizarDestaques, eventosDestaque, ESTILO_DESTAQUE } from './destaques.js';
-import { eventosGrafico, janelaGrafico, ESTILOS_GRAFICO } from './grafico.js';
+import { eventosGrafico, janelaGrafico, graficoCoerente, ESTILOS_GRAFICO } from './grafico.js';
 import { fetchBrollClips } from './broll.js';
 
 // --- Legendas -------------------------------------------------------------
@@ -105,7 +105,7 @@ function buildAss(chunks, { width, height, destaques = [], grafico = null, cues 
   // Destaques numéricos entram numa camada acima, no topo da tela.
   const stats = destaques.length ? '\n' + eventosDestaque(destaques, msToAss, assEscape) : '';
   // Gráfico explicativo (short educativo), no miolo da tela.
-  const graf = grafico
+  const graf = grafico && graficoCoerente(grafico)
     ? (() => {
         const ev = eventosGrafico(grafico, janelaGrafico(grafico, cues, duracaoMs), msToAss, assEscape);
         return ev ? '\n' + ev : '';
