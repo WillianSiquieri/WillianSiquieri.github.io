@@ -1326,5 +1326,293 @@
       "brollClips": 6,
       "cortes": 6
     }
+  },
+  {
+    "id": "sh_mxgwdpep9x8z",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:47:53.185Z",
+    "theme": "educativo",
+    "title": "Seu investimento rendeu 2% de verdade ou só parece?",
+    "hook": "Quer saber se seu dinheiro realmente cresceu?",
+    "script": "Imagine que você aplicou mil reais a dez por cento ao ano. Depois de dez anos, o saldo nominal seria dois mil e quinhentos e noventa reais. Mas a inflação média foi oito por cento ao ano. Corrigindo a inflação, o poder de compra ficou em dois mil e cinquenta e nove reais. Ou seja, o ganho real foi só dois por cento ao ano, não dez.",
+    "cta": "Curtiu entender a diferença entre rentabilidade nominal e real? Inscreva‑se no canal e receba mais explicações simples como essa todos os dias.",
+    "destaques": [
+      {
+        "quando": "dez por cento ao ano",
+        "mostrar": "10%"
+      },
+      {
+        "quando": "oito por cento ao ano",
+        "mostrar": "8%"
+      },
+      {
+        "quando": "dois por cento ao ano",
+        "mostrar": "2%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "R$ 1.000 a 10% ao ano",
+      "quando": "corrigindo a inflação",
+      "itens": [
+        {
+          "rotulo": "Ano 1",
+          "valor": 1000,
+          "nota": "R$ 1.000"
+        },
+        {
+          "rotulo": "Ano 10",
+          "valor": 2590,
+          "nota": "R$ 2.590"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "treadmill running",
+      "price tags supermarket",
+      "bank statement reading",
+      "coins and bread"
+    ],
+    "tags": [
+      "finanças",
+      "educação financeira",
+      "rendimento real",
+      "inflação",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "rendimento real",
+      "inflação",
+      "rentabilidade",
+      "investimento"
+    ],
+    "sourceLink": "edu:poder-de-compra",
+    "rationale": "Explicação clara do conceito de rendimento real com exemplo numérico, tema educativo que não entra em política partidária e atende ao pedido do usuário.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 25,
+      "previewFile": "data/previews/sh_mxgwdpep9x8z.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    }
+  },
+  {
+    "id": "sh_mxgwe6j2fuim",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:47:53.185Z",
+    "theme": "política econômica",
+    "title": "Selic 12,5% até 2027: o que muda na sua conta?",
+    "hook": "A taxa de juros pode ficar no topo por seis meses?",
+    "script": "O Banco Central sinalizou que a Selic vai ficar em doze vírgula cinco por cento até 2027. Isso significa crédito mais caro, financiamento de carro e casa com parcelas maiores. Quem tem dívida em cartão de crédito sente o impacto imediato. Por outro lado, quem guarda dinheiro na poupança vê rendimento subir um pouco, mas ainda abaixo da inflação. Fique de olho na reunião do Copom em junho, quando pode anunciar a primeira redução.",
+    "cta": "Quer saber como a alta da Selic mexe no seu bolso? Inscreva‑se no canal e acompanhe as mudanças nos juros que afetam seu dia a dia.",
+    "destaques": [
+      {
+        "quando": "doze vírgula cinco por cento",
+        "mostrar": "12,5%"
+      },
+      {
+        "quando": "até 2027",
+        "mostrar": "2027"
+      },
+      {
+        "quando": "seis meses",
+        "mostrar": "6 meses"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bank building exterior",
+      "interest rate chart rising",
+      "person looking at loan contract",
+      "calculator with numbers"
+    ],
+    "tags": [
+      "economia",
+      "juros",
+      "Selic",
+      "finanças pessoais",
+      "Banco Central"
+    ],
+    "captionKeywords": [
+      "Selic",
+      "juros",
+      "Banco Central",
+      "crédito",
+      "inflação"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/selic-nas-alturas-por-mais-seis-meses-bv-aponta-quando-os-juros-devem-voltar-a-cair-jcav/",
+    "rationale": "Notícia de política monetária com impacto direto nos custos de crédito e poupança, usando formato antes e depois, conforme solicitado.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxgwe6j2fuim.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Banco Central do Brasil 1966.jpg",
+          "autor": "Governo do Brasil/Banco Central do Brasil/Museu de Valores do Banco Central do B",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=84634544"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxgwes8h76dv",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:47:53.185Z",
+    "theme": "política fiscal",
+    "title": "Câmara aprova taxação de big techs",
+    "hook": "Novo imposto sobre gigantes da tecnologia chegou ao fim da semana.",
+    "script": "A Câmara dos Deputados aprovou a taxação de big techs, acrescentando meio por cento sobre serviços digitais. O aumento de imposto sobre bancos também subiu dois pontos percentuais. Quem sai ganhando são os contribuintes que antes pagavam menos impostos indiretos, pois parte da arrecadação será destinada a programas sociais. Quem perde são as empresas de tecnologia e bancos, que podem repassar custos aos clientes, elevando preços de serviços online e tarifas bancárias. Prepare seu orçamento para possíveis ajustes nas contas de telefone e internet.",
+    "cta": "Quer entender como mudanças fiscais afetam seu consumo? Inscreva‑se no canal e fique por dentro das decisões que mexem no seu dinheiro.",
+    "destaques": [
+      {
+        "quando": "meio por cento",
+        "mostrar": "0,5%"
+      },
+      {
+        "quando": "dois pontos percentuais",
+        "mostrar": "+2%"
+      },
+      {
+        "quando": "taxação de big techs",
+        "mostrar": "Taxa 0,5%"
+      }
+    ],
+    "visualNoticia": [
+      "Câmara dos Deputados"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "parliament building interior",
+      "digital services icons",
+      "bank building facade",
+      "people looking at phone bills"
+    ],
+    "tags": [
+      "política fiscal",
+      "impostos",
+      "big tech",
+      "bancos",
+      "finanças públicas"
+    ],
+    "captionKeywords": [
+      "big techs",
+      "imposto",
+      "Câmara",
+      "bancos",
+      "taxa digital"
+    ],
+    "sourceLink": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+    "rationale": "Notícia de decisão política com impacto fiscal, usando formato quem ganha/quem perde, atendendo ao foco de finanças do canal.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 48,
+      "previewFile": "data/previews/sh_mxgwes8h76dv.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Yudi Tamashiro na Câmara dos Deputados 3.jpg",
+          "autor": "Elaine Menke/Câmara dos Deputados",
+          "licenca": "CC BY 3.0",
+          "pagina": "https://commons.wikimedia.org/?curid=169444430"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 10
+    }
+  },
+  {
+    "id": "sh_mxgwfrje8dy5",
+    "status": "draft",
+    "createdAt": "2026-12-10T01:47:53.185Z",
+    "theme": "câmbio e inflação",
+    "title": "Dólar a seis reais pode empurrar inflação acima de seis por cento em 2027",
+    "hook": "Um dólar valendo seis reais pode mudar seu poder de compra.",
+    "script": "Um estudo da EQI Research mostrou que, se o dólar chegar a seis reais, a inflação no Brasil pode ultrapassar seis por cento em 2027. A alta cambial encarece importados, como eletrônicos e remédios, e eleva custos de produção. Quem compra produtos importados sente o efeito direto nas faturas. Já quem investe em dólar pode ganhar, mas a maioria dos consumidores verá aumento nos preços de alimentos e combustíveis. Fique atento à cotação para ajustar seu planejamento financeiro.",
+    "cta": "Quer saber como a variação do dólar pode afetar seu orçamento? Inscreva‑se no canal e acompanhe análises diárias sobre câmbio e inflação.",
+    "destaques": [
+      {
+        "quando": "seis reais",
+        "mostrar": "R$ 6"
+      },
+      {
+        "quando": "acima de seis por cento",
+        "mostrar": ">6%"
+      },
+      {
+        "quando": "2027",
+        "mostrar": "2027"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "dollar sign close up",
+      "currency exchange board",
+      "supermarket shelf price tag",
+      "fuel pump price display"
+    ],
+    "tags": [
+      "câmbio",
+      "inflação",
+      "dólar",
+      "economia",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [
+      "dólar",
+      "inflação",
+      "câmbio",
+      "preços",
+      "EQI Research"
+    ],
+    "sourceLink": "https://livecoins.com.br/dolar-a-r-6-pode-levar-inflacao-acima-de-6-em-2027-aponta-estudo-da-eqi-research/",
+    "rationale": "Notícia de câmbio com repercussão direta nos preços e inflação, usando formato linha do tempo rápida, conforme solicitado.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 39,
+      "previewFile": "data/previews/sh_mxgwfrje8dy5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 8
+    }
   }
 ]
