@@ -277,7 +277,10 @@ function buildUserPrompt({ items, preferences, topPerformers, worstPerformers, c
   const melhores = (topPerformers || []).slice(0, 5).map(linha).join('\n') || '(sem histórico ainda)';
   const piores = (worstPerformers || []).slice(0, 4).map(linha).join('\n') || '(sem histórico ainda)';
 
-  const fs_ = formatosDoLote(count, new Date(), formats);
+  // O short educativo tem estrutura propria: nao consome um formato do rodizio,
+  // senao o lote perde um formato e o registro de A/B fica com o rotulo errado.
+  const fs_ = formatosDoLote(Math.max(1, count - (educativo ? 1 : 0)), new Date(), formats);
+  const offset = educativo ? 2 : 1;
 
   return `NICHO DO CANAL: ${niche}
 
@@ -305,6 +308,9 @@ Pergunta a responder: ${educativo.summary}
 Explique o mecanismo de forma simples, com UM exemplo numérico concreto, como se
 explicasse a um amigo que não é do mercado. Sem jargão, sem recomendar
 investimento. O sourceLink deste short é exatamente "${educativo.link}".
+O "title" NÃO pode ser só o nome do conceito ("${educativo.title}" sozinho não
+serve): escreva uma pergunta ou uma promessa concreta, de preferência com o
+número do exemplo. Ex.: "Por que o banco te paga 2% e cobra 12%?".
 Preencha "grafico" com a comparação que ILUSTRA o exemplo, 2 a 4 barras. Cada
 item precisa de "rotulo" (curto), "valor" (NÚMERO, define a altura da barra) e
 "nota" (como o valor aparece na tela). Exatamente nesta forma:
@@ -323,7 +329,7 @@ em dois shorts deste lote:
 ${fs_
   .map(
     (f, i) =>
-      `Short ${i + 1} — "${f.nome}": ${f.estrutura} Duração: ${f.duracao}, ou seja ~${palavrasPara(f.duracao)} palavras no "script". ${f.fecho}`
+      `Short ${i + offset} — "${f.nome}": ${f.estrutura} Duração: ${f.duracao}, ou seja ~${palavrasPara(f.duracao)} palavras no "script". ${f.fecho}`
   )
   .join('\n')}
 A narração roda a ~2,5 palavras por segundo; roteiro longo demais estoura a
@@ -687,15 +693,20 @@ export async function generateShorts(opts) {
   // foi bem, não POR QUE. O prompt pede "Short 1 — formato X" na ordem, então a
   // posição na resposta identifica o formato. É aproximado (o modelo pode
   // reordenar), mas é o melhor sinal disponível e muito melhor que nada.
-  const atribuidos = formatosDoLote(opts.count || 1, new Date(), opts.formats);
+  const temEdu = Boolean(opts.educativo);
+  const atribuidos = formatosDoLote(Math.max(1, (opts.count || 1) - (temEdu ? 1 : 0)), new Date(), opts.formats);
   const tag = (drafts, aiProvider) =>
-    drafts.map((d, i) => ({
-      ...d,
-      aiProvider,
-      title: limparTitulo(d.title, opts.formats),
-      formato: atribuidos[i]?.nome || null,
-      duracaoPedida: atribuidos[i]?.duracao || null,
-    }));
+    drafts.map((d, i) => {
+      // O short 1 é o educativo quando há um: ele não recebe formato do rodízio.
+      const f = temEdu ? (i === 0 ? null : atribuidos[i - 1]) : atribuidos[i];
+      return {
+        ...d,
+        aiProvider,
+        title: limparTitulo(d.title, opts.formats),
+        formato: temEdu && i === 0 ? 'educativo' : f?.nome || null,
+        duracaoPedida: f?.duracao || null,
+      };
+    });
 
   const provider = pickProvider(llm);
   if (RUNNERS[provider]) {
