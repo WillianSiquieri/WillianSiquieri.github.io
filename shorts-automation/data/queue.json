@@ -425,7 +425,7 @@
   },
   {
     "id": "sh_mxfcxshyigtl",
-    "status": "draft",
+    "status": "approved",
     "createdAt": "2026-12-08T23:55:51.814Z",
     "theme": "Política fiscal e impacto no bolso",
     "title": "Ajuste fiscal",
@@ -459,7 +459,8 @@
       "comCta": false,
       "brollClips": 6,
       "cortes": 6
-    }
+    },
+    "decidedAt": "2026-12-10T01:10:56.246Z"
   },
   {
     "id": "sh_mxfcyeb77r54",
