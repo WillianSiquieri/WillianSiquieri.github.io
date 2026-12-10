@@ -2988,5 +2988,72 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-10T01:58:59.171Z"
+  },
+  {
+    "id": "sh_mxhhj2cz6ht9",
+    "status": "published",
+    "createdAt": "2026-12-10T11:39:55.187Z",
+    "theme": "Política e preço dos combustíveis",
+    "title": "Desoneração da gasolina e etanol: o que muda no seu bolso?",
+    "hook": "A gasolina vai ficar mais barata até o fim do ano?",
+    "script": "Sim, o governo acabou de prorrogar a desoneração da gasolina e do etanol até 31 de dezembro de 2026. Isso significa que o imposto sobre esses combustíveis não será cobrado nesse período. Para o consumidor, o preço na bomba deve ficar mais estável, já que a alíquota não aumenta. Mas fique atento: a medida só vale enquanto durar a prorrogação.",
+    "cta": "Quer saber como decisões do governo afetam seu dinheiro? Inscreva-se no canal e receba as novidades todos os dias.",
+    "destaques": [
+      {
+        "quando": "31 de dezembro de 2026",
+        "mostrar": "31/12/2026"
+      }
+    ],
+    "visualNoticia": [
+      "Governo Federal Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "gas station pump close up",
+      "fuel price board digital",
+      "car dashboard fuel gauge",
+      "government building exterior",
+      "people paying at gas station"
+    ],
+    "tags": [
+      "política",
+      "combustível",
+      "impostos",
+      "preço",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "desoneração",
+      "gasolina",
+      "etanol",
+      "preço combustível",
+      "bolsa família"
+    ],
+    "sourceLink": "https://g1.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-o-final-de-2026.ghtml",
+    "rationale": "Escolhi a notícia sobre a prorrogação da desoneração da gasolina e etanol porque combina política e impacto direto no bolso do espectador, atendendo ao foco de finanças do canal e ao formato de pergunta‑resposta direta.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 24,
+      "previewFile": "data/previews/sh_mxhhj2cz6ht9.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "sAFYlTo-WcE",
+    "previewUrl": "https://youtube.com/shorts/sAFYlTo-WcE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-10T11:39:55.187Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
