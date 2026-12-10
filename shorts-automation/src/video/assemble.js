@@ -13,6 +13,7 @@ import { hasFfmpeg, run } from './ffmpeg.js';
 import { synthesize, variantFor } from './tts.js';
 import { aplicar as aplicarPronuncia, restaurarCues } from './pronuncia.js';
 import { localizarDestaques, eventosDestaque, ESTILO_DESTAQUE } from './destaques.js';
+import { eventosGrafico, janelaGrafico, ESTILOS_GRAFICO } from './grafico.js';
 import { fetchBrollClips } from './broll.js';
 
 // --- Legendas -------------------------------------------------------------
@@ -79,7 +80,7 @@ function assEscape(t) {
 
 // Monta o arquivo .ass. Alignment 2 (rodapé-central) + MarginV alta = zona de leitura
 // no meio-inferior, longe da UI do YouTube. Contorno grosso para ler sobre qualquer fundo.
-function buildAss(chunks, { width, height, destaques = [] }) {
+function buildAss(chunks, { width, height, destaques = [], grafico = null, cues = null, duracaoMs = 0 }) {
   const style =
     'Style: Main,DejaVu Sans,104,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,' +
     '-1,0,0,0,100,100,1,0,1,8,4,2,140,140,560,1';
@@ -93,7 +94,8 @@ function buildAss(chunks, { width, height, destaques = [] }) {
     `[V4+ Styles]\n` +
     `Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n` +
     `${style}\n` +
-    `${ESTILO_DESTAQUE}\n\n` +
+    `${ESTILO_DESTAQUE}\n` +
+    `${ESTILOS_GRAFICO.join('\n')}\n\n` +
     `[Events]\n` +
     `Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n`;
   const events = chunks
@@ -102,7 +104,14 @@ function buildAss(chunks, { width, height, destaques = [] }) {
     .join('\n');
   // Destaques numéricos entram numa camada acima, no topo da tela.
   const stats = destaques.length ? '\n' + eventosDestaque(destaques, msToAss, assEscape) : '';
-  return header + events + stats + '\n';
+  // Gráfico explicativo (short educativo), no miolo da tela.
+  const graf = grafico
+    ? (() => {
+        const ev = eventosGrafico(grafico, janelaGrafico(grafico, cues, duracaoMs), msToAss, assEscape);
+        return ev ? '\n' + ev : '';
+      })()
+    : '';
+  return header + events + stats + graf + '\n';
 }
 
 // --- Fundo ----------------------------------------------------------------
@@ -271,7 +280,12 @@ export async function assembleVideo(draft, { config, workDir, previewDir }) {
   const assPath = join(dir, 'subs.ass');
   // Destaques só fazem sentido com tempo por palavra; sem cues, não há onde ancorar.
   const destaques = cuesOriginais ? localizarDestaques(draft.destaques, cuesOriginais) : [];
-  await writeFile(assPath, buildAss(chunks, { width, height, destaques }), 'utf8');
+  await writeFile(assPath, buildAss(chunks, {
+    width, height, destaques,
+    grafico: draft.grafico || null,
+    cues: cuesOriginais,
+    duracaoMs: Math.round(durationSec * 1000),
+  }), 'utf8');
 
   // 3) Fundo: b-roll de vídeo (Pexels) quando disponível; senão gradiente.
   const style = config.video?.backgroundStyle || 'auto';

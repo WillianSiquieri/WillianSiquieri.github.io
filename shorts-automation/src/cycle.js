@@ -21,6 +21,7 @@ import { assembleVideo } from './video/assemble.js';
 import { uploadShort, youtubeReady } from './youtube/upload.js';
 import { refreshAnalytics, topPerformers, worstPerformers } from './youtube/analytics.js';
 import { log, warn, makeId, argFlag, collapseRepeats } from './util.js';
+import { proximoConceito } from './sources/educativo.js';
 
 // A IA às vezes INVENTA o sourceLink em vez de copiar o do item escolhido (no
 // canal bíblico ela devolveu URLs do biblegateway no lugar de "biblia:noe-arca").
@@ -104,8 +105,21 @@ async function main() {
   log(`${items.length} itens coletados, ${fresh.length} inéditos.`);
 
   const count = Number(argFlag('count', settings.shortsPerDay || 2));
+
+  // Um short educativo por lote, quando a cadência permite. Notícia depende de
+  // o dia render manchete boa; explicação de mecanismo não envelhece e aceita
+  // gráfico na tela. A escolha é determinística (não fica a cargo da IA, que
+  // foi instruída a priorizar política e nunca escolheria o educativo).
+  const taxaEdu = config.educativo?.rate ?? 0.25;
+  const vagasEdu = Math.min(count, Math.round(count * taxaEdu));
+  const educativo =
+    vagasEdu > 0 ? proximoConceito(usedKeys(queue, published)) : null;
+  if (educativo) log(`Lote inclui 1 short educativo: ${educativo.title}`);
+  // O item educativo entra na lista para o resolveItem casar o draft com ele e
+  // herdar os termos visuais e o link de deduplicação.
+  const paraGerar = educativo ? [educativo, ...fresh] : fresh;
   const drafts = await generateShorts({
-    items: fresh,
+    items: paraGerar,
     preferences: effectivePreferences(settings, feedback),
     topPerformers: performers,
     worstPerformers: piores,
@@ -114,6 +128,7 @@ async function main() {
     llm: config.llm,
     prompt: config.prompt,
     formats: config.formats,
+    educativo,
   });
   log(`${drafts.length} drafts gerados.`);
 
@@ -126,7 +141,7 @@ async function main() {
 
   for (const d of drafts) {
     const id = makeId();
-    const origem = resolveItem(d, fresh);
+    const origem = resolveItem(d, paraGerar);
     if (!origem) warn(`Draft "${d.title}" não casou com nenhum item da fonte — sem termos visuais e sem dedup confiável.`);
     const entry = {
       id,
@@ -139,6 +154,8 @@ async function main() {
       cta: d.cta || '',
       destaques: Array.isArray(d.destaques) ? d.destaques.slice(0, 3) : [],
       visualNoticia: Array.isArray(d.visualNoticia) ? d.visualNoticia.slice(0, 2) : [],
+      grafico: d.grafico && Array.isArray(d.grafico.itens) ? d.grafico : null,
+      educativo: Boolean(origem?.conceito),
       // Termos visuais curados da fonte (catálogo bíblico), quando houver:
       // o b-roll prefere estes ao mapa de palavras-chave.
       // Prioridade: termos curados da fonte (catálogo bíblico) > termos que a IA
