@@ -13,11 +13,16 @@ import { warn } from '../util.js';
 // Área do gráfico em coordenadas de 1080x1920. Fica entre o destaque numérico
 // (topo, MarginV 300) e a legenda (base, MarginV 560 → ~y 1360).
 const AREA = { x0: 150, x1: 930, base: 1150, alturaMax: 400, titulo: 620 };
+// Barra larga demais vira faixa: com 2 itens a area inteira daria 377px de
+// largura para 67px de altura. Limita e centraliza o conjunto.
+const LARG_MAX = 210;
 
 export const ESTILOS_GRAFICO = [
   // Barra: cor de acento, sem contorno (o desenho ja e solido).
   'Style: GrafBar,DejaVu Sans,40,&H0043E8FF,&H0043E8FF,&H00101010,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1',
   'Style: GrafTxt,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,0,0,1,5,2,8,0,0,0,1',
+  // Rotulo menor que o valor: cabe o nome inteiro em ate tres linhas.
+  'Style: GrafLbl,DejaVu Sans,36,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,0,0,0,0,100,100,0,0,1,4,2,8,0,0,0,1',
   'Style: GrafTit,DejaVu Sans,56,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,0,0,1,6,2,8,0,0,0,1',
 ];
 
@@ -26,6 +31,21 @@ const num = (v) => {
   return Number.isFinite(n) ? n : null;
 };
 
+// Quebra o rotulo em linhas em vez de cortar no meio da palavra: "Rendimento
+// depósito" aparecia como "Rendimento dep" na tela.
+function quebrar(rotulo, porLinha, maxLinhas = 3) {
+  const palavras = String(rotulo).split(/\s+/).filter(Boolean);
+  const linhas = [''];
+  for (const p of palavras) {
+    const atual = linhas[linhas.length - 1];
+    if (!atual) linhas[linhas.length - 1] = p;
+    else if (atual.length + 1 + p.length <= porLinha) linhas[linhas.length - 1] = `${atual} ${p}`;
+    else if (linhas.length < maxLinhas) linhas.push(p);
+    else break;
+  }
+  return linhas.filter(Boolean);
+}
+
 /**
  * Eventos ASS de um gráfico de barras revelado em sequência.
  * `grafico` = { titulo, itens: [{ rotulo, valor, nota? }] }.
@@ -33,7 +53,7 @@ const num = (v) => {
  */
 export function eventosGrafico(grafico, janela, msToAss, assEscape) {
   const itens = (grafico?.itens || [])
-    .map((it) => ({ rotulo: String(it?.rotulo || '').slice(0, 14), valor: num(it?.valor), nota: it?.nota }))
+    .map((it) => ({ rotulo: String(it?.rotulo || '').trim().slice(0, 28), valor: num(it?.valor), nota: it?.nota }))
     .filter((it) => it.rotulo && it.valor !== null)
     .slice(0, 4);
   if (itens.length < 2) {
@@ -50,8 +70,14 @@ export function eventosGrafico(grafico, janela, msToAss, assEscape) {
   const dur = Math.max(1500, end - start);
   const maxV = Math.max(...itens.map((i) => Math.abs(i.valor))) || 1;
   const larguraTotal = AREA.x1 - AREA.x0;
-  const vao = 26;
-  const larg = Math.floor((larguraTotal - vao * (itens.length - 1)) / itens.length);
+  const vao = 40;
+  const larg = Math.min(LARG_MAX, Math.floor((larguraTotal - vao * (itens.length - 1)) / itens.length));
+  // Centraliza o grupo quando as barras nao ocupam a area inteira.
+  const ocupado = larg * itens.length + vao * (itens.length - 1);
+  const xIni = AREA.x0 + Math.round((larguraTotal - ocupado) / 2);
+  // ~20px por caractere no corpo 36: o rotulo precisa caber na LARGURA DA BARRA,
+  // senao os rotulos vizinhos se encostam.
+  const porLinha = Math.max(7, Math.floor(larg / 20));
   const ev = [];
 
   if (grafico?.titulo) {
@@ -63,8 +89,10 @@ export function eventosGrafico(grafico, janela, msToAss, assEscape) {
   itens.forEach((it, i) => {
     // Revela em sequência: a última barra ainda fica tempo suficiente na tela.
     const t0 = start + Math.round((dur * 0.12 * i));
-    const x = AREA.x0 + i * (larg + vao);
-    const h = Math.max(14, Math.round((Math.abs(it.valor) / maxV) * AREA.alturaMax));
+    const x = xIni + i * (larg + vao);
+    // Minimo so para a barra nao sumir atras do proprio valor; a proporcao
+    // entre os itens continua honesta.
+    const h = Math.max(26, Math.round((Math.abs(it.valor) / maxV) * AREA.alturaMax));
     const topo = AREA.base - h;
 
     // Retângulo em coordenadas absolutas; \p1 desenha no espaço do PlayRes.
@@ -77,10 +105,11 @@ export function eventosGrafico(grafico, janela, msToAss, assEscape) {
       `Dialogue: 2,${msToAss(t0)},${msToAss(end)},GrafTxt,,0,0,0,,` +
         `{\\pos(${x + Math.round(larg / 2)},${topo - 10})\\an2\\fad(180,200)}${assEscape(String(it.nota || it.valor))}`
     );
-    // Rótulo abaixo da linha de base.
+    // Rótulo abaixo da linha de base, quebrado para caber sob a barra.
+    const linhas = quebrar(it.rotulo, porLinha).map((l) => assEscape(l)).join('\\N');
     ev.push(
-      `Dialogue: 2,${msToAss(t0)},${msToAss(end)},GrafTxt,,0,0,0,,` +
-        `{\\pos(${x + Math.round(larg / 2)},${AREA.base + 12})\\an8\\fad(180,200)}${assEscape(it.rotulo)}`
+      `Dialogue: 2,${msToAss(t0)},${msToAss(end)},GrafLbl,,0,0,0,,` +
+        `{\\pos(${x + Math.round(larg / 2)},${AREA.base + 12})\\an8\\fad(180,200)}${linhas}`
     );
   });
 
