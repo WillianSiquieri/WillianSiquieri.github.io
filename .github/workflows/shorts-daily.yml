@@ -1,10 +1,19 @@
 name: Shorts · Ciclo diário
 
 # Gera os shorts do dia a partir das fontes de notícias.
-# Roda no fuso ~09:00 BRT (12:00 UTC) e também pode ser disparado manualmente.
+#
+# Três tentativas por dia, não porque queiramos três lotes: o agendamento do
+# GitHub Actions é "melhor esforço" e falha de dois jeitos observados aqui — sai
+# com horas de atraso (00:47, 09:55, 14:17, 22:54) ou não sai (09 e 10/12/2026).
+# O minuto :00 é o mais disputado, daí os minutos quebrados.
+#
+# A cota diária vive no cycle.js: a segunda e a terceira tentativas só geram o
+# que faltou para `shortsPerDay` e saem em silêncio se o dia já estiver completo.
 on:
   schedule:
-    - cron: '0 12 * * *'
+    - cron: '23 11 * * *' # ~08:23 BRT
+    - cron: '41 15 * * *' # ~12:41 BRT
+    - cron: '17 20 * * *' # ~17:17 BRT
   # Reutilizável: cada canal tem um workflow fino que chama este, passando o
   # seu nome. Assim os passos do pipeline ficam num lugar só.
   workflow_call:

@@ -23,6 +23,12 @@ import { refreshAnalytics, topPerformers, worstPerformers } from './youtube/anal
 import { log, warn, makeId, argFlag, collapseRepeats } from './util.js';
 import { proximoConceito } from './sources/educativo.js';
 
+// Dia no fuso do público (não UTC): a cota diária tem que virar à meia-noite de
+// Brasília, senão um ciclo das 22h e outro das 00h30 contariam como dias
+// diferentes para o runner e como o mesmo dia para quem assiste.
+const diaSP = (d) =>
+  new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+
 // A IA às vezes INVENTA o sourceLink em vez de copiar o do item escolhido (no
 // canal bíblico ela devolveu URLs do biblegateway no lugar de "biblia:noe-arca").
 // Isso quebra duas coisas de uma vez: os termos visuais curados não são achados,
@@ -89,6 +95,21 @@ async function main() {
     return;
   }
 
+  // O agendamento do GitHub Actions é "melhor esforço": a execução diária saiu
+  // em horas completamente diferentes (00:47, 09:55, 14:17, 22:54) e nos dias
+  // 09 e 10/12 simplesmente não saiu. Por isso o workflow tenta mais de uma vez
+  // por dia — e esta trava é o que impede a segunda tentativa de dobrar a cota
+  // quando a primeira funcionou.
+  const cota = Number(argFlag('count', settings.shortsPerDay || 2));
+  const hoje = diaSP(new Date());
+  const feitosHoje = [...queue, ...published].filter(
+    (e) => e.createdAt && diaSP(new Date(e.createdAt)) === hoje
+  ).length;
+  if (!argFlag('force') && feitosHoje >= cota) {
+    log(`Cota do dia já cumprida: ${feitosHoje}/${cota} short(s) em ${hoje}. (use --force para ignorar)`);
+    return;
+  }
+
   // Analytics primeiro, para orientar a geração.
   try {
     await refreshAnalytics();
@@ -104,7 +125,10 @@ async function main() {
   const fresh = items.filter((it) => it.link && !used.has(it.link));
   log(`${items.length} itens coletados, ${fresh.length} inéditos.`);
 
-  const count = Number(argFlag('count', settings.shortsPerDay || 2));
+  // Só gera o que falta para a cota, para a segunda tentativa do dia completar
+  // um lote parcial em vez de repetir o lote inteiro.
+  const count = argFlag('force') ? cota : Math.max(1, cota - feitosHoje);
+  if (feitosHoje && !argFlag('force')) log(`${feitosHoje}/${cota} short(s) já feitos hoje; gerando os ${count} restantes.`);
 
   // Um short educativo por lote, quando a cadência permite. Notícia depende de
   // o dia render manchete boa; explicação de mecanismo não envelhece e aceita
