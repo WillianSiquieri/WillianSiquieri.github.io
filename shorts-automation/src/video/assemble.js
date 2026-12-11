@@ -147,7 +147,6 @@ export function brollRenderArgs({ clips, segments, durationSec, width, height, a
     // Aceita tanto string (compatibilidade) quanto { path, tipo }.
     const caminho = typeof clip === 'string' ? clip : clip.path;
     const ehFoto = typeof clip !== 'string' && clip.tipo === 'foto';
-    const volta = Math.floor(i / clips.length); // 0 na 1ª passada, 1 na 2ª…
 
     if (ehFoto) {
       // Foto parada num short é morte: entra com movimento lento de câmera
@@ -170,7 +169,7 @@ export function brollRenderArgs({ clips, segments, durationSec, width, height, a
       filters.push(
         `[${i}:v]${pre},zoompan=z=${z}:d=1:` +
           `x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=${width}x${height}:fps=${fps},` +
-          `setsar=1${volta % 2 === 1 ? ',hflip' : ''},setpts=PTS-STARTPTS[v${i}]`
+          `setsar=1,setpts=PTS-STARTPTS[v${i}]`
       );
     } else {
       // -stream_loop/-t antes do -i: cada entrada já sai com a duração do segmento,
@@ -179,7 +178,6 @@ export function brollRenderArgs({ clips, segments, durationSec, width, height, a
       filters.push(
         `[${i}:v]scale=${width}:${height}:force_original_aspect_ratio=increase,` +
           `crop=${width}:${height},setsar=1,fps=${fps}` +
-          (volta % 2 === 1 ? ',hflip' : '') +
           `,setpts=PTS-STARTPTS[v${i}]`
       );
     }
@@ -290,7 +288,11 @@ export async function assembleVideo(draft, { config, workDir, previewDir }) {
   // 3) Fundo: b-roll de vídeo (Pexels) quando disponível; senão gradiente.
   const style = config.video?.backgroundStyle || 'auto';
   const segments = segmentCount(durationSec, config.video?.brollSegmentSec || 5);
-  const maxClips = config.video?.brollMaxClips || 6;
+  // Um clipe por corte. Antes o teto era 6 e um short de 10 cortes reciclava os
+  // mesmos clipes, espelhados para "disfarçar" — o que piorava: imagem com
+  // texto saía invertida. Sem espelho, repetir é visível, então a resposta é
+  // buscar clipe suficiente.
+  const maxClips = config.video?.brollMaxClips || 12;
   let brollPaths = [];
   if (style === 'stock' || style === 'auto') {
     brollPaths = await fetchBrollClips(draft, dir, Math.min(segments, maxClips), width, height, {
@@ -302,6 +304,11 @@ export async function assembleVideo(draft, { config, workDir, previewDir }) {
   let args;
   if (brollPaths.length) {
     log(`Fundo: ${segments} cortes de ~${(durationSec / segments).toFixed(1)}s com ${brollPaths.length} clipes`);
+    // Sem espelhamento, clipe a menos é imagem repetida na tela. Fica no log
+    // para dar para ver quando os provedores não entregaram o suficiente.
+    if (brollPaths.length < segments) {
+      warn(`Só ${brollPaths.length} clipes para ${segments} cortes: ${segments - brollPaths.length} se repetem.`);
+    }
     args = brollRenderArgs({
       clips: brollPaths,
       segments,

@@ -18,7 +18,7 @@
     "targetDurationSec": 45,
     "backgroundStyle": "auto",
     "brollSegmentSec": 5,
-    "brollMaxClips": 6,
+    "brollMaxClips": 12,
     "brollFotoRate": 0.35,
     "categoryId": "25"
   },
