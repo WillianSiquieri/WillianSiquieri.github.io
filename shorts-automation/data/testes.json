@@ -1,151 +1,5 @@
 [
   {
-    "id": "sh_mxfdlnp2dfv5",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:14:25.334Z",
-    "theme": "número que choca",
-    "title": "R$ 2,4 bi de vendas da C&A e o que isso traz ao seu bolso",
-    "hook": "Dois bilhões e quatrocentos milhões de reais.",
-    "script": "A C&A bateu R$ 2,4 bilhões em vendas no fim de 2025. Para acelerar a temporada, a rede já mudou a escala de trabalho para cinco dias, com dois dias de folga. Isso pode reduzir o preço de algumas peças, mas também pressiona a produção. Na prática, quem compra pode encontrar descontos mais cedo, enquanto os trabalhadores têm menos dias de descanso.",
-    "cta": "Quer entender como decisões das grandes redes afetam seu consumo? Inscreva‑se no canal e fique por dentro das movimentações que mexem com o seu bolso.",
-    "destaques": [
-      {
-        "quando": "Dois bilhões e quatrocentos milhões de reais",
-        "mostrar": "R$ 2,4 bi"
-      }
-    ],
-    "visualNoticia": [
-      "C&A"
-    ],
-    "tags": [
-      "C&A",
-      "vendas",
-      "consumo",
-      "emprego",
-      "economia"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://exame.com/invest/mercados/por-que-a-ca-antecipou-a-escala-5x2-antes-do-natal-apos-vender-r-24-bi-no-fim-de-2025/",
-    "rationale": "Tema de grande interesse (vendas de varejo) ligado ao consumo e ao emprego, dentro da mediana alta de visualizações. Formato 'número que choca' usado, sem foco em lucro de empresa, mas explicando impacto direto no consumidor.",
-    "aiProvider": "groq",
-    "formato": "número que choca",
-    "duracaoPedida": "22–32s",
-    "video": {
-      "rendered": true,
-      "durationSec": 27,
-      "previewFile": "data/previews/sh_mxfdlnp2dfv5.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-AntonioNeural",
-      "ttsRate": "+12%",
-      "comCta": false,
-      "creditos": [],
-      "brollClips": 6,
-      "cortes": 6
-    }
-  },
-  {
-    "id": "sh_mxfdm4x0h511",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:14:25.334Z",
-    "theme": "pergunta e resposta direta",
-    "title": "O que muda com o fim do atendimento da Coins.xyz para pessoa física?",
-    "hook": "A Coins.xyz vai fechar o acesso para quem é pessoa física?",
-    "script": "Sim, a corretora anunciou que encerra o atendimento a pessoas físicas no Brasil. A decisão foca no mercado B2B, onde a empresa vê maior oportunidade. Para quem ainda tem conta, o suporte continuará até o fim do prazo de transição, mas novas compras de cripto precisarão de outra corretora. Em resumo, quem investe por conta própria terá que migrar.",
-    "cta": "Se você acompanha o mundo das criptomoedas, inscreva‑se no canal para receber alertas sobre mudanças que podem afetar seus investimentos.",
-    "destaques": [
-      {
-        "quando": "encerrar o atendimento a pessoas físicas",
-        "mostrar": "Fim para PF"
-      }
-    ],
-    "visualNoticia": [
-      "Coins.xyz"
-    ],
-    "tags": [
-      "Coins.xyz",
-      "cripto",
-      "corretora",
-      "B2B",
-      "investimento"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://livecoins.com.br/corretora-coins-xyz-encerra-atendimento-para-pessoas-fisicas-no-brasil-e-passa-a-se-concentrar-no-mercado-b2b/",
-    "rationale": "Notícia de política econômica (regulação e operação de corretoras) com efeito direto nos investidores. Formato 'pergunta e resposta direta' aplicado, mantendo linguagem simples e foco no impacto ao bolso.",
-    "aiProvider": "groq",
-    "formato": "pergunta e resposta direta",
-    "duracaoPedida": "20–28s",
-    "video": {
-      "rendered": true,
-      "durationSec": 27,
-      "previewFile": "data/previews/sh_mxfdm4x0h511.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "default",
-      "comCta": false,
-      "creditos": [],
-      "brollClips": 6,
-      "cortes": 6
-    }
-  },
-  {
-    "id": "sh_mxfdpe5zfuc5",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:17:19.607Z",
-    "theme": "geopolítica e tecnologia",
-    "title": "Execução chinesa de chips da Nvidia: risco ao mercado brasileiro",
-    "hook": "Um bilhão de dólares em chips desviados.",
-    "script": "Autoridades dos Estados Unidos abriram investigação sobre um executivo chinês que teria enviado chips da Nvidia para a China. O valor estimado do desvio passa de um bilhão de dólares. Isso pode gerar sanções e restrições ao comércio de tecnologia. Para quem investe em ações de tecnologia, a volatilidade pode subir. Fique atento ao risco de perdas no seu portfólio.",
-    "cta": "Quer entender como essas tensões afetam seu dinheiro? Inscreva-se no canal e receba análises diárias sobre o impacto global nos seus investimentos.",
-    "destaques": [
-      {
-        "quando": "Um bilhão de dólares em chips desviados",
-        "mostrar": "US$ 1 bi"
-      }
-    ],
-    "visualNoticia": [
-      "Executivo chinês",
-      "Nvidia"
-    ],
-    "tags": [
-      "geopolítica",
-      "tecnologia",
-      "Nvidia",
-      "investimento",
-      "sanções"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
-    "rationale": "Tema de alta relevância política e econômico, conecta risco de mercado ao bolso do investidor.",
-    "aiProvider": "groq",
-    "formato": "número que choca",
-    "duracaoPedida": "22–32s",
-    "video": {
-      "rendered": true,
-      "durationSec": 26,
-      "previewFile": "data/previews/sh_mxfdpe5zfuc5.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-ThalitaNeural",
-      "ttsRate": "+6%",
-      "comCta": false,
-      "creditos": [
-        {
-          "titulo": "ROC Executive Yuan Sittings Agenda 1134 19690821.jpg",
-          "autor": "Solomon203",
-          "licenca": "Public domain",
-          "pagina": "https://commons.wikimedia.org/?curid=38591065"
-        },
-        {
-          "titulo": "Nintendo Switch 2 NVIDIA SoC GMLX30-A1.jpg",
-          "autor": "Bechology",
-          "licenca": "CC BY 4.0",
-          "pagina": "https://commons.wikimedia.org/?curid=180770813"
-        }
-      ],
-      "brollClips": 6,
-      "cortes": 6
-    }
-  },
-  {
     "id": "sh_mxfdq06giyd1",
     "status": "draft",
     "createdAt": "2026-12-09T00:17:19.607Z",
@@ -1924,6 +1778,216 @@
       "creditos": [],
       "brollClips": 6,
       "cortes": 6
+    }
+  },
+  {
+    "id": "sh_mxif7c1u1edw",
+    "status": "draft",
+    "createdAt": "2026-12-11T03:22:34.818Z",
+    "theme": "educativo",
+    "title": "O que acontece quando você clica em comprar? Exemplo com R$ 1 mil",
+    "hook": "Apertei comprar e já me perguntei: onde está meu dinheiro?",
+    "script": "Você decide investir R$ 1 mil em 10 ações que custam R$ 100 cada. Primeiro, sua corretora envia a ordem ao mercado – isso leva meio segundo. Em seguida, o livro de ofertas casa sua compra com um vendedor – outro meio segundo. Por fim, a liquidação registra a transferência e as ações aparecem na sua carteira – mais um segundo. No total, são dois segundos do clique até a ação ficar na sua conta.",
+    "cta": "Quer entender mais sobre cada etapa dos seus investimentos? Inscreva‑se no canal e fique por dentro das explicações que protegem seu bolso.",
+    "destaques": [
+      {
+        "quando": "R$ 1 mil",
+        "mostrar": "R$ 1 mil"
+      },
+      {
+        "quando": "dois segundos",
+        "mostrar": "2 s"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Tempo de cada etapa da ordem",
+      "quando": "No total, são dois segundos do clique até a ação ficar na sua conta",
+      "itens": [
+        {
+          "rotulo": "Envio",
+          "valor": 0.5,
+          "nota": "0,5 s"
+        },
+        {
+          "rotulo": "Casamento",
+          "valor": 0.5,
+          "nota": "0,5 s"
+        },
+        {
+          "rotulo": "Liquidação",
+          "valor": 1,
+          "nota": "1 s"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "trading floor screens",
+      "server room blue lights",
+      "smartphone trading app",
+      "data center racks"
+    ],
+    "tags": [
+      "finanças",
+      "investimento",
+      "educação financeira",
+      "ordem de compra",
+      "bolsa de valores"
+    ],
+    "captionKeywords": [
+      "ordem de compra",
+      "investimento",
+      "tempo de execução",
+      "corretora"
+    ],
+    "sourceLink": "edu:ordem-mercado",
+    "rationale": "Explica de forma simples o processo de compra de ações, trazendo número concreto e relevância direta ao bolso do espectador.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxif7c1u1edw.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mxif84q8e3g2",
+    "status": "draft",
+    "createdAt": "2026-12-11T03:22:34.818Z",
+    "theme": "politica",
+    "title": "PEC do ajuste fiscal",
+    "hook": "A Câmara acabou de aprovar a PEC que muda R$ 100 bilhões de arrecadação.",
+    "script": "A proposta de ajuste fiscal aprovada hoje reduz gastos e aumenta a base de arrecadação em cerca de R$ 100 bilhões. O governo ganha: mais recursos para pagar dívida e manter serviços. Contribuintes de alta renda sentem menos pressão, pois parte das mudanças recai sobre impostos corporativos. Já a população de baixa renda pode perder poder de compra, já que o aumento de tributos indiretos costuma pesar mais sobre quem tem menor renda. Em resumo, o Estado sai mais forte, enquanto quem tem menos dinheiro sente o aperto. Em que lado você está?",
+    "cta": "Quer saber como essas mudanças afetam o seu salário e seus gastos? Inscreva‑se no canal e acompanhe as análises que colocam o governo no seu bolso.",
+    "destaques": [
+      {
+        "quando": "R$ 100 bilhões",
+        "mostrar": "R$ 100 bi"
+      }
+    ],
+    "visualNoticia": [
+      "Câmara dos Deputados"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "parliament chamber interior",
+      "government document on desk",
+      "tax form close up",
+      "hand holding calculator",
+      "people shopping market"
+    ],
+    "tags": [
+      "política",
+      "fiscal",
+      "impostos",
+      "economia",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "ajuste fiscal",
+      "PEC",
+      "impostos",
+      "gastos públicos"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/politica/camara-aprova-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+    "rationale": "Tema político com grande potencial de alcance, focado no impacto financeiro direto para diferentes perfis de contribuintes.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 41,
+      "previewFile": "data/previews/sh_mxif84q8e3g2.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Câmara dos Deputados do Brasil vista do 10º andar do Anexo IV.jpg",
+          "autor": "Saulo Cruz",
+          "licenca": "CC BY 3.0",
+          "pagina": "https://commons.wikimedia.org/?curid=44994645"
+        }
+      ],
+      "brollClips": 9,
+      "cortes": 9
+    }
+  },
+  {
+    "id": "sh_mxif96vkb6is",
+    "status": "draft",
+    "createdAt": "2026-12-11T03:22:34.818Z",
+    "theme": "geopolítica",
+    "title": "Wall Street despenca 3%: o que desencadeou e o que vem?",
+    "hook": "Os principais índices fecharam em queda de três por cento hoje.",
+    "script": "A sessão de hoje em Nova York terminou com a bolsa recuando três por cento. O movimento começou com a divulgação de projeções de um Federal Reserve mais agressivo em 2027, sinalizando juros ainda mais altos. Isso assustou investidores, que venderam ações de tecnologia e bancos. Em seguida, o mercado reagiu à alta nos rendimentos dos títulos do Tesouro, reforçando a fuga para a segurança. Agora, analistas esperam volatilidade nos próximos dias enquanto o Fed prepara sua próxima decisão.",
+    "cta": "Quer entender como a política do Fed pode mexer no seu investimento? Inscreva‑se no canal e receba as análises diárias que ajudam a proteger seu patrimônio.",
+    "destaques": [
+      {
+        "quando": "três por cento",
+        "mostrar": "▼ 3%"
+      }
+    ],
+    "visualNoticia": [
+      "Federal Reserve"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "stock market floor trading",
+      "dow jones screen red",
+      "federal reserve building exterior",
+      "trading chart falling line",
+      "investor looking at screen worried"
+    ],
+    "tags": [
+      "economia",
+      "mercado",
+      "Wall Street",
+      "Federal Reserve",
+      "ações"
+    ],
+    "captionKeywords": [
+      "Wall Street",
+      "queda",
+      "Fed",
+      "juros",
+      "investimento"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/wall-street-fecha-sessao-em-queda-de-cerca-de-3-com-perspectivas-de-um-fed-mais-agressivo-em-2027-davs/",
+    "rationale": "Notícia de mercado internacional com forte vínculo ao câmbio e juros, gerando interesse e relevância para o público brasileiro.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxif96vkb6is.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Federal Reserve balance sheet.png",
+          "autor": "FRED",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=111567210"
+        }
+      ],
+      "brollClips": 7,
+      "cortes": 7
     }
   }
 ]
