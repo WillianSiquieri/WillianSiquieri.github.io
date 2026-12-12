@@ -11,16 +11,21 @@ name: Minuto Financeiro · Ciclo diário
 # Separar o agendamento do workflow reutilizável segue o padrão que comprovada-
 # mente funciona aqui.
 #
-# São quatro horários porque o agendamento do GitHub é "melhor esforço" e já
-# atrasou horas neste repositório. Disparo repetido é inofensivo: a trava de
-# cota no cycle.js gera só o que falta para `shortsPerDay` no dia e encerra em
-# silêncio quando o dia já está completo.
+# De duas em duas horas, não porque queiramos 12 lotes: o GitHub descarta a
+# maior parte dos disparos agendados neste repositório. Medido entre 09 e
+# 11/12/2026, comparando o que cada cron pede com o que de fato rodou:
+#   Roupas Publicar  36 pedidos -> 5   Shorts Publicar  12 -> 4
+#   Roupas Ciclo     24 pedidos -> 5   Financeiro        4 -> 0
+# Ou seja ~20% dos disparos chegam, em horários sem relação com o cron (o
+# bíblico pede 10:00 e roda 02:57). Com quatro horários fixos o financeiro
+# tirou zero num dia inteiro. Com doze, a chance de nenhum pegar cai para ~7%.
+#
+# Disparo repetido é inofensivo: a trava de cota no cycle.js gera só o que
+# falta para `shortsPerDay` no dia e encerra em silêncio quando o dia já está
+# completo. O minuto quebrado evita a hora cheia, que é a mais disputada.
 on:
   schedule:
-    - cron: '23 11 * * *' # ~08:23 BRT
-    - cron: '41 15 * * *' # ~12:41 BRT
-    - cron: '17 20 * * *' # ~17:17 BRT
-    - cron: '09 23 * * *' # ~20:09 BRT — última rede do dia
+    - cron: '17 */2 * * *'
   workflow_dispatch:
     inputs:
       count:
