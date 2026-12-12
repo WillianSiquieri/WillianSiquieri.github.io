@@ -36,3 +36,22 @@ jobs:
       count: ${{ github.event.inputs.count || '' }}
       force: ${{ github.event.inputs.force == 'true' }}
       no_upload: ${{ github.event.inputs.no_upload == 'true' }}
+
+  # Rede de segurança do canal financeiro, não um segundo lote.
+  #
+  # O GitHub descarta ~80% dos disparos agendados neste repositório, e o
+  # financeiro-daily.yml já ficou um dia inteiro sem receber nenhum. Este
+  # agendamento aqui é o que mais pegou (3 de 3 entre 09 e 11/12), então vale
+  # mais como caminho redundante do que um quinto horário no outro arquivo.
+  #
+  # Não duplica nada: a trava de cota no cycle.js gera só o que falta para o
+  # dia e encerra em silêncio se o financeiro-daily já tiver completado.
+  # `needs: ciclo` é obrigatório — os dois chamam o mesmo workflow, que tem
+  # concurrency `shorts-state`; em paralelo um ficaria preso esperando o outro.
+  financeiro:
+    needs: ciclo
+    if: ${{ always() && github.event_name == 'schedule' }}
+    uses: ./.github/workflows/shorts-daily.yml
+    secrets: inherit
+    with:
+      channel: financeiro
