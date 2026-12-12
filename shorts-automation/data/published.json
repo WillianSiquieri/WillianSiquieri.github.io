@@ -3300,5 +3300,292 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-11T08:50:28.805Z"
+  },
+  {
+    "id": "sh_mxjvkbtt8q86",
+    "status": "published",
+    "createdAt": "2026-12-12T03:48:21.089Z",
+    "theme": "Fundos imobiliários",
+    "title": "Como receber aluguel sem comprar imóvel? Exemplo com R$ 10 mil",
+    "hook": "Quer ganhar renda de aluguel gastando pouco?",
+    "script": "Imagine que você compra um apartamento por R$ 100 mil e recebe R$ 600 de aluguel por mês. Precisa de entrada de R$ 100 mil, manutenção, IPTU. Agora, um fundo imobiliário aceita só R$ 10 mil de aplicação. O fundo paga cerca de 0,6% ao mês, ou R$ 60. Sem dor de cabeça, sem inquilino. Você recebe o dinheiro direto na conta, como dividendos.",
+    "cta": "Quer entender mais jeitos simples de fazer seu dinheiro trabalhar? Inscreva‑se no canal e fique por dentro das oportunidades para o seu bolso.",
+    "destaques": [
+      {
+        "quando": "R$ 100 mil",
+        "mostrar": "R$ 100 mil"
+      },
+      {
+        "quando": "R$ 10 mil",
+        "mostrar": "R$ 10 mil"
+      },
+      {
+        "quando": "R$ 600",
+        "mostrar": "R$ 600"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Entrada necessária: Imóvel vs Fundo",
+      "quando": "Precisa de entrada de R$ 100 mil",
+      "itens": [
+        {
+          "rotulo": "Imóvel",
+          "valor": 100000,
+          "nota": "R$ 100 mil"
+        },
+        {
+          "rotulo": "Fundo",
+          "valor": 10000,
+          "nota": "R$ 10 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "apartment building facade",
+      "shopping mall interior",
+      "warehouse logistics",
+      "keys handover"
+    ],
+    "tags": [
+      "fundos imobiliários",
+      "renda",
+      "investimento",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [
+      "fundos imobiliários",
+      "renda passiva",
+      "aluguel",
+      "investimento acessível"
+    ],
+    "sourceLink": "edu:fundo-imobiliario",
+    "rationale": "Conteúdo educativo que explica de forma prática o benefício dos fundos imobiliários, alinhado ao nicho de finanças e com exemplo numérico claro.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 38,
+      "previewFile": "data/previews/sh_mxjvkbtt8q86.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "Pf1hQPZu6tI",
+    "previewUrl": "https://youtube.com/shorts/Pf1hQPZu6tI",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-12T03:48:21.089Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxjvl5qsbvow",
+    "status": "published",
+    "createdAt": "2026-12-12T03:48:21.089Z",
+    "theme": "PGBL e redução de IR",
+    "title": "Aporte no PGBL até 31/12 corta seu imposto – veja o impacto",
+    "hook": "Ainda dá tempo de diminuir o imposto deste ano!",
+    "script": "Até 31 de dezembro, quem ainda não investiu no PGBL pode aportar até R$ 5 mil. Esse valor é deduzido da base de cálculo do IR, reduzindo a alíquota final. Por exemplo, quem paga 27,5% de IR e coloca R$ 5 mil, paga R$ 1,375 mil a menos. Sem aporte, o imposto seria R$ 2,75 mil. O ganho direto no bolso chega a R$ 1,375 mil. Aproveite a janela antes que ela feche.",
+    "cta": "Quer mais dicas de como usar a lei a favor do seu bolso? Inscreva‑se no canal e receba todas as oportunidades fiscais.",
+    "destaques": [
+      {
+        "quando": "R$ 5 mil",
+        "mostrar": "R$ 5 mil"
+      },
+      {
+        "quando": "27,5%",
+        "mostrar": "27,5%"
+      },
+      {
+        "quando": "R$ 1,375 mil",
+        "mostrar": "R$ 1,375 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "tax form close up",
+      "person typing on calculator",
+      "calendar December 31 close up",
+      "hand holding cash bills"
+    ],
+    "tags": [
+      "PGBL",
+      "IR",
+      "imposto",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [
+      "PGBL",
+      "imposto de renda",
+      "dedução",
+      "planejamento fiscal"
+    ],
+    "sourceLink": "https://exame.com/invest/minhas-financas/pgbl-voce-tem-ate-31-de-dezembro-para-reduzir-o-ir-veja-quanto-aportar-e-quando-nao-vale/",
+    "rationale": "Notícia fiscal que afeta diretamente o bolso do espectador, usando formato antes e depois para mostrar a diferença de imposto.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 48,
+      "previewFile": "data/previews/sh_mxjvl5qsbvow.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 10,
+      "cortes": 10
+    },
+    "youtubeId": "fAlQx6WPeqE",
+    "previewUrl": "https://youtube.com/shorts/fAlQx6WPeqE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-12T03:48:21.089Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxjvm4m1ab6d",
+    "status": "published",
+    "createdAt": "2026-12-12T03:48:21.089Z",
+    "theme": "Stablecoins e nova legislação",
+    "title": "Lei das stablecoins",
+    "hook": "O governo quer mudar as regras das stablecoins!",
+    "script": "O Congresso aprovou um projeto que cria uma categoria exclusiva para stablecoins, tirando‑as da definição de ativos virtuais. Quem ganha são as corretoras que poderão operar sem a classificação de cripto‑exchange, reduzindo custos regulatórios. Também ganham usuários que terão mais proteção e transparência. Quem perde são investidores que usavam stablecoins como reserva de valor, porque poderão enfrentar novas taxações e limites de uso. A mudança entra em vigor no próximo trimestre.",
+    "cta": "Curioso sobre como a regulação afeta seu dinheiro digital? Inscreva‑se no canal e acompanhe as novidades do mercado.",
+    "destaques": [
+      {
+        "quando": "próximo trimestre",
+        "mostrar": "Próximo trimestre"
+      }
+    ],
+    "visualNoticia": [
+      "Brazilian congress interior"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "digital coin icons",
+      "government building interior",
+      "person looking at phone finance app",
+      "chart showing regulation impact"
+    ],
+    "tags": [
+      "stablecoins",
+      "regulação",
+      "Brasil",
+      "finanças"
+    ],
+    "captionKeywords": [
+      "stablecoins",
+      "legislação",
+      "regulação",
+      "cripto"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/projeto-de-lei-propoe-retirar-stablecoins-da-definicao-de-ativos-virtuais-no-brasil/",
+    "rationale": "Formato quem ganha/quem perde, tema político‑econômico com impacto direto nos investidores de cripto.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 41,
+      "previewFile": "data/previews/sh_mxjvm4m1ab6d.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "dkWBGjhTZsQ",
+    "previewUrl": "https://youtube.com/shorts/dkWBGjhTZsQ",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-12T03:48:21.089Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxjvmzxh5u2q",
+    "status": "published",
+    "createdAt": "2026-12-12T03:48:21.089Z",
+    "theme": "PEC de ajuste fiscal",
+    "title": "PEC fiscal aprovada: o que vem agora para a economia?",
+    "hook": "O Congresso acabou de aprovar a nova PEC fiscal!",
+    "script": "Primeiro, a Câmara aprovou a PEC que fixa limite de gastos e cria imposto sobre grandes empresas de tecnologia. Em seguida, o Senado revisou e manteve as regras. Agora, o governo tem que ajustar o orçamento para cumprir o teto de despesas. Nos próximos dias, espere relatórios de impacto nas contas públicas e possíveis cortes de subsídios. O ponto de atenção será a reação do mercado de dívida, que pode elevar os juros se o risco fiscal aumentar.",
+    "cta": "Quer entender como as decisões do Congresso mexem com seu dinheiro? Inscreva‑se no canal e fique por dentro das mudanças econômicas.",
+    "destaques": [
+      {
+        "quando": "imposto sobre grandes empresas de tecnologia",
+        "mostrar": "Imposto Tech"
+      },
+      {
+        "quando": "teto de despesas",
+        "mostrar": "Teto de gastos"
+      }
+    ],
+    "visualNoticia": [
+      "Brazilian congress exterior"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "congress hall interior",
+      "document with pen close up",
+      "graph rising interest rates",
+      "people discussing finances"
+    ],
+    "tags": [
+      "PEC",
+      "fiscal",
+      "Brasil",
+      "economia"
+    ],
+    "captionKeywords": [
+      "PEC fiscal",
+      "ajuste de gastos",
+      "imposto tech",
+      "política econômica"
+    ],
+    "sourceLink": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+    "rationale": "Formato linha do tempo rápida, tema político‑econômico relevante, explicando consequências para o bolso do cidadão.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxjvmzxh5u2q.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "0ge7n1UTsAM",
+    "previewUrl": "https://youtube.com/shorts/0ge7n1UTsAM",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-12T03:48:21.089Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
