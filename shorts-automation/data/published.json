@@ -3599,5 +3599,270 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-12T21:30:02.937Z"
+  },
+  {
+    "id": "sh_mxllkhobcdwf",
+    "status": "published",
+    "createdAt": "2026-12-13T08:44:04.859Z",
+    "theme": "Spread bancário",
+    "title": "Por que o banco te paga 2% e cobra 12%?",
+    "hook": "Você sabia que o banco paga bem menos do que cobra?",
+    "script": "Imagine que você deixa R$ 1 mil na poupança e recebe 2% ao ano, ou seja, R$ 20. Ao mesmo tempo, o banco te empresta R$ 1 mil com taxa de 12% ao ano, cobrando R$ 120. A diferença de R$ 100 é o spread, o lucro do banco. Esse valor cobre custos operacionais, risco de inadimplência e ainda gera lucro. No seu bolso, significa que guardar dinheiro rende pouco enquanto o crédito sai caro.",
+    "cta": "Quer entender mais como os bancos ganham e como isso afeta seu dinheiro? Inscreva-se no canal e receba explicações simples todo dia.",
+    "destaques": [
+      {
+        "quando": "recebe 2% ao ano",
+        "mostrar": "2%"
+      },
+      {
+        "quando": "cobrar 12% ao ano",
+        "mostrar": "12%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "O que o banco paga vs cobra",
+      "quando": "Ao mesmo tempo, o banco te empresta R$ 1 mil com taxa de 12% ao ano",
+      "itens": [
+        {
+          "rotulo": "Paga",
+          "valor": 2,
+          "nota": "2%"
+        },
+        {
+          "rotulo": "Cobra",
+          "valor": 12,
+          "nota": "12%"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "bank facade building",
+      "atm machine person",
+      "contract papers pen",
+      "city financial district"
+    ],
+    "tags": [
+      "spread",
+      "banco",
+      "juros",
+      "educacao financeira"
+    ],
+    "captionKeywords": [
+      "spread bancário",
+      "juros",
+      "custo do crédito",
+      "poupança",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:spread",
+    "rationale": "Explica conceito de spread com exemplo numérico simples, tema de alta relevância e sem tom político, atendendo ao pedido de conteúdo educativo.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 41,
+      "previewFile": "data/previews/sh_mxllkhobcdwf.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "0_CTcrrZzHA",
+    "previewUrl": "https://youtube.com/shorts/0_CTcrrZzHA",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-13T08:44:04.859Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxllle1vjf7e",
+    "status": "published",
+    "createdAt": "2026-12-13T08:44:04.859Z",
+    "theme": "Fundos Imobiliários",
+    "title": "Desconto de FIIs chega a 30% em relação à pandemia",
+    "hook": "Trinta por cento de desconto nos FIIs!",
+    "script": "Os fundos imobiliários estão negociando 30% abaixo dos níveis vistos na pandemia. Esse número vem da média dos preços das cotas comparada ao pico de 2020. Com o desconto, a renda de aluguéis ainda paga dividendos, mas o preço mais baixo pode gerar ganho de capital quando o mercado se recuperar. Na prática, quem comprar agora paga menos por cada metro quadrado de renda futura.",
+    "cta": "Quer saber quando oportunidades como essa surgem e como aproveitar? Inscreva-se no canal e fique por dentro das melhores dicas de investimento.",
+    "destaques": [
+      {
+        "quando": "Trinta por cento de desconto",
+        "mostrar": "▼ 30%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "real estate building night",
+      "stock market screen showing FII ticker",
+      "hand holding tablet with chart",
+      "city skyline sunrise"
+    ],
+    "tags": [
+      "fundos imobiliários",
+      "desconto",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "FIIs",
+      "desconto",
+      "investimento imobiliário",
+      "rendimento"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/",
+    "rationale": "Utiliza formato de número que choca, foco em finanças pessoais e investimento, evita politicagem e mantém linguagem simples.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxllle1vjf7e.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "DjpDAN1103c",
+    "previewUrl": "https://youtube.com/shorts/DjpDAN1103c",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-13T08:44:04.859Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxllm2dm7i62",
+    "status": "published",
+    "createdAt": "2026-12-13T08:44:04.859Z",
+    "theme": "Parcelamento",
+    "title": "Por que comprar à vista parece mais caro que parcelado?",
+    "hook": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas?",
+    "script": "A diferença está nos juros embutidos nas parcelas. Quando você paga 10 vezes de R$ 100, o valor total pode ser maior que R$ 1 mil se houver juros. Sem juros, o preço fica igual, mas as lojas costumam oferecer “sem juros” para atrair o cliente, mesmo que o custo real seja repassado ao fornecedor. No seu bolso, o parcelamento sem juros não traz economia, só adia o pagamento.",
+    "cta": "Se você quer descobrir como o parcelamento afeta seu orçamento, inscreva-se no canal e receba dicas práticas todo dia.",
+    "destaques": [
+      {
+        "quando": "10 parcelas de R$ 100",
+        "mostrar": "10× R$ 100"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "shopping checkout screen",
+      "hand counting cash",
+      "credit card being swiped",
+      "calculator with numbers"
+    ],
+    "tags": [
+      "parcelas",
+      "finanças pessoais",
+      "consumo"
+    ],
+    "captionKeywords": [
+      "parcelamento",
+      "juros",
+      "compras",
+      "educação financeira"
+    ],
+    "sourceLink": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
+    "rationale": "Formato pergunta e resposta direta, tema de alto interesse para consumidores, sem tom político e explicativo.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxllm2dm7i62.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "MTWGQSYWm0g",
+    "previewUrl": "https://youtube.com/shorts/MTWGQSYWm0g",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-13T08:44:04.859Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxllmr5a3apa",
+    "status": "published",
+    "createdAt": "2026-12-13T08:44:04.859Z",
+    "theme": "Bitcoin 2027",
+    "title": "Mito: Bitcoin vai valer menos de US$ 10 mil em 2027",
+    "hook": "Todo mundo acha que o Bitcoin vai despencar para menos de dez mil dólares.",
+    "script": "Na verdade, a maioria dos analistas projeta que o Bitcoin alcance entre US$ 30 mil e US$ 60 mil até 2027. Essa previsão vem de modelos que consideram a escassez de 21 milhões de moedas e a adoção institucional crescente. O mito nasce da volatilidade recente, mas o cenário de longo prazo ainda é otimista. Use essa informação para avaliar se vale a pena manter ou diversificar seu portfólio.",
+    "cta": "Quer acompanhar as previsões de cripto e entender o que realmente importa? Inscreva-se no canal e receba análises diárias.",
+    "destaques": [
+      {
+        "quando": "entre US$ 30 mil e US$ 60 mil",
+        "mostrar": "US$ 30‑60 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin logo close up",
+      "digital chart rising",
+      "hand holding smartphone with crypto app",
+      "city night lights with neon"
+    ],
+    "tags": [
+      "bitcoin",
+      "previsão",
+      "criptomoeda"
+    ],
+    "captionKeywords": [
+      "bitcoin",
+      "previsão 2027",
+      "cripto",
+      "investimento"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/quanto-o-bitcoin-vai-valer-em-2027-veja-as-previsoes-dos-especialistas/",
+    "rationale": "Aplica formato mito vs realidade, foco em cripto que gera engajamento, evita politicagem e mantém linguagem clara.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 37,
+      "previewFile": "data/previews/sh_mxllmr5a3apa.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "3Z57XJNwkak",
+    "previewUrl": "https://youtube.com/shorts/3Z57XJNwkak",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-13T08:44:04.859Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
