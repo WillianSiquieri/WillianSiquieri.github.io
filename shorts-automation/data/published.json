@@ -3876,5 +3876,292 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-14T03:10:08.253Z"
+  },
+  {
+    "id": "sh_mxnk79bj6vtc",
+    "status": "published",
+    "createdAt": "2026-12-14T17:41:20.239Z",
+    "theme": "Liquidez",
+    "title": "Por que deixar R$ 10 mil parados pode custar R$ 500?",
+    "hook": "Dinheiro preso pode custar caro!",
+    "script": "Imagine que você tem dez mil reais guardados na conta corrente, sem rendimento. Em um ano você não ganha nada. Agora, se colocar esse dinheiro em um fundo com liquidez alta que rende cinco por cento ao ano, você ganha cincocentos reais. Mas só vale se conseguir resgatar rápido. Se precisar do dinheiro em dois dias, a conta demora trêscentos e sessenta e cinco dias, a ação pode ser vendida em dois dias e o imóvel leva cerca de cento e oitenta dias. Deixar o dinheiro preso perde o rendimento e ainda atrasa o acesso.",
+    "cta": "Quer entender mais como a liquidez afeta seu bolso? Inscreva‑se no canal e receba dicas práticas todos os dias.",
+    "destaques": [
+      {
+        "quando": "dez mil reais",
+        "mostrar": "R$ 10 mil"
+      },
+      {
+        "quando": "cinco por cento",
+        "mostrar": "5%"
+      },
+      {
+        "quando": "cincocentos reais",
+        "mostrar": "R$ 500"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Dias para virar dinheiro",
+      "quando": "Se precisar do dinheiro em dois dias, a conta demora trêscentos e sessenta e cinco dias, a ação pode ser vendida em dois dias e o imóvel leva cerca de cento e oitenta dias.",
+      "itens": [
+        {
+          "rotulo": "Conta",
+          "valor": 365,
+          "nota": "365 d"
+        },
+        {
+          "rotulo": "Ação",
+          "valor": 2,
+          "nota": "2 d"
+        },
+        {
+          "rotulo": "Imóvel",
+          "valor": 180,
+          "nota": "180 d"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "water pouring glass",
+      "house for sale sign",
+      "atm cash withdrawal",
+      "locked safe door"
+    ],
+    "tags": [
+      "liquidez",
+      "finanças pessoais",
+      "investimento",
+      "economia"
+    ],
+    "captionKeywords": [
+      "liquidez",
+      "rendimentos",
+      "investimento",
+      "dinheiro preso"
+    ],
+    "sourceLink": "edu:liquidez",
+    "rationale": "Tema educativo que explica risco de baixa liquidez com exemplo numérico simples, atende ao pedido de short educativo.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxnk79bj6vtc.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "6k0Qc9PGOnE",
+    "previewUrl": "https://youtube.com/shorts/6k0Qc9PGOnE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-14T17:41:20.239Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxnk7qoe4iue",
+    "status": "published",
+    "createdAt": "2026-12-14T17:41:20.239Z",
+    "theme": "Política e tecnologia",
+    "title": "Lula avisa bolha da IA: o que isso muda para seu bolso?",
+    "hook": "O presidente disparou alerta sobre a inteligência artificial!",
+    "script": "No último G20, o presidente Lula falou que a corrida pela IA pode virar bolha e que a África do Sul está sendo deixada de fora. Essa fala pode frear investimentos públicos em startups brasileiras de IA, reduzindo incentivos fiscais que hoje ajudam pequenas empresas a crescer. Se o governo cortar esses benefícios, menos vagas de tecnologia surgirão e o salário médio do setor pode ficar estagnado. Fique de olho nas próximas decisões do Ministério da Ciência, que devem ser anunciadas até março de 2025.",
+    "cta": "Quer saber como as decisões do governo afetam seu salário e investimentos? Inscreva‑se no canal para acompanhar cada mudança.",
+    "destaques": [
+      {
+        "quando": "março de 2025",
+        "mostrar": "Mar/2025"
+      }
+    ],
+    "visualNoticia": [
+      "Lula"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "g20 summit hall",
+      "president lula speaking",
+      "computer code screen",
+      "young developer coding",
+      "government building exterior"
+    ],
+    "tags": [
+      "política",
+      "tecnologia",
+      "IA",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "IA",
+      "bolha",
+      "Lula",
+      "investimento tecnológico"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/politica/no-g20-lula-critica-bolha-da-ia-e-exclusao-da-africa-do-sul/",
+    "rationale": "Notícia política com impacto econômico, explicando efeito nos incentivos de tecnologia e no emprego, formato antes e depois.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 51,
+      "previewFile": "data/previews/sh_mxnk7qoe4iue.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 10,
+      "cortes": 10
+    },
+    "youtubeId": "9svXZ79bsK4",
+    "previewUrl": "https://youtube.com/shorts/9svXZ79bsK4",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-14T17:41:20.239Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxnk8l2e55f1",
+    "status": "published",
+    "createdAt": "2026-12-14T17:41:20.239Z",
+    "theme": "Criptomoedas",
+    "title": "Tether congela US$ 3,7 bi",
+    "hook": "A stablecoin USDT acabou de congelar bilhões!",
+    "script": "A Tether anunciou que bloqueou mais de três bilhões e setecentos milhões de dólares em tokens USDT neste ano. Quem ganha são os reguladores, que agora têm mais argumentos para fiscalizar o mercado de cripto e proteger investidores. Também ganham traders cautelosos que evitam stablecoins voláteis. Quem perde são os usuários que mantinham grandes quantias em USDT para transações diárias, pois terão que buscar alternativas mais caras ou menos líquidas. Avalie se ainda vale usar stablecoins para suas compras online.",
+    "cta": "Quer ficar por dentro das movimentações das criptomoedas e como elas afetam seu dinheiro? Inscreva‑se no canal e receba as novidades diariamente.",
+    "destaques": [
+      {
+        "quando": "três bilhões e setecentos milhões de dólares",
+        "mostrar": "US$ 3,7 bi"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "digital token graphic",
+      "hand holding smartphone with crypto app",
+      "bank regulator office",
+      "person looking at computer screen worried",
+      "USDT logo on screen"
+    ],
+    "tags": [
+      "criptomoedas",
+      "tether",
+      "stablecoin",
+      "financeiro"
+    ],
+    "captionKeywords": [
+      "Tether",
+      "USDT",
+      "stablecoin",
+      "cripto"
+    ],
+    "sourceLink": "https://livecoins.com.br/tether-diz-ter-congelado-mais-de-us-37-bilhoes-em-usdt-em-2026/",
+    "rationale": "Formato quem ganha e quem perde aplicado a notícia de crypto, traz impacto direto ao usuário.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 37,
+      "previewFile": "data/previews/sh_mxnk8l2e55f1.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "Ahi_INN4od4",
+    "previewUrl": "https://youtube.com/shorts/Ahi_INN4od4",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-14T17:41:20.239Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxnk987wkkdp",
+    "status": "published",
+    "createdAt": "2026-12-14T17:41:20.239Z",
+    "theme": "Fundos imobiliários",
+    "title": "FIIs em 2027: o que as gestoras esperam?",
+    "hook": "As maiores gestoras já traçaram o caminho dos FIIs para 2027!",
+    "script": "O BTG Pactual divulgou que, a partir de 2027, os fundos imobiliários vão entrar em um ciclo de maior geração de renda, impulsionados por novos projetos de logística e escritórios flexíveis. Primeiro, a retomada da demanda por galpões eleva os aluguéis. Depois, as empresas adotam escritórios híbridos, criando vagas em edifícios de alta tecnologia. Por fim, o fluxo de caixa dos FIIs deve subir cerca de oito por cento ao ano, trazendo dividendos mais robustos para investidores de longo prazo. Nos próximos meses, fique de olho nos lançamentos de fundos de logística.",
+    "cta": "Quer saber como escolher FIIs que aumentem sua renda passiva? Inscreva‑se no canal e acompanhe nossas análises de fundos.",
+    "destaques": [
+      {
+        "quando": "oito por cento ao ano",
+        "mostrar": "▲ 8% a.a."
+      },
+      {
+        "quando": "2027",
+        "mostrar": "2027"
+      }
+    ],
+    "visualNoticia": [
+      "Banco BTG Pactual"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "warehouse exterior",
+      "modern office building",
+      "stock chart upward",
+      "investor looking at tablet",
+      "BTG Pactual logo building"
+    ],
+    "tags": [
+      "fundos imobiliários",
+      "renda passiva",
+      "investimento",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "FIIs",
+      "BTG Pactual",
+      "logística",
+      "investimento imobiliário"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/cautela-mas-oportunidade-o-que-das-maiores-gestoras-esperam-dos-fiis-em-2027-segundo-o-btg-pactual-igdl/",
+    "rationale": "Formato linha do tempo rápida, aborda expectativas de FIIs, tema de finanças com relevância para investidores.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 45,
+      "previewFile": "data/previews/sh_mxnk987wkkdp.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "Iao7Qp6YQzw",
+    "previewUrl": "https://youtube.com/shorts/Iao7Qp6YQzw",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-14T17:41:20.239Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
