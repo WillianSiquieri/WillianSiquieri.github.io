@@ -4175,5 +4175,280 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-15T00:24:33.684Z"
+  },
+  {
+    "id": "sh_mxod6fqf3aai",
+    "status": "published",
+    "createdAt": "2026-12-15T07:12:30.759Z",
+    "theme": "Educação",
+    "title": "Quanto rende R$ 10 mil na renda fixa versus na variável?",
+    "hook": "Quer saber por que R$ 10 mil pode render diferente?",
+    "script": "Imagine que você tem R$ 10 mil. Se colocar em um CDB que paga 6% ao ano, você ganha R$ 600 em um ano. Agora, se investir em uma ação que sobe 20% e depois cai 10%, o retorno líquido fica em torno de 10%, ou seja, R$ 1 mil. A renda fixa traz segurança, mas a variável pode trazer mais ganho – e mais risco.",
+    "cta": "Quer entender como cada investimento pode mexer no seu bolso? Inscreva‑se no canal e receba explicações simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 600",
+        "mostrar": "R$ 600"
+      },
+      {
+        "quando": "R$ 1 mil",
+        "mostrar": "R$ 1 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Rendimento em 1 ano: renda fixa x renda variável",
+      "quando": "Se colocar em um CDB que paga 6% ao ano, você ganha R$ 600 em um ano. Agora, se investir em uma ação que sobe 20% e depois cai 10%, o retorno líquido fica em torno de 10%, ou seja, R$ 1 mil.",
+      "itens": [
+        {
+          "rotulo": "Renda fixa",
+          "valor": 600,
+          "nota": "R$ 600"
+        },
+        {
+          "rotulo": "Renda variável",
+          "valor": 1000,
+          "nota": "R$ 1 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "stock market screen",
+      "safe deposit box",
+      "investor laptop charts",
+      "roller coaster motion"
+    ],
+    "tags": [
+      "renda fixa",
+      "renda variável",
+      "investimento",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "renda fixa",
+      "renda variável",
+      "exemplo",
+      "investimento"
+    ],
+    "sourceLink": "edu:renda-fixa-variavel",
+    "rationale": "Tema educacional que explica diferença clara entre renda fixa e variável com exemplo numérico, alta relevância para público de finanças.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mxod6fqf3aai.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "2cGqaRg2OPk",
+    "previewUrl": "https://youtube.com/shorts/2cGqaRg2OPk",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-15T07:12:30.759Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxod70og77ss",
+    "status": "published",
+    "createdAt": "2026-12-15T07:12:30.759Z",
+    "theme": "Investimento",
+    "title": "TIM paga R$ 435 milhões em juros sobre capital próprio",
+    "hook": "Quatrocentos e trinta e cinco milhões de reais",
+    "script": "A operadora TIM vai distribuir R$ 435 milhões em juros sobre capital próprio. O pagamento vai chegar a acionistas que já têm ações da empresa. Esse tipo de JCP funciona como um rendimento extra, parecido com um dividendo, mas descontado do lucro antes dos impostos. Para o investidor, significa mais dinheiro no bolso sem precisar vender nada.",
+    "cta": "Quer ficar por dentro de como essas distribuições afetam seu investimento? Inscreva‑se no canal e acompanhe as notícias que impactam seu patrimônio.",
+    "destaques": [
+      {
+        "quando": "R$ 435 milhões",
+        "mostrar": "R$ 435 mi"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "office building exterior",
+      "financial report pages",
+      "hand holding cash",
+      "stock ticker screen"
+    ],
+    "tags": [
+      "TIM",
+      "JCP",
+      "investimento",
+      "ações"
+    ],
+    "captionKeywords": [
+      "TIM",
+      "juros sobre capital próprio",
+      "JCP",
+      "dividendos"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/tim-tims3-anuncia-r-435-milhoes-em-juros-sobre-capital-proprio-veja-quem-recebe/",
+    "rationale": "Notícia com número expressivo que afeta diretamente acionistas, tema de finanças e investimentos, formato 'número que choca' para engajar rapidamente.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/previews/sh_mxod70og77ss.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "2VFYO7aVNE8",
+    "previewUrl": "https://youtube.com/shorts/2VFYO7aVNE8",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-15T07:12:30.759Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxod7rck99pn",
+    "status": "published",
+    "createdAt": "2026-12-15T07:12:30.759Z",
+    "theme": "Criptomoedas",
+    "title": "A onda de vendas do Bitcoin acabou?",
+    "hook": "A onda de vendas do Bitcoin acabou?",
+    "script": "Analistas dizem que o grande volume de vendas terminou. Depois de despencar de US$ 126 mil, o Bitcoin se estabilizou em torno de US$ 30 mil. Isso indica que a pressão de venda diminuiu e o preço pode ficar mais estável. Para quem acompanha a cripto, isso significa menos volatilidade nos próximos dias.",
+    "cta": "Quer saber como a movimentação do Bitcoin afeta seu bolso? Inscreva‑se no canal e receba análises diárias de cripto e mercado.",
+    "destaques": [
+      {
+        "quando": "US$ 126 mil",
+        "mostrar": "US$ 126 mil"
+      },
+      {
+        "quando": "US$ 30 mil",
+        "mostrar": "US$ 30 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin logo close up",
+      "cryptocurrency chart screen",
+      "person looking at laptop",
+      "digital wallet illustration"
+    ],
+    "tags": [
+      "Bitcoin",
+      "cripto",
+      "preço",
+      "mercado"
+    ],
+    "captionKeywords": [
+      "Bitcoin",
+      "vendas",
+      "preço",
+      "cripto"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/bitcoin-onda-de-vendas-chegou-ao-fim-diz-analista-que-previu-crash-apos-os-us-126-mil/",
+    "rationale": "Formato de pergunta e resposta direta, usando número de preço para destacar, tema de cripto que tem boa performance quando a notícia é forte.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 25,
+      "previewFile": "data/previews/sh_mxod7rck99pn.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "AqUcFoa66DE",
+    "previewUrl": "https://youtube.com/shorts/AqUcFoa66DE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-15T07:12:30.759Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxod8aqib1p2",
+    "status": "published",
+    "createdAt": "2026-12-15T07:12:30.759Z",
+    "theme": "Commodities",
+    "title": "O mito de que ouro sempre protege da inflação",
+    "hook": "Todo mundo acha que o ouro sempre protege da inflação",
+    "script": "Na verdade, o World Gold Council aponta que juros altos e dólar forte podem fazer o ouro cair até 15% em 2027. O metal perdeu 16% em 2026, o pior ano desde 2013. A confusão vem porque o ouro costuma subir quando a moeda desvaloriza, mas quando os juros sobem, os investidores preferem renda fixa. Então, antes de comprar ouro como proteção, avalie a taxa de juros e a força do dólar.",
+    "cta": "Quer entender melhor como as mudanças de juros influenciam seus investimentos? Inscreva‑se no canal e fique por dentro das estratégias para proteger seu patrimônio.",
+    "destaques": [
+      {
+        "quando": "15%",
+        "mostrar": "▼ 15%"
+      },
+      {
+        "quando": "16%",
+        "mostrar": "▼ 16%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "gold bar close up",
+      "dollar bills falling",
+      "interest rate board",
+      "commodity market screen"
+    ],
+    "tags": [
+      "ouro",
+      "inflação",
+      "juros",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "ouro",
+      "inflação",
+      "juros",
+      "dólar"
+    ],
+    "sourceLink": "https://livecoins.com.br/juros-altos-e-dolar-forte-podem-derrubar-ouro-em-ate-15-em-2027-posta-queda-de-16-em-2026-pior-ano-desde-2013/",
+    "rationale": "Formato mito vs realidade, usando dados de queda do ouro, tema de política econômica e impacto direto no bolso do investidor.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_mxod8aqib1p2.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "H82bXFPynO4",
+    "previewUrl": "https://youtube.com/shorts/H82bXFPynO4",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-15T07:12:30.759Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
