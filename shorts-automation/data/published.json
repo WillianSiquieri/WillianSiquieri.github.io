@@ -4462,5 +4462,298 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-16T01:52:06.130Z"
+  },
+  {
+    "id": "sh_mxpn3gp44vtp",
+    "status": "published",
+    "createdAt": "2026-12-16T04:37:54.376Z",
+    "theme": "Dividendos",
+    "title": "Como receber R$ 600 por ano sem vender nada?",
+    "hook": "Quer ganhar dinheiro sem precisar vender suas ações?",
+    "script": "Imagine que você compra R$ 10 mil de uma ação que paga 6% de dividendos ao ano. Todo ano você recebe R$ 600 de lucro, direto na sua conta, sem vender nada. Na poupança, 6% também rende R$ 600, mas o risco é menor na ação porque o pagamento é garantido pela empresa. O dinheiro chega como renda extra, como se fosse um aluguel que você não precisa cobrar.",
+    "cta": "Quer entender mais como seu dinheiro pode trabalhar por você? Inscreva‑se no canal e receba dicas práticas todo dia.",
+    "destaques": [
+      {
+        "quando": "R$ 10 mil de uma ação",
+        "mostrar": "R$ 10 mil"
+      },
+      {
+        "quando": "paga 6% de dividendos ao ano",
+        "mostrar": "6 %"
+      },
+      {
+        "quando": "você recebe R$ 600",
+        "mostrar": "R$ 600"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Retorno anual de R$ 10 mil",
+      "quando": "todo ano você recebe R$ 600 de lucro",
+      "itens": [
+        {
+          "rotulo": "Dividendos",
+          "valor": 600,
+          "nota": "R$ 600"
+        },
+        {
+          "rotulo": "Poupança",
+          "valor": 600,
+          "nota": "R$ 600"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "company office building",
+      "coins falling slow",
+      "shareholder meeting room",
+      "bank statement paper"
+    ],
+    "tags": [
+      "dividendos",
+      "renda extra",
+      "finanças pessoais",
+      "investimento",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "dividendos",
+      "renda passiva",
+      "ações",
+      "poupança",
+      "investimento"
+    ],
+    "sourceLink": "edu:dividendos",
+    "rationale": "Educação financeira básica que explica um conceito chave (dividendos) com exemplo numérico, atende ao nicho e gera engajamento.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 25,
+      "previewFile": "data/previews/sh_mxpn3gp44vtp.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "4SodZ2jNNmI",
+    "previewUrl": "https://youtube.com/shorts/4SodZ2jNNmI",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-16T04:37:54.376Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxpn43vvj2v5",
+    "status": "published",
+    "createdAt": "2026-12-16T04:37:54.376Z",
+    "theme": "Hora extra mais cara",
+    "title": "Escala 5x2: quanto a hora extra vai custar agora?",
+    "hook": "A nova regra do STF vai pesar no seu contracheque!",
+    "script": "O STF decidiu manter a escala 5x2. Até ontem, a hora extra era paga 1,5 vez o salário. Agora, a partir desta quarta‑feira, o pagamento sobe para 2 vezes. Se você ganha R$ 2 mil, antes a hora extra rendia R$ 30, agora rende R$ 40. Isso significa mais custo para as empresas e menos margem para aumentos. Fique de olho na próxima negociação coletiva, prevista para junho, que pode ajustar novamente esses valores.",
+    "cta": "Quer saber como mudanças na lei afetam seu salário? Inscreva‑se no canal e acompanhe as novidades que mexem com o seu bolso.",
+    "destaques": [
+      {
+        "quando": "paga 1,5 vez o salário",
+        "mostrar": "1,5×"
+      },
+      {
+        "quando": "paga 2 vezes",
+        "mostrar": "2×"
+      },
+      {
+        "quando": "ganha R$ 2 mil",
+        "mostrar": "R$ 2 mil"
+      }
+    ],
+    "visualNoticia": [
+      "Supremo Tribunal Federal"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "office workers at desk",
+      "clock close up ticking",
+      "paycheck hand holding",
+      "calculator with numbers"
+    ],
+    "tags": [
+      "hora extra",
+      "STF",
+      "trabalho",
+      "salário",
+      "legislação trabalhista"
+    ],
+    "captionKeywords": [
+      "hora extra",
+      "STF",
+      "escala 5x2",
+      "salário",
+      "trabalho"
+    ],
+    "sourceLink": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+    "rationale": "Assunto político que impacta diretamente o bolso, segue formato antes e depois, traz número concreto e próximo marco.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 32,
+      "previewFile": "data/previews/sh_mxpn43vvj2v5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "OCGujsGvY7g",
+    "previewUrl": "https://youtube.com/shorts/OCGujsGvY7g",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-16T04:37:54.376Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxpn4t7af24",
+    "status": "published",
+    "createdAt": "2026-12-16T04:37:54.376Z",
+    "theme": "Acordo da Americanas",
+    "title": "Americanas fecha acordo de R$ 7,5 bi: quem sai ganhando?",
+    "hook": "A maior dívida da Americanas acabou de ter acordo!",
+    "script": "A Americanas firmou acordo com a Receita Federal para pagar R$ 7,5 bilhões de dívida tributária. O governo garante a arrecadação e a empresa ganha clareza para reorganizar suas contas. Os credores da companhia podem ver os títulos estabilizados, mas o custo será repassado nos preços dos produtos. Consumidores podem sentir aumentos nas compras, enquanto investidores de longo prazo esperam recuperação do valor das ações.",
+    "cta": "Quer entender como acordos fiscais podem mudar o preço das suas compras? Inscreva‑se no canal e fique por dentro das finanças que afetam seu dia a dia.",
+    "destaques": [
+      {
+        "quando": "R$ 7,5 bilhões de dívida",
+        "mostrar": "R$ 7,5 bi"
+      }
+    ],
+    "visualNoticia": [
+      "Receita Federal"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "shopping mall interior",
+      "receipt with total price",
+      "person scanning barcode",
+      "government building facade"
+    ],
+    "tags": [
+      "Americanas",
+      "dívida",
+      "impostos",
+      "finanças corporativas",
+      "consumidor"
+    ],
+    "captionKeywords": [
+      "Americanas",
+      "dívida",
+      "acordo",
+      "tributário",
+      "consumidor"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/americanas-amer3-faz-acordo-com-a-receita-federal-sobre-divida-de-r-75-bilhoes/",
+    "rationale": "Notícia de grande impacto econômico, usa formato quem ganha quem perde, destaca valores e repercussões para diferentes públicos.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxpn4t7af24.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "fn2qZl0ko2k",
+    "previewUrl": "https://youtube.com/shorts/fn2qZl0ko2k",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-16T04:37:54.376Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxpn5fpcepcx",
+    "status": "published",
+    "createdAt": "2026-12-16T04:37:54.376Z",
+    "theme": "Licença MiCA da Europa",
+    "title": "Mercado Bitcoin abandona Portugal: o que vem depois?",
+    "hook": "A exchange brasileira desistiu da licença europeia!",
+    "script": "Depois de meses de impasse, o Mercado Bitcoin decidiu não seguir com a licença MiCA em Portugal. Primeiro, o pedido foi feito em 2024. Depois, o regulador português impôs exigências que a empresa considerou inviáveis. Agora, a corretora vai focar em outros países da Europa, como a Alemanha e a França. Nos próximos dias, espere anúncios de novas parcerias e possíveis mudanças nas taxas para usuários europeus.",
+    "cta": "Curioso sobre como regulações internacionais afetam seu investimento em cripto? Inscreva‑se no canal e acompanhe cada movimento do mercado.",
+    "destaques": [
+      {
+        "quando": "licença MiCA em Portugal",
+        "mostrar": "MiCA PT"
+      }
+    ],
+    "visualNoticia": [
+      "Mercado Bitcoin"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "crypto exchange website screen",
+      "map of Europe highlighting Portugal",
+      "person using laptop with chart",
+      "European Union flag"
+    ],
+    "tags": [
+      "cripto",
+      "regulação",
+      "Europa",
+      "Mercado Bitcoin",
+      "licença"
+    ],
+    "captionKeywords": [
+      "Mercado Bitcoin",
+      "MiCA",
+      "regulação",
+      "cripto",
+      "Europa"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/mercado-bitcoin-decide-nao-seguir-com-licenca-mica-em-portugal-e-mira-outros-paises-da-europa/",
+    "rationale": "Tema de regulação que envolve política e finanças, usa formato linha do tempo rápida, traz sequência de eventos e próximo passo.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 45,
+      "previewFile": "data/previews/sh_mxpn5fpcepcx.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "9BPLg2sAlPQ",
+    "previewUrl": "https://youtube.com/shorts/9BPLg2sAlPQ",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-16T04:37:54.376Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
