@@ -4767,5 +4767,306 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-17T04:32:59.783Z"
+  },
+  {
+    "id": "sh_mxrb1zfs3hf7",
+    "status": "published",
+    "createdAt": "2026-12-17T08:36:22.312Z",
+    "theme": "educativo",
+    "title": "Por que um investimento que rende 15% ao ano tem risco alto?",
+    "hook": "Quer entender por que altos retornos vêm com altos riscos?",
+    "script": "Imagine que você tem R$ 1 mil. Um investimento de baixo risco rende 2% ao ano, você ganha R$ 20. Um investimento de risco médio rende 8% ao ano, você ganha R$ 80. Já um investimento de alto risco pode render 15% ao ano, mas também pode perder até 20%, deixando você com R$ 800. Quanto maior o retorno esperado, maior a chance de perda.",
+    "cta": "Se quer entender como esses riscos afetam seu bolso, se inscreva no canal e receba explicações simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 1 mil",
+        "mostrar": "R$ 1 000"
+      },
+      {
+        "quando": "2% ao ano",
+        "mostrar": "2 %"
+      },
+      {
+        "quando": "15% ao ano",
+        "mostrar": "15 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Retorno anual comparado ao risco",
+      "quando": "Um investimento de risco médio rende 8% ao ano, você ganha R$ 80.",
+      "itens": [
+        {
+          "rotulo": "Baixo risco",
+          "valor": 20,
+          "nota": "R$ 20"
+        },
+        {
+          "rotulo": "Risco médio",
+          "valor": 80,
+          "nota": "R$ 80"
+        },
+        {
+          "rotulo": "Alto risco",
+          "valor": 150,
+          "nota": "R$ 150"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "tightrope walker balance",
+      "poker chips table",
+      "mountain climber rope",
+      "stock chart volatile"
+    ],
+    "tags": [
+      "risco",
+      "retorno",
+      "investimento",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "risco",
+      "retorno",
+      "investimento",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:risco-retorno",
+    "rationale": "Tema educativo que explica conceito básico de risco e retorno, atende ao pedido de exemplo numérico e gera valor para o público.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mxrb1zfs3hf7.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "gMccZmweRkI",
+    "previewUrl": "https://youtube.com/shorts/gMccZmweRkI",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-17T08:36:22.312Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxrb2icc6oay",
+    "status": "published",
+    "createdAt": "2026-12-17T08:36:22.312Z",
+    "theme": "economia",
+    "title": "Tarifa de energia da Itaipu cai 27,7%: veja o que muda na sua conta",
+    "hook": "27,7% de redução na tarifa da Itaipu!",
+    "script": "A Agência reguladora aprovou cortar 27,7% da tarifa da energia da usina de Itaipu. Isso significa que a conta de luz dos consumidores que recebem energia da usina pode ficar quase 30% mais barata. Para quem paga R$ 200 por mês, a economia pode chegar a R$ 55. Menos gasto com energia libera mais dinheiro para outras despesas.",
+    "cta": "Quer saber quando outras mudanças chegam ao seu bolso? Inscreva-se no canal e fique por dentro das decisões que afetam sua conta.",
+    "destaques": [
+      {
+        "quando": "27,7% de redução",
+        "mostrar": "▼ 27,7 %"
+      },
+      {
+        "quando": "R$ 200 por mês",
+        "mostrar": "R$ 200"
+      },
+      {
+        "quando": "R$ 55",
+        "mostrar": "R$ 55"
+      }
+    ],
+    "visualNoticia": [
+      "Aneel logo"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "hydroelectric dam aerial",
+      "electricity meter closeup",
+      "person looking at bill",
+      "calculator with money icons"
+    ],
+    "tags": [
+      "energia",
+      "tarifa",
+      "Itaipu",
+      "economia doméstica"
+    ],
+    "captionKeywords": [
+      "tarifa energia",
+      "Itaipu",
+      "redução",
+      "conta de luz"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/aneel-aprova-reducao-de-277-em-tarifa-provisoria-de-itaipu-fets/",
+    "rationale": "Notícia de política econômica com impacto direto nas finanças pessoais, alta relevância e números claros para destaque.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/previews/sh_mxrb2icc6oay.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Aneel.png",
+          "autor": "Aneel",
+          "licenca": "CC BY 3.0",
+          "pagina": "https://commons.wikimedia.org/?curid=132124593"
+        }
+      ],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "6QJ6FZ28qyg",
+    "previewUrl": "https://youtube.com/shorts/6QJ6FZ28qyg",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-17T08:36:22.312Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxrb35kh5d1w",
+    "status": "published",
+    "createdAt": "2026-12-17T08:36:22.312Z",
+    "theme": "tecnologia",
+    "title": "Coreia do Sul oferece 52 milhões de agentes de IA grátis: como isso afeta o mercado?",
+    "hook": "A Coreia do Sul está distribuindo 52 milhões de agentes de IA sem cobrar nada!",
+    "script": "O governo sul‑coreano lançou um programa que entrega 52 milhões de agentes de inteligência artificial gratuitos para empresas e desenvolvedores. O objetivo é acelerar a adoção de IA e criar novos negócios. Para quem trabalha com tecnologia, isso significa acesso a ferramentas avançadas sem custo, potencializando startups e reduzindo despesas de desenvolvimento.",
+    "cta": "Se você quer acompanhar como essas inovações podem mudar oportunidades de investimento, inscreva‑se no canal e receba as novidades.",
+    "destaques": [
+      {
+        "quando": "52 milhões de agentes",
+        "mostrar": "52 mi"
+      }
+    ],
+    "visualNoticia": [
+      "Coreia do Sul governo prédio"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "computer code screen",
+      "robotic arm closeup",
+      "south korea flag",
+      "startup office interior"
+    ],
+    "tags": [
+      "inteligência artificial",
+      "Coreia do Sul",
+      "tecnologia",
+      "startup"
+    ],
+    "captionKeywords": [
+      "IA gratuita",
+      "Coreia do Sul",
+      "tecnologia",
+      "inovação"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/business/global/agentes-de-ia-de-graca-coreia-do-sul-quer-ser-potencia-em-inteligencia-artificial/",
+    "rationale": "Notícia de tecnologia com números fortes, relevância econômica e sem foco partidário, atende ao formato de pergunta e resposta direta.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 28,
+      "previewFile": "data/previews/sh_mxrb35kh5d1w.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "HSwdMxdUePY",
+    "previewUrl": "https://youtube.com/shorts/HSwdMxdUePY",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-17T08:36:22.312Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxrb3px8f7rr",
+    "status": "published",
+    "createdAt": "2026-12-17T08:36:22.312Z",
+    "theme": "segurança digital",
+    "title": "Ataque à Blockchain Initia custou US$ 3,5 milhões",
+    "hook": "Todo mundo acha que cripto nunca é hackeada.",
+    "script": "A verdade é que a rede Blockchain Initia sofreu seu terceiro ataque em menos de dois meses, perdendo US$ 3,5 milhões. O que aconteceu? Hackers exploraram uma vulnerabilidade no código e drenaram fundos. Esse caso mostra que, apesar da tecnologia ser inovadora, ainda há riscos de segurança. Sempre use carteiras com proteção avançada e diversifique seus ativos.",
+    "cta": "Quer ficar por dentro dos riscos reais do mundo cripto e proteger seu dinheiro? Inscreva‑se no canal e receba alertas de segurança.",
+    "destaques": [
+      {
+        "quando": "US$ 3,5 milhões",
+        "mostrar": "US$ 3,5 mi"
+      },
+      {
+        "quando": "terceiro ataque",
+        "mostrar": "3º ataque"
+      }
+    ],
+    "visualNoticia": [
+      "Blockchain Initia logo"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "computer hacker silhouette",
+      "blockchain nodes diagram",
+      "alert icon red",
+      "person checking crypto wallet on phone"
+    ],
+    "tags": [
+      "criptomoedas",
+      "segurança digital",
+      "hack",
+      "blockchain"
+    ],
+    "captionKeywords": [
+      "hack cripto",
+      "Blockchain Initia",
+      "segurança",
+      "perda financeira"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/blockchain-initia-sofre-terceiro-ataque-hacker-em-menos-de-dois-meses-e-perde-us-35-milhoes/",
+    "rationale": "Desmistifica crença comum sobre segurança de cripto, usa dados reais e fornece conselho prático, seguindo o formato mito vs realidade.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/previews/sh_mxrb3px8f7rr.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "_NsQndJdNxk",
+    "previewUrl": "https://youtube.com/shorts/_NsQndJdNxk",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-17T08:36:22.312Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
