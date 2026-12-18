@@ -5080,5 +5080,308 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-18T03:50:22.377Z"
+  },
+  {
+    "id": "sh_mxsq7w58cycs",
+    "status": "published",
+    "createdAt": "2026-12-18T08:28:38.396Z",
+    "theme": "educativo",
+    "title": "Por que seu empréstimo sai mais caro que a poupança?",
+    "hook": "Quer entender como a Selic mexe no seu bolso?",
+    "script": "Imagine que você pegou R$ 10 mil em 12 parcelas. Se a Selic está em 15%, o banco cobra cerca de 15% ao ano. A parcela mensal sai por volta de R$ 935. Agora, se você deixasse esse dinheiro na poupança, com a Selic em 10%, rende cerca de 10% ao ano, ou R$ 880 ao final do ano. Ou seja, o custo do crédito supera o ganho da poupança em quase R$ 55 por mês.",
+    "cta": "Quer saber como a taxa Selic impacta suas finanças? Inscreva‑se no canal e receba explicações simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 10 mil",
+        "mostrar": "R$ 10 mil"
+      },
+      {
+        "quando": "15%",
+        "mostrar": "15 %"
+      },
+      {
+        "quando": "10%",
+        "mostrar": "10 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Comparação de custos: empréstimo vs poupança (Selic 15% x 10%)",
+      "quando": "A parcela mensal sai por volta de R$ 935",
+      "itens": [
+        {
+          "rotulo": "Empréstimo",
+          "valor": 935,
+          "nota": "R$ 935"
+        },
+        {
+          "rotulo": "Poupança",
+          "valor": 880,
+          "nota": "R$ 880"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "bank counter queue",
+      "person signing contract",
+      "government building columns",
+      "calculator receipts desk"
+    ],
+    "tags": [
+      "taxa Selic",
+      "empréstimo",
+      "poupança",
+      "juros",
+      "educativo"
+    ],
+    "captionKeywords": [
+      "Selic",
+      "empréstimo",
+      "poupança",
+      "juros",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:selic",
+    "rationale": "Tema educativo sobre Selic com exemplo numérico, atende pedido de short 1 e inclui gráfico comparativo.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 42,
+      "previewFile": "data/previews/sh_mxsq7w58cycs.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "wrnVJ0Rt0Hg",
+    "previewUrl": "https://youtube.com/shorts/wrnVJ0Rt0Hg",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-18T08:28:38.396Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxsq8kkik3pd",
+    "status": "published",
+    "createdAt": "2026-12-18T08:28:38.396Z",
+    "theme": "política econômica",
+    "title": "Bancos em 2027: quem pode sair na frente?",
+    "hook": "Os bancos vão mudar sua vida financeira em 2027?",
+    "script": "Em 2027 os analistas apontam o Itaú como favorito e o Banco do Brasil ainda como risco. A causa? Juros altos, que hoje giram em torno de 12,5% ao ano, e a inadimplência que já ultrapassa 6%. Se a taxa permanecer, o crédito fica mais caro e o risco de calote aumenta. Fique de olho na taxa Selic que pode mudar esse cenário ainda este ano.",
+    "cta": "Quer acompanhar como as decisões bancárias afetam seu dinheiro? Inscreva‑se no canal e receba as novidades econômicas diariamente.",
+    "destaques": [
+      {
+        "quando": "12,5%",
+        "mostrar": "12,5 %"
+      },
+      {
+        "quando": "6%",
+        "mostrar": "6 %"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bank exterior night",
+      "people using ATMs",
+      "credit card close up",
+      "graph rising interest rate",
+      "financial newspaper headlines"
+    ],
+    "tags": [
+      "bancos",
+      "2027",
+      "juros",
+      "inadimplência",
+      "economia"
+    ],
+    "captionKeywords": [
+      "bancos 2027",
+      "juros altos",
+      "inadimplência",
+      "Itaú",
+      "Banco do Brasil"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027/",
+    "rationale": "Assunto político/econômico com alto potencial de alcance, segue formato antes e depois.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 26,
+      "previewFile": "data/previews/sh_mxsq8kkik3pd.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "V-scVH3xSNw",
+    "previewUrl": "https://youtube.com/shorts/V-scVH3xSNw",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-18T08:28:38.396Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxsq91rq230l",
+    "status": "published",
+    "createdAt": "2026-12-18T08:28:38.396Z",
+    "theme": "política fiscal",
+    "title": "Congresso derruba vetos",
+    "hook": "O que a decisão do Congresso faz com seu salário?",
+    "script": "O Congresso acabou de derrubar 18 vetos e restabelecer os reajustes dos servidores. Quem sai ganhando são os funcionários públicos que terão aumento médio de 5,8% nos salários. Quem perde são os cofres públicos, que agora precisam arcar com gastos extras de cerca de R$ 3,2 bilhões. Esse custo pode pressionar a inflação e os juros nos próximos meses.",
+    "cta": "Quer entender como as decisões do Congresso mexem no seu bolso? Inscreva‑se no canal e acompanhe as mudanças que realmente importam.",
+    "destaques": [
+      {
+        "quando": "5,8%",
+        "mostrar": "5,8 %"
+      },
+      {
+        "quando": "R$ 3,2 bilhões",
+        "mostrar": "R$ 3,2 bi"
+      }
+    ],
+    "visualNoticia": [
+      "Congresso Nacional"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "parliament building interior",
+      "politician speaking",
+      "salary slip hand",
+      "government budget document",
+      "inflation gauge"
+    ],
+    "tags": [
+      "congresso",
+      "reajuste",
+      "salários",
+      "política",
+      "economia"
+    ],
+    "captionKeywords": [
+      "congresso",
+      "reajuste salarial",
+      "vetos",
+      "inflação",
+      "juros"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores-fets/",
+    "rationale": "Formato quem ganha quem perde, aborda decisão política com impacto financeiro direto.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_mxsq91rq230l.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "8YCDUQGloiY",
+    "previewUrl": "https://youtube.com/shorts/8YCDUQGloiY",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-18T08:28:38.396Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxsq9lvd6d82",
+    "status": "published",
+    "createdAt": "2026-12-18T08:28:38.396Z",
+    "theme": "regulação cripto",
+    "title": "DeCripto 2.0: o que muda para as corretoras?",
+    "hook": "A Receita Federal lançou uma nova regra para cripto?",
+    "script": "A Receita Federal anunciou o DeCripto 2.0, que obriga corretoras a reportar todas as transações acima de R$ 1 mil por cliente ao Fisco. Isso significa mais transparência e menos espaço para lavagem de dinheiro. Para quem compra e vende criptomoedas, a mudança traz mais segurança, mas também mais burocracia na hora de declarar. Fique atento ao seu extrato para evitar surpresas na declaração de imposto.",
+    "cta": "Quer ficar por dentro das mudanças que afetam suas cripto‑investimentos? Inscreva‑se no canal e acompanhe as novidades regulatórias.",
+    "destaques": [
+      {
+        "quando": "R$ 1 mil",
+        "mostrar": "R$ 1 mil"
+      }
+    ],
+    "visualNoticia": [
+      "Receita Federal do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "crypto exchange website screen",
+      "hand holding smartphone with crypto app",
+      "tax form close up",
+      "government building facade",
+      "digital ledger animation"
+    ],
+    "tags": [
+      "cripto",
+      "regulação",
+      "receita federal",
+      "DeCripto",
+      "imposto"
+    ],
+    "captionKeywords": [
+      "DeCripto",
+      "receita federal",
+      "cripto",
+      "regulação",
+      "imposto"
+    ],
+    "sourceLink": "https://livecoins.com.br/receita-federal-anuncia-decripto-2-0-para-corretoras-de-criptomoedas/",
+    "rationale": "Formato linha do tempo rápida, trata de regulação que impacta finanças pessoais de investidores em cripto.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_mxsq9lvd6d82.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Aduana - Receita Federal do Brasil - panoramio.jpg",
+          "autor": "Alceu Mauro Denes",
+          "licenca": "CC BY 3.0",
+          "pagina": "https://commons.wikimedia.org/?curid=52507288"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "nuYfWxpwEHk",
+    "previewUrl": "https://youtube.com/shorts/nuYfWxpwEHk",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-18T08:28:38.396Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
