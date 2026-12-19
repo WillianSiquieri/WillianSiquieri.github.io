@@ -33354,5 +33354,135 @@
     "instagram": {
       "published": false
     }
+  },
+  {
+    "id": "cl_mxumcx2jkvus",
+    "status": "draft",
+    "createdAt": "2026-12-19T16:16:06.763Z",
+    "vendor": {
+      "number": "5511999990001",
+      "name": "Fornecedora Ana"
+    },
+    "source": {
+      "messageId": "mock_1797696966761_0",
+      "receivedAt": "2026-12-19T16:16:06.761Z",
+      "caption": "Vestido midi floral, tecido viscose, tam M. R$ 79,90"
+    },
+    "images": [
+      "data/media/cl_mxumcx2jkvus_1.svg"
+    ],
+    "basePrice": 79.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 103.9,
+    "product": {
+      "title": "Vestido Midi Floral em Viscose",
+      "description": "Vestido midi com estampa floral vibrante, tecido viscose leve que garante caimento fluido e conforto. Modelagem que valoriza a silhueta, ideal para eventos diurnos ou happy hour. Disponível no tamanho M.",
+      "category": "vestido",
+      "size": "M",
+      "color": "floral multicolorido"
+    },
+    "caption": "🌸 Chegou o vestido midi floral que você esperava! Tecido viscose super leve e caimento perfeito para arrasar em qualquer ocasião. Garanta o seu no direct ou WhatsApp. ✨\nTam: M · floral multicolorido\n💰 R$ 103,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#modafeminina #vestidomidi #floral #viscose #lookdodia #comprasonline #bazarwilli",
+    "hashtags": [
+      "modafeminina",
+      "vestidomidi",
+      "floral",
+      "viscose",
+      "lookdodia",
+      "comprasonline",
+      "bazarwilli"
+    ],
+    "rationale": "The title emphasizes type and material, the description details pattern, fabric, fit and size. The caption is concise (3 lines), uses emojis modestly, avoids price, and ends with a direct/WhatsApp call to action. Hashtags are relevant to fashion and sales, within the required count.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
+  },
+  {
+    "id": "cl_mxumcy4r1des",
+    "status": "draft",
+    "createdAt": "2026-12-19T16:16:06.763Z",
+    "vendor": {
+      "number": "5511999990002",
+      "name": "Fornecedora Bruna"
+    },
+    "source": {
+      "messageId": "mock_1797696966761_1",
+      "receivedAt": "2026-12-19T16:15:06.761Z",
+      "caption": "Blusa cropped canelada branca, tam P/M. 49,90"
+    },
+    "images": [
+      "data/media/cl_mxumcy4r1des_1.svg"
+    ],
+    "basePrice": 49.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 64.9,
+    "product": {
+      "title": "Blusa Cropped Canelada Branca",
+      "description": "Blusa cropped em tecido canelado, cor branca, caimento leve e estruturado. Disponível nos tamanhos P e M. Preço: R$49,90.",
+      "category": "Blusa",
+      "size": "P/M",
+      "color": "Branca"
+    },
+    "caption": "✨ Blusa cropped canelada branca, perfeita para looks frescos e elegantes. Disponível nos tamanhos P e M. 🌿\nGaranta a sua pelo direct ou WhatsApp! 📩\nTam: P/M · Branca\n💰 R$ 64,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#modafeminina #cortecanelado #lookverao #estilosa #bazarwilli #tendencia #comprasonline",
+    "hashtags": [
+      "modafeminina",
+      "cortecanelado",
+      "lookverao",
+      "estilosa",
+      "bazarwilli",
+      "tendencia",
+      "comprasonline"
+    ],
+    "rationale": "A legenda destaca a peça de forma atraente em 2‑3 linhas, usa emojis moderados e inclui chamada clara ao direct/WhatsApp. O preço foi mantido apenas na descrição, conforme solicitado. As hashtags foram escolhidas para alcançar público interessado em moda feminina, tendências e compras online.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
+  },
+  {
+    "id": "cl_mxumcyyn92iz",
+    "status": "draft",
+    "createdAt": "2026-12-19T16:16:06.763Z",
+    "vendor": {
+      "number": "5511999990001",
+      "name": "Fornecedora Ana"
+    },
+    "source": {
+      "messageId": "mock_1797696966761_2",
+      "receivedAt": "2026-12-19T16:14:06.761Z",
+      "caption": "Calça jeans wide leg, cintura alta, tam 40. R$ 119,90"
+    },
+    "images": [
+      "data/media/cl_mxumcyyn92iz_1.svg"
+    ],
+    "basePrice": 119.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 155.9,
+    "product": {
+      "title": "Calça Jeans Wide Leg Cintura Alta",
+      "description": "Calça jeans de corte wide leg, cintura alta, modela o corpo com elegância. Tecido denim de boa gramatura que garante conforto e caimento fluido. Disponível no tamanho 40, cor azul clássico. Valor: R$ 119,90.",
+      "category": "Calça",
+      "size": "40",
+      "color": "azul"
+    },
+    "caption": "✨ Calça wide leg, cintura alta e estilo sem esforço! 🌿 Tamanho 40, perfeita para looks casual ou mais arrumado. 👖 Chama no direct ou WhatsApp e garanta a sua! 📩\nTam: 40 · azul\n💰 R$ 155,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#modafeminina #calçajeans #wideleg #cinturalta #estilocasual #bazarwilli #lookdodia #tendência",
+    "hashtags": [
+      "modafeminina",
+      "calçajeans",
+      "wideleg",
+      "cinturalta",
+      "estilocasual",
+      "bazarwilli",
+      "lookdodia",
+      "tendência"
+    ],
+    "rationale": "A descrição destaca tipo, corte, cintura alta, tecido e caimento, além do tamanho e cor, e menciona o preço fora da legenda conforme solicitado. A legenda tem 3 linhas, usa emojis moderados, chama para contato via direct/WhatsApp e não inclui preço. As hashtags são relevantes ao segmento e ao produto, sem o símbolo '#'.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
   }
 ]
