@@ -5395,5 +5395,292 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-19T03:45:23.146Z"
+  },
+  {
+    "id": "sh_mxu4uaoxe453",
+    "status": "published",
+    "createdAt": "2026-12-19T08:05:44.481Z",
+    "theme": "educativo",
+    "title": "O que acontece quando você clica em comprar ação?",
+    "hook": "Você já apertou comprar e ficou na dúvida?",
+    "script": "Primeiro, sua ordem vai para a corretora. Ela procura o melhor preço na bolsa. Se encontrar alguém vendendo por R$ 50,00, a negociação acontece em menos de um segundo. Depois, a ação aparece na sua carteira e você já pode vê‑la. Tudo isso sem você perceber, mas cada etapa tem um tempo: envio, casamento e liquidação.",
+    "cta": "Quer entender mais sobre o mercado e como ele afeta seu bolso? Inscreva‑se no canal e receba explicações simples todo dia.",
+    "destaques": [
+      {
+        "quando": "R$ 50,00",
+        "mostrar": "R$ 50"
+      },
+      {
+        "quando": "menos de um segundo",
+        "mostrar": "<1 s"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Tempo de cada etapa da ordem",
+      "quando": "Depois, a ação aparece na sua carteira",
+      "itens": [
+        {
+          "rotulo": "Envio",
+          "valor": 0.5,
+          "nota": "0,5 s"
+        },
+        {
+          "rotulo": "Casamento",
+          "valor": 0.8,
+          "nota": "0,8 s"
+        },
+        {
+          "rotulo": "Liquidação",
+          "valor": 1.2,
+          "nota": "1,2 s"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "trading floor screens",
+      "server room blue lights",
+      "smartphone trading app",
+      "data center racks"
+    ],
+    "tags": [
+      "finanças",
+      "educação financeira",
+      "como funciona",
+      "ações",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "ordem",
+      "ação",
+      "corretora",
+      "bolsa",
+      "investimento"
+    ],
+    "sourceLink": "edu:ordem-mercado",
+    "rationale": "Explicação prática de um conceito básico, relevante para o público de finanças, com exemplo numérico e foco no impacto ao bolso.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxu4uaoxe453.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "oVQ95d3BbAE",
+    "previewUrl": "https://youtube.com/shorts/oVQ95d3BbAE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-19T08:05:44.481Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxu4v0md7vg0",
+    "status": "published",
+    "createdAt": "2026-12-19T08:05:44.481Z",
+    "theme": "bitcoin",
+    "title": "Por que US$ 40 mil virou ponto de virada no Bitcoin?",
+    "hook": "US$ 40 mil!",
+    "script": "Esse preço disparou porque mais de duzentos milhões de dólares em ordens de compra apareceram de repente. Os investidores viram uma oportunidade de compra segura e o volume subiu 30% em poucas horas. Na prática, quem já tinha Bitcoin viu seu patrimônio subir rapidamente, enquanto quem entrou depois pagou mais caro. Agora, o mercado fica mais sensível a cada movimento próximo a esse marco.",
+    "cta": "Curioso sobre como o preço das criptomoedas pode mudar seu investimento? Inscreva‑se e acompanhe análises diárias.",
+    "destaques": [
+      {
+        "quando": "duzentos milhões de dólares",
+        "mostrar": "US$ 200 mi"
+      },
+      {
+        "quando": "30%",
+        "mostrar": "▲ 30%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin price chart close up",
+      "digital wallet smartphone",
+      "trading platform order book",
+      "cryptocurrency market overview"
+    ],
+    "tags": [
+      "bitcoin",
+      "cripto",
+      "preço",
+      "investimento",
+      "finanças"
+    ],
+    "captionKeywords": [
+      "bitcoin",
+      "preço",
+      "US$ 40 mil",
+      "cripto",
+      "investimento"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/por-que-os-us-40-mil-se-tornaram-um-preco-decisivo-para-o-bitcoin/",
+    "rationale": "Notícia de alta relevância para finanças, usa número impressionante e mostra efeito direto no bolso, seguindo formato \"número que choca\".",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxu4v0md7vg0.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "XP-LNUT-CsA",
+    "previewUrl": "https://youtube.com/shorts/XP-LNUT-CsA",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-19T08:05:44.481Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxu4vld9bwny",
+    "status": "published",
+    "createdAt": "2026-12-19T08:05:44.481Z",
+    "theme": "planejamento patrimonial",
+    "title": "Quanto é suficiente para seu patrimônio?",
+    "hook": "Qual é o valor ideal para seu patrimônio?",
+    "script": "Especialistas dizem que você deve definir um alvo que cubra suas despesas por 20 anos. Por exemplo, se você gasta R$ 3 mil por mês, precisa de cerca de R$ 720 mil investidos. Esse número serve como bússola: se estiver abaixo, você pode ajustar gastos ou buscar retornos maiores. Se já estiver acima, pode planejar a aposentadoria com mais tranquilidade.",
+    "cta": "Quer aprender a planejar seu futuro financeiro sem complicação? Inscreva‑se e receba dicas práticas todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 3 mil por mês",
+        "mostrar": "R$ 3 mil"
+      },
+      {
+        "quando": "R$ 720 mil",
+        "mostrar": "R$ 720 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "calculator financial planning",
+      "monthly expenses spreadsheet",
+      "retirement savings chart",
+      "person reviewing financial goals"
+    ],
+    "tags": [
+      "planejamento financeiro",
+      "patrimônio",
+      "educação financeira",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "patrimônio",
+      "planejamento",
+      "finanças pessoais",
+      "aposentadoria",
+      "investimento"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/advisor/pequod-planejamento-patrimonial-patrimonio-suficiente/",
+    "rationale": "Formato \"pergunta e resposta direta\" com número concreto, ajuda o público a entender metas financeiras, tema de alto interesse.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mxu4vld9bwny.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "1MTzNp72lsw",
+    "previewUrl": "https://youtube.com/shorts/1MTzNp72lsw",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-19T08:05:44.481Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxu4w32qbp91",
+    "status": "published",
+    "createdAt": "2026-12-19T08:05:44.481Z",
+    "theme": "mito vs realidade",
+    "title": "Todo mundo acha que o Bitcoin só sobe, mas a verdade é outra",
+    "hook": "Todo mundo acha que o Bitcoin só sobe",
+    "script": "A crença popular é que o Bitcoin nunca cai. Na realidade, ele já perdeu mais de 80% do valor em algumas crises, como em 2022. Essa volatilidade acontece porque o mercado ainda é pequeno e reage forte a notícias. Por isso, quem investe deve reservar parte do capital para suportar quedas e não colocar todo o dinheiro em um só ativo.",
+    "cta": "Quer entender melhor os riscos das criptomoedas e proteger seu investimento? Inscreva‑se e fique por dentro das análises reais.",
+    "destaques": [
+      {
+        "quando": "80% do valor",
+        "mostrar": "▼ 80%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin price drop chart",
+      "worried investor looking at screen",
+      "crypto market volatility graphic",
+      "balance scale with crypto and cash"
+    ],
+    "tags": [
+      "bitcoin",
+      "mito",
+      "volatilidade",
+      "investimento",
+      "finanças"
+    ],
+    "captionKeywords": [
+      "bitcoin",
+      "mito",
+      "volatilidade",
+      "risco",
+      "investimento"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/por-que-os-us-40-mil-se-tornaram-um-preco-decisivo-para-o-bitcoin/",
+    "rationale": "Desmistifica ideia comum sobre cripto, usando dado real de queda, formato \"mito contra realidade\" e foco no impacto ao investidor.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 25,
+      "previewFile": "data/previews/sh_mxu4w32qbp91.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "hV9PquSOS3c",
+    "previewUrl": "https://youtube.com/shorts/hV9PquSOS3c",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-19T08:05:44.481Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
