@@ -5694,5 +5694,297 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-20T03:31:45.731Z"
+  },
+  {
+    "id": "sh_mxve9cvycogg",
+    "status": "published",
+    "createdAt": "2026-12-20T05:17:09.886Z",
+    "theme": "educativo",
+    "title": "Por que o preço sobe quando falta produto? Exemplo com 100 unidades",
+    "hook": "Quando o estoque cai, o preço dispara!",
+    "script": "Imagine que um vendedor tem 100 unidades de um produto e cobra R$ 10 cada. A receita é mil reais. Se a demanda permanece a mesma, mas a oferta cai 30%, sobrando só 70 unidades, ele aumenta o preço para R$ 14,28 para manter a mesma receita de mil reais. O preço subiu 42% porque faltou produto. É a lei da oferta e demanda em ação.",
+    "cta": "Quer entender mais como o mercado afeta o seu bolso? Inscreva‑se e receba explicações simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "30%",
+        "mostrar": "▼ 30%"
+      },
+      {
+        "quando": "R$ 14,28",
+        "mostrar": "R$ 14,28"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Preço com oferta normal x oferta reduzida",
+      "quando": "Quando a oferta cai 30%",
+      "itens": [
+        {
+          "rotulo": "Oferta normal",
+          "valor": 10,
+          "nota": "R$ 10"
+        },
+        {
+          "rotulo": "Oferta -30%",
+          "valor": 14.28,
+          "nota": "R$ 14,28"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "empty supermarket shelf",
+      "crowd shopping queue",
+      "farmer harvest crates",
+      "price tag changing"
+    ],
+    "tags": [
+      "economia",
+      "oferta demanda",
+      "preço",
+      "educativo",
+      "finanças pessoais"
+    ],
+    "captionKeywords": [
+      "oferta e demanda",
+      "preço",
+      "estoque",
+      "economia simples"
+    ],
+    "sourceLink": "edu:oferta-demanda",
+    "rationale": "Explicação clara de um conceito básico que afeta preços, usando exemplo numérico e gráfico, atendendo ao pedido de conteúdo educativo.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/previews/sh_mxve9cvycogg.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "GjzsaQoscU0",
+    "previewUrl": "https://youtube.com/shorts/GjzsaQoscU0",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-20T05:17:09.886Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxvea9tscat2",
+    "status": "published",
+    "createdAt": "2026-12-20T05:17:09.886Z",
+    "theme": "política",
+    "title": "TRE‑PR notifica Dallagnol: o que isso muda para as eleições?",
+    "hook": "O Tribunal Regional Eleitoral acabou de ser avisado sobre Dallagnol!",
+    "script": "O TRE‑PR informou que recebeu a notificação de Dallagnol apenas após o início da diplomação dos candidatos. Antes, a Justiça Eleitoral não tinha registro oficial. Essa mudança pode atrasar processos de impugnação e reduzir a quantidade de recursos antes da votação final. O próximo marco: a data limite para recursos, que é 15 de janeiro.",
+    "cta": "Se você acompanha como decisões judiciais afetam a política e seu dinheiro, inscreva‑se para ficar sempre informado.",
+    "destaques": [
+      {
+        "quando": "15 de janeiro",
+        "mostrar": "15/01"
+      }
+    ],
+    "visualNoticia": [
+      "Tribunal Regional Eleitoral do Paraná"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "court building exterior",
+      "document notification close up",
+      "people waiting in line at election office",
+      "calendar marked january"
+    ],
+    "tags": [
+      "política",
+      "TRE",
+      "eleições 2026",
+      "justiça eleitoral",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "TRE PR",
+      "Dallagnol",
+      "eleição",
+      "recursos judiciais"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/tre-pr-diz-so-ter-sido-notificado-sobre-dallagnol-apos-inicio-da-diplomacao/",
+    "rationale": "Assunto político com impacto direto nas eleições, tema que gera visualizações e traz implicações financeiras ao eleitor.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/previews/sh_mxvea9tscat2.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "eCKGd1sW9q4",
+    "previewUrl": "https://youtube.com/shorts/eCKGd1sW9q4",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-20T05:17:09.886Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxveb4eiksit",
+    "status": "published",
+    "createdAt": "2026-12-20T05:17:09.886Z",
+    "theme": "economia",
+    "title": "Limite de R$ 7 mil nas transferências noturnas: quem perde?",
+    "hook": "O Banco Central acabou de colocar um teto nas transferências à noite!",
+    "script": "A nova resolução do Banco Central fixa o limite de R$ 7 mil para envios entre contas entre 22h e 6h, inclusive nos fins de semana. Quem sai ganhando são os bancos, que reduzem risco de fraudes. Quem perde são os trabalhadores que dependem de pagamentos emergenciais fora do horário comercial, como motoristas de aplicativo e freelancers que recebem por entrega. Agora, planeje seus recebimentos para o dia.",
+    "cta": "Quer saber como essas regras afetam o seu dinheiro no dia a dia? Inscreva‑se e acompanhe as mudanças regulatórias.",
+    "destaques": [
+      {
+        "quando": "R$ 7 mil",
+        "mostrar": "R$ 7 mil"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "mobile banking app night mode",
+      "hand holding phone with transfer screen",
+      "bank building night",
+      "clock showing 23:00"
+    ],
+    "tags": [
+      "finanças pessoais",
+      "regulação",
+      "transferência bancária",
+      "Brasil",
+      "Banco Central"
+    ],
+    "captionKeywords": [
+      "limite transferência",
+      "Banco Central",
+      "fraude",
+      "horário bancário"
+    ],
+    "sourceLink": "https://exame.com/invest/minhas-financas/bc-limita-transferencias-a-noite-e-em-fins-de-semana-para-evitar-fraudes/",
+    "rationale": "Notícia regulatória com impacto direto no bolso dos usuários, formato 'quem ganha e quem perde' solicitado.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 28,
+      "previewFile": "data/previews/sh_mxveb4eiksit.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Edifício sede do Banco Central do Brasil (16011635094).jpg",
+          "autor": "Senado Federal",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=40450474"
+        }
+      ],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "pJ72vw3f9Qo",
+    "previewUrl": "https://youtube.com/shorts/pJ72vw3f9Qo",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-20T05:17:09.886Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxveby06ieqi",
+    "status": "published",
+    "createdAt": "2026-12-20T05:17:09.886Z",
+    "theme": "geopolítica",
+    "title": "Nvidia sob pressão do Congresso: o que isso implica para o mercado de tecnologia?",
+    "hook": "A Nvidia revelou que o Congresso dos EUA pressionou sua liderança!",
+    "script": "O conselho da Nvidia contou que recebeu pressão do Congresso para trazer de volta Jensen Huang ao comando, alegando interesse nacional na tecnologia de chips. Isso pode acelerar investimentos em IA nos EUA, elevando a demanda por componentes avançados. Para o investidor brasileiro, isso indica que empresas de semicondutores podem ganhar impulso, mas também traz risco de intervenções políticas. Fique de olho nos relatórios de empresas de hardware nos próximos três meses.",
+    "cta": "Se quer entender como decisões políticas estrangeiras influenciam seus investimentos, inscreva‑se e receba análises diárias.",
+    "destaques": [
+      {
+        "quando": "três meses",
+        "mostrar": "3 meses"
+      }
+    ],
+    "visualNoticia": [
+      "Supremo Tribunal Federal"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "silicon wafer factory",
+      "chip close up",
+      "congress building exterior",
+      "stock market screen showing tech stocks"
+    ],
+    "tags": [
+      "tecnologia",
+      "geopolítica",
+      "Nvidia",
+      "investimentos",
+      "Estados Unidos"
+    ],
+    "captionKeywords": [
+      "Nvidia",
+      "Congresso EUA",
+      "chips",
+      "IA",
+      "investimento tecnológico"
+    ],
+    "sourceLink": "https://www.seudinheiro.com/2026/internacional/sob-pressao-do-congresso-nvidia-revela-os-bastidores-da-volta-de-jensen-huang-ao-comando-miql/",
+    "rationale": "Tema político‑econômico com repercussão internacional, atendendo ao foco em como decisões políticas afetam finanças.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 39,
+      "previewFile": "data/previews/sh_mxveby06ieqi.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Supremo Tribunal Federal building in Brasilia - DSC00288.JPG",
+          "autor": "Daderot",
+          "licenca": "CC0",
+          "pagina": "https://commons.wikimedia.org/?curid=20522713"
+        }
+      ],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "8-0wd-WpXNY",
+    "previewUrl": "https://youtube.com/shorts/8-0wd-WpXNY",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-20T05:17:09.886Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
