@@ -22,6 +22,7 @@ import { uploadShort, youtubeReady } from './youtube/upload.js';
 import { refreshAnalytics, topPerformers, worstPerformers } from './youtube/analytics.js';
 import { log, warn, makeId, argFlag, collapseRepeats } from './util.js';
 import { proximoConceito } from './sources/educativo.js';
+import { ajustes } from './learn.js';
 
 // Dia no fuso do público (não UTC): a cota diária tem que virar à meia-noite de
 // Brasília, senão um ciclo das 22h e outro das 00h30 contariam como dias
@@ -82,13 +83,22 @@ function effectivePreferences(settings, feedback) {
 }
 
 async function main() {
-  const [config, settings, queue, published, feedback] = await Promise.all([
+  const [config, settings, queue, published, feedback, aprendizado] = await Promise.all([
     store.config(),
     store.settings(),
     store.queue(),
     store.published(),
     store.feedback(),
+    store.aprendizado(),
   ]);
+
+  // Loop de retroalimentação: o que o modelo controla vai como orientação no
+  // prompt; o que só o pipeline controla é aplicado aqui, na config do ciclo.
+  const ajuste = ajustes(aprendizado, config);
+  if (ajuste.ctaRate != null) {
+    log(`Aprendizado: taxa de CTA ${config.cta?.subscribeRate ?? 0.4} -> ${ajuste.ctaRate}.`);
+    config.cta = { ...(config.cta || {}), subscribeRate: ajuste.ctaRate };
+  }
 
   if (settings.mode === 'paused' && !argFlag('force')) {
     log('Modo pausado — nada a gerar. (use --force para ignorar)');
@@ -153,6 +163,8 @@ async function main() {
     prompt: config.prompt,
     formats: config.formats,
     educativo,
+    // Achados do loop de retroalimentação, medidos no próprio canal.
+    aprendizado,
   });
   log(`${drafts.length} drafts gerados.`);
 

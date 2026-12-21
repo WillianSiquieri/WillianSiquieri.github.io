@@ -42,6 +42,11 @@ jobs:
           PUB=0
           node src/publish.js || PUB=$?
           node src/youtube/analytics.js || true
+          # Loop de retroalimentação: relê o histórico já com as views novas e
+          # regrava data/aprendizado.json, que o próximo ciclo lê no prompt.
+          # `|| true` de propósito: aprendizado é melhoria, não pode derrubar a
+          # publicação se falhar.
+          node src/learn.js || true
           exit $PUB
 
       # always(): mesmo quando uma decisão não pôde ser aplicada, o motivo

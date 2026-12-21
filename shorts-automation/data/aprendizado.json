@@ -1,0 +1,133 @@
+{
+  "geradoEm": "2026-12-21T23:00:57.957Z",
+  "amostra": 103,
+  "achados": [
+    {
+      "variavel": "duracao",
+      "rotulo": "duração do short",
+      "contexto": null,
+      "melhor": {
+        "braco": "até 30s",
+        "n": 18,
+        "views": 30.5,
+        "retencao": 55.75,
+        "idade": 13.304443912037037
+      },
+      "pior": {
+        "braco": "41s+",
+        "n": 34,
+        "views": 8,
+        "retencao": 59.2,
+        "idade": 22.133871550925925
+      },
+      "razao": 3.8125,
+      "linhas": [
+        {
+          "braco": "até 30s",
+          "n": 18,
+          "views": 30.5,
+          "retencao": 55.75,
+          "idade": 13.304443912037037
+        },
+        {
+          "braco": "31-40s",
+          "n": 51,
+          "views": 15,
+          "retencao": 58.7,
+          "idade": 19.544991377314815
+        },
+        {
+          "braco": "41s+",
+          "n": 34,
+          "views": 8,
+          "retencao": 59.2,
+          "idade": 22.133871550925925
+        }
+      ]
+    },
+    {
+      "variavel": "voz",
+      "rotulo": "voz da narração",
+      "contexto": "31-40s",
+      "melhor": {
+        "braco": "pt-BR-AntonioNeural",
+        "n": 9,
+        "views": 44,
+        "retencao": 48.2,
+        "idade": 16.13579638888889
+      },
+      "pior": {
+        "braco": "pt-BR-FranciscaNeural",
+        "n": 17,
+        "views": 13,
+        "retencao": 64.25,
+        "idade": 18.362738483796296
+      },
+      "razao": 3.3846153846153846,
+      "linhas": [
+        {
+          "braco": "pt-BR-AntonioNeural",
+          "n": 9,
+          "views": 44,
+          "retencao": 48.2,
+          "idade": 16.13579638888889
+        },
+        {
+          "braco": "pt-BR-ThalitaNeural",
+          "n": 22,
+          "views": 18,
+          "retencao": 64.65,
+          "idade": 22.03755919560185
+        },
+        {
+          "braco": "pt-BR-FranciscaNeural",
+          "n": 17,
+          "views": 13,
+          "retencao": 64.25,
+          "idade": 18.362738483796296
+        }
+      ]
+    },
+    {
+      "variavel": "cta",
+      "rotulo": "convite para se inscrever",
+      "contexto": "31-40s",
+      "melhor": {
+        "braco": "com CTA",
+        "n": 20,
+        "views": 18,
+        "retencao": 48.95,
+        "idade": 17.740050231481483
+      },
+      "pior": {
+        "braco": "sem CTA",
+        "n": 27,
+        "views": 12,
+        "retencao": 69.65,
+        "idade": 19.544991377314815
+      },
+      "razao": 1.5,
+      "linhas": [
+        {
+          "braco": "com CTA",
+          "n": 20,
+          "views": 18,
+          "retencao": 48.95,
+          "idade": 17.740050231481483
+        },
+        {
+          "braco": "sem CTA",
+          "n": 27,
+          "views": 12,
+          "retencao": 69.65,
+          "idade": 19.544991377314815
+        }
+      ]
+    }
+  ],
+  "descartados": [
+    "formato: ainda não há 8 shorts em dois braços para comparar",
+    "educativo: ainda não há 8 shorts em dois braços para comparar",
+    "numeros: ainda não há 8 shorts em dois braços para comparar"
+  ]
+}
