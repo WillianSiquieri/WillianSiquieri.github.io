@@ -4,6 +4,7 @@
 // Usa a Claude API se ANTHROPIC_API_KEY estiver presente; caso contrário cai num
 // gerador mock determinístico, para o pipeline rodar ponta-a-ponta sem segredos.
 import { log, warn, truncate } from '../util.js';
+import { orientacoes } from '../learn.js';
 
 // Briefing padrão (canal de atualidades). Cada canal pode trocar o seu em
 // config/channels/<canal>.json → prompt.briefing, sem mexer nas regras de ofício
@@ -254,7 +255,11 @@ function outputToolSchema(count) {
 
 // O free tier da Groq limita ~8k tokens por minuto, então o prompt precisa ser
 // enxuto. `size` permite encolher ainda mais caso a API responda 413.
-function buildUserPrompt({ items, preferences, topPerformers, worstPerformers, count, niche, formats, educativo }, size = {}) {
+function buildUserPrompt({ items, preferences, topPerformers, worstPerformers, count, niche, formats, educativo, aprendizado }, size = {}) {
+  // Achados do loop de retroalimentação (learn.js). Entram como fato medido, não
+  // como preferência: são medianas do próprio canal, já controladas por
+  // duração e idade.
+  const aprendido = truncate((orientacoes(aprendizado) || []).join('\n'), 600);
   const maxItems = size.maxItems ?? 15;
   const summaryLen = size.summaryLen ?? 90;
   const headlines = items
@@ -301,6 +306,7 @@ ${melhores}
 
 O QUE NÃO FUNCIONOU (não repita esse tipo de assunto):
 ${piores}
+${aprendido ? `\nMEDIDO NO PRÓPRIO CANAL (vale mais que palpite — siga):\n${aprendido}\n` : ''}
 Retenção é o que decide se o YouTube distribui: um vídeo com muitas views e
 retenção baixa performou pior do que parece.
 
@@ -345,7 +351,7 @@ Selecione os ${count} melhores temas dentre as manchetes acima (evite os indesej
 e entregue os shorts via a ferramenta 'entregar_shorts'.`;
 }
 
-async function generateWithClaude({ items, preferences, topPerformers, count, niche, llm, prompt, formats, educativo }) {
+async function generateWithClaude({ items, preferences, topPerformers, count, niche, llm, prompt, formats, educativo, aprendizado }) {
   const { default: Anthropic } = await import('@anthropic-ai/sdk');
   const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
   const tool = outputToolSchema(count);
@@ -356,7 +362,7 @@ async function generateWithClaude({ items, preferences, topPerformers, count, ni
     system: systemPrompt({ prompt }),
     tools: [tool],
     tool_choice: { type: 'tool', name: tool.name },
-    messages: [{ role: 'user', content: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo }) }],
+    messages: [{ role: 'user', content: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo, aprendizado }) }],
   });
 
   const block = resp.content.find((b) => b.type === 'tool_use');
@@ -392,11 +398,11 @@ const GEMINI_DEFAULT_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-2
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Uma chamada a um modelo específico do Gemini.
-async function callGemini(model, { items, preferences, topPerformers, count, niche, prompt, formats, educativo }) {
+async function callGemini(model, { items, preferences, topPerformers, count, niche, prompt, formats, educativo, aprendizado }) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`;
   const body = {
     system_instruction: { parts: [{ text: systemPrompt({ prompt }) }] },
-    contents: [{ role: 'user', parts: [{ text: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo }) }] }],
+    contents: [{ role: 'user', parts: [{ text: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo, aprendizado }) }] }],
     generationConfig: { responseMimeType: 'application/json', responseSchema: geminiSchema(), temperature: 0.9, maxOutputTokens: 4096 },
   };
   const res = await fetch(url, {

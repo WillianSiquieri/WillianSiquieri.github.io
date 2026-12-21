@@ -72,9 +72,12 @@ export const published = () => readJson(join(DATA, 'published.json'), []);
 export const feedback = () => readJson(join(DATA, 'feedback.json'), []);
 // Saída de ciclo com --no-upload. Fica FORA da fila de aprovação de propósito.
 export const testes = () => readJson(join(DATA, 'testes.json'), []);
+// Achados do loop de retroalimentação: escrito por learn.js, lido pela geração.
+export const aprendizado = () => readJson(join(DATA, 'aprendizado.json'), { achados: [] });
 
 export const saveSettings = (v) => writeJson(join(DATA, 'settings.json'), v);
 export const saveQueue = (v) => writeJson(join(DATA, 'queue.json'), v);
 export const savePublished = (v) => writeJson(join(DATA, 'published.json'), v);
 export const saveFeedback = (v) => writeJson(join(DATA, 'feedback.json'), v);
 export const saveTestes = (v) => writeJson(join(DATA, 'testes.json'), v);
+export const saveAprendizado = (v) => writeJson(join(DATA, 'aprendizado.json'), v);
