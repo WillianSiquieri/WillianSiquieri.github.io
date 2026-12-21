@@ -65,6 +65,12 @@ export const PRONUNCIA_BASE = {
   iof: 'i ó éfe',
   cnpj: 'cê êne pê jota',
   cpf: 'cê pê éfe',
+  // trabalho
+  // Lido em inglês, com a tônica na primeira sílaba ("FREE-lan-cer"). A voz
+  // pt-BR lia soletrando as duas vogais de "free". Apareceu no plural no short
+  // de 20/12, então as duas formas entram.
+  freelancer: 'frílanser',
+  freelancers: 'frílansers',
   // tecnologia
   software: 'sófituer',
   hardware: 'rárduer',
