@@ -104,6 +104,42 @@ function soletrarTicker(tok) {
 // Separa pontuação do miolo da palavra, para não estragar a reescrita.
 const PARTES = /^([^\p{L}\p{N}]*)(.*?)([^\p{L}\p{N}]*)$/u;
 
+// Em português não se diz "um mil": mil reais é "mil reais". Escrito "R$ 1 mil"
+// no roteiro, a voz falava "um mil reais".
+//
+// Isto não cabe no dicionário, que é palavra a palavra: o padrão tem três
+// tokens. Por isso o texto é agrupado em UNIDADES antes da reescrita — uma
+// unidade vira um grupo no mapa, então a legenda continua mostrando o texto
+// original inteiro ("R$ 1 mil") enquanto o áudio recebe "mil reais".
+//
+// Só o 1 é afetado. "21 mil" é "vinte e um mil", "1,5 mil" é "um vírgula cinco
+// mil" e "1 milhão" é "um milhão" — todos corretos e intocados.
+const soNucleo = (s) => String(s || '').replace(/[^\p{L}\p{N}$]/gu, '').toLowerCase();
+
+function agruparUnidades(tokens) {
+  const unidades = [];
+  for (let i = 0; i < tokens.length; i++) {
+    const a = soNucleo(tokens[i]);
+    const b = soNucleo(tokens[i + 1]);
+    const c = soNucleo(tokens[i + 2]);
+    // Mantém a pontuação final do trecho, para a voz não perder a pausa.
+    const fim = (tok) => (PARTES.exec(tok || '') || [])[3] || '';
+
+    if (a === 'r$' && b === '1' && c === 'mil') {
+      unidades.push({ original: tokens.slice(i, i + 3).join(' '), sub: `mil reais${fim(tokens[i + 2])}` });
+      i += 2;
+      continue;
+    }
+    if (a === '1' && b === 'mil') {
+      unidades.push({ original: tokens.slice(i, i + 2).join(' '), sub: `mil${fim(tokens[i + 1])}` });
+      i += 1;
+      continue;
+    }
+    unidades.push({ original: tokens[i], sub: null });
+  }
+  return unidades;
+}
+
 // Reescreve o miolo, quebrando em compostos (hífen, barra, &). Devolve null
 // quando nada ali precisa de reescrita, para o token original ser preservado.
 function reescreverMiolo(miolo, dic) {
@@ -138,7 +174,17 @@ export function aplicar(texto, extra = {}) {
   const mapa = [];
   let trocas = 0;
 
-  tokens.forEach((tok, grupo) => {
+  agruparUnidades(tokens).forEach((unidade, grupo) => {
+    const tok = unidade.original;
+    // Unidade de mais de um token ("R$ 1 mil") já vem reescrita.
+    if (unidade.sub) {
+      trocas++;
+      for (const p of unidade.sub.split(/\s+/).filter(Boolean)) {
+        saida.push(p);
+        mapa.push({ grupo, original: tok });
+      }
+      return;
+    }
     const [, pre, miolo, pos] = PARTES.exec(tok) || [];
     // Compostos com hífen ou barra ("IPCA-15", "IGP-M", "LCI/LCA") são tratados
     // pedaço por pedaço: sem isso "IPCA-15" não casava com nada no dicionário.
