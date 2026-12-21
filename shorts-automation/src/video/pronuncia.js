@@ -16,7 +16,9 @@ export const PRONUNCIA_BASE = {
   // cripto
   hyperliquid: 'Ráiperlícuid',
   hashdex: 'Réshdeks',
-  ethereum: 'Etíriam',
+  // Do jeito que se fala aqui, com a tônica no segundo E ("Ethéreum") — e não
+  // na leitura inglesa "Etíriam", que era o que saía antes.
+  ethereum: 'Etéreum',
   blockchain: 'blókcheine',
   stablecoin: 'stêibolcoim',
   stablecoins: 'stêibolcoins',
@@ -33,6 +35,10 @@ export const PRONUNCIA_BASE = {
   solana: 'Solâna',
   halving: 'rálvin',
   // mercado
+  // A agência e o índice Standard & Poor's. Sem isto a voz lia "S&P" como se
+  // fosse uma palavra ("sip"); soletra-se S-N-P.
+  's&p': 'ésse êne pê',
+  'sp500': 'ésse êne pê quinhentos',
   nasdaq: 'Nézdeque',
   etf: 'Ê Tê Éfe',
   etfs: 'Ê Tê Éfes',
