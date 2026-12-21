@@ -5998,5 +5998,306 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-21T03:51:07.504Z"
+  },
+  {
+    "id": "sh_mxwv0jpfdrut",
+    "status": "published",
+    "createdAt": "2026-12-21T05:53:58.467Z",
+    "theme": "educativo",
+    "title": "Quanto de dinheiro você precisa guardar antes de começar a investir?",
+    "hook": "Quer saber o valor exato que garante segurança antes de investir?",
+    "script": "Especialistas recomendam que sua reserva de emergência cubra de três a seis meses de despesas. Se você gasta, por exemplo, dois mil reais por mês, o mínimo seria seis mil reais. O ideal, porém, é ter doze mil reais guardados. Assim, você enfrenta imprevistos sem mexer nos investimentos. Isso protege seu bolso e evita dívidas.",
+    "cta": "Quer mais dicas práticas para proteger seu dinheiro? Inscreva-se no canal e receba conteúdos como este todos os dias.",
+    "destaques": [
+      {
+        "quando": "três a seis meses de despesas",
+        "mostrar": "3‑6 meses"
+      },
+      {
+        "quando": "dois mil reais por mês",
+        "mostrar": "R$ 2 mil/mês"
+      },
+      {
+        "quando": "seis mil reais",
+        "mostrar": "R$ 6 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Meses de gasto guardados",
+      "quando": "Se você gasta, por exemplo, dois mil reais por mês, o mínimo seria seis mil reais.",
+      "itens": [
+        {
+          "rotulo": "Mínimo",
+          "valor": 6,
+          "nota": "R$ 6 mil"
+        },
+        {
+          "rotulo": "Recomendado",
+          "valor": 12,
+          "nota": "R$ 12 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "piggy bank coins",
+      "car repair garage",
+      "hospital corridor",
+      "family kitchen table"
+    ],
+    "tags": [
+      "finanças pessoais",
+      "reserva de emergência",
+      "educação financeira",
+      "dinheiro",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "reserva de emergência",
+      "quanto guardar",
+      "segurança financeira",
+      "dinheiro",
+      "investimento"
+    ],
+    "sourceLink": "edu:reserva-emergencia",
+    "rationale": "Tema educativo alinhado ao nicho, com exemplo numérico concreto e gráfico que reforça a explicação, atendendo ao formato solicitado.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 35,
+      "previewFile": "data/previews/sh_mxwv0jpfdrut.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "PbLZMifd6m0",
+    "previewUrl": "https://youtube.com/shorts/PbLZMifd6m0",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-21T05:53:58.467Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxwv175j58ix",
+    "status": "published",
+    "createdAt": "2026-12-21T05:53:58.467Z",
+    "theme": "política econômica",
+    "title": "Lula quer investir até 21% do PIB em projetos estratégicos",
+    "hook": "Vinte e um por cento do PIB!",
+    "script": "O presidente anunciou que o governo pode destinar até vinte e um por cento do Produto Interno Bruto para investimentos em infraestrutura e energia. Esse número equivale a cerca de quatro trilhões de reais, considerando o PIB atual. Na prática, significa mais obras, mais empregos e maior demanda por materiais de construção. Seu bolso pode sentir a diferença nos salários e nos preços de serviços relacionados.",
+    "cta": "Quer entender como as decisões do governo afetam seu dinheiro? Inscreva‑se no canal e fique por dentro das mudanças econômicas.",
+    "destaques": [
+      {
+        "quando": "vinte e um por cento do PIB",
+        "mostrar": "21% do PIB"
+      },
+      {
+        "quando": "quatro trilhões de reais",
+        "mostrar": "R$ 4 bi"
+      }
+    ],
+    "visualNoticia": [
+      "Presidente Luiz Inácio Lula da Silva"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "government building aerial view",
+      "construction site heavy machinery",
+      "workers wearing helmets",
+      "chart showing GDP growth",
+      "hand shaking over contract"
+    ],
+    "tags": [
+      "política",
+      "economia",
+      "PIB",
+      "investimento público",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "investimento público",
+      "PIB",
+      "Lula",
+      "infraestrutura",
+      "economia brasileira"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/lula-quer-investimento-de-ate-21-do-pib-e-aposta-em-trabuco-na-fazenda-surpresa-extraordinaria/",
+    "rationale": "Notícia de alto impacto político-econômico com número impressionante, formato 'número que choca' e foco no efeito direto no bolso do cidadão.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_mxwv175j58ix.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "Vsb7N4v4Ync",
+    "previewUrl": "https://youtube.com/shorts/Vsb7N4v4Ync",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-21T05:53:58.467Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxwv1vqjxdj",
+    "status": "published",
+    "createdAt": "2026-12-21T05:53:58.467Z",
+    "theme": "criptomoedas",
+    "title": "Ethereum recebeu nota máxima da S&P: o que isso significa?",
+    "hook": "Ethereum tem nota máxima da S&P?",
+    "script": "A agência de rating S&P deu nota A+ ao Ethereum, a primeira criptomoeda a receber avaliação de risco tão alta. Isso indica que o ativo é visto como relativamente seguro para investidores institucionais. A consequência é maior confiança e, potencialmente, mais fluxo de capital para a rede. Em resumo: a nota pode abrir portas para novos investimentos em Ethereum.",
+    "cta": "Curioso sobre como as avaliações de risco influenciam seus investimentos? Inscreva‑se no canal e acompanhe análises como esta.",
+    "destaques": [
+      {
+        "quando": "nota A+",
+        "mostrar": "A+"
+      },
+      {
+        "quando": "primeira criptomoeda",
+        "mostrar": "1ª cripto"
+      }
+    ],
+    "visualNoticia": [
+      "S&P Global"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "digital blockchain graphic",
+      "Ethereum logo 3D",
+      "rating agency report page",
+      "investor reviewing chart on laptop",
+      "hand holding cryptocurrency token"
+    ],
+    "tags": [
+      "criptomoedas",
+      "Ethereum",
+      "S&P",
+      "riscos",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "Ethereum",
+      "S&P rating",
+      "cripto",
+      "avaliação de risco",
+      "investimento"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/ethereum-ganha-nota-maxima-da-sp-em-avaliacao-de-risco-o-que-isso-significa/",
+    "rationale": "Formato de pergunta e resposta direta, foco em cripto com impacto financeiro, evita linguagem partidária e mantém clareza.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 25,
+      "previewFile": "data/previews/sh_mxwv1vqjxdj.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "S&P Global mtl.png",
+          "autor": "Guestt00001",
+          "licenca": "CC0",
+          "pagina": "https://commons.wikimedia.org/?curid=194390138"
+        }
+      ],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "zaubEMU3Bxo",
+    "previewUrl": "https://youtube.com/shorts/zaubEMU3Bxo",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-21T05:53:58.467Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxwv2d5y2ish",
+    "status": "published",
+    "createdAt": "2026-12-21T05:53:58.467Z",
+    "theme": "geopolítica e cripto",
+    "title": "Todo mundo acha que o bear market mata a cripto no Brasil",
+    "hook": "Todo mundo acha que o bear market destrói a cripto no Brasil...",
+    "script": "Mas a realidade mostra que, apesar da queda global, países da América Latina continuam adotando blockchain em serviços públicos e privados. O relatório indica que uso de contratos inteligentes e registros digitais aumentou 30% no último ano. Essa confusão nasce porque preços de moedas caem, mas a tecnologia segue avançando. O que fazer? Fique de olho nas aplicações reais, não só no preço das moedas.",
+    "cta": "Quer saber como a blockchain pode impactar sua vida mesmo fora das bolsas? Inscreva‑se no canal e receba análises diárias.",
+    "destaques": [
+      {
+        "quando": "30% no último ano",
+        "mostrar": "▲ 30%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "blockchain network diagram",
+      "government office digital screen",
+      "Latin America map highlight",
+      "person using smartphone for payment",
+      "graph showing upward trend despite market dip"
+    ],
+    "tags": [
+      "criptomoedas",
+      "blockchain",
+      "geopolítica",
+      "Latam",
+      "tecnologia"
+    ],
+    "captionKeywords": [
+      "bear market",
+      "blockchain",
+      "América Latina",
+      "crédito digital",
+      "tecnologia"
+    ],
+    "sourceLink": "https://livecoins.com.br/brasil-e-demais-paises-da-america-latina-ignoram-bear-market-em-cripto-e-expandem-uso-de-blockchain/",
+    "rationale": "Desmistifica crença comum, traz dado concreto e orienta o público, usando formato mito vs realidade, alinhado ao interesse por cripto e impacto econômico.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 29,
+      "previewFile": "data/previews/sh_mxwv2d5y2ish.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "U5UzB50p3jU",
+    "previewUrl": "https://youtube.com/shorts/U5UzB50p3jU",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-21T05:53:58.467Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
