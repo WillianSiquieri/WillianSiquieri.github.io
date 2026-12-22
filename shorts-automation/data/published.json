@@ -6311,5 +6311,297 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-22T06:31:08.199Z"
+  },
+  {
+    "id": "sh_mxychuu4cw73",
+    "status": "published",
+    "createdAt": "2026-12-22T06:51:05.692Z",
+    "theme": "Educação financeira",
+    "title": "Como R$ 1.000 pode virar R$ 2.600 com juros compostos?",
+    "hook": "Quer saber como seu dinheiro pode dobrar sem esforço?",
+    "script": "Imagine R$ 1 mil investido a dez por cento ao ano. No fim do primeiro ano você tem R$ 1.100. No quinto ano, graças ao efeito dos juros sobre juros, o valor sobe para R$ 1.610. E em dez anos, seu dinheiro vira quase R$ 2.600. Cada ano o rendimento cresce, porque o juros incide sobre o total acumulado, não só sobre o capital inicial. Isso é o poder dos juros compostos.",
+    "cta": "Quer aprender mais truques que fazem seu bolso render? Inscreva-se no canal e receba dicas práticas todos os dias.",
+    "destaques": [
+      {
+        "quando": "dez por cento ao ano",
+        "mostrar": "10%"
+      },
+      {
+        "quando": "R$ 1.100",
+        "mostrar": "R$ 1,1 mil"
+      },
+      {
+        "quando": "R$ 2.590",
+        "mostrar": "R$ 2,59 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "R$ 1.000 a 10% ao ano",
+      "quando": "No fim do primeiro ano você tem R$ 1.100",
+      "itens": [
+        {
+          "rotulo": "Ano 1",
+          "valor": 1100,
+          "nota": "R$ 1,1 mil"
+        },
+        {
+          "rotulo": "Ano 5",
+          "valor": 1610,
+          "nota": "R$ 1,61 mil"
+        },
+        {
+          "rotulo": "Ano 10",
+          "valor": 2590,
+          "nota": "R$ 2,59 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "coins stacking growth",
+      "calculator desk finance",
+      "hourglass time passing",
+      "plant growing timelapse"
+    ],
+    "tags": [
+      "juros",
+      "educação financeira",
+      "investimento",
+      "compostos",
+      "dinheiro"
+    ],
+    "captionKeywords": [
+      "juros compostos",
+      "investimento",
+      "rentabilidade",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:juros-compostos",
+    "rationale": "Explicação simples de juros compostos com exemplo numérico, tema educativo de alta relevância e sem viés político.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mxychuu4cw73.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "7mkJqpn1Gew",
+    "previewUrl": "https://youtube.com/shorts/7mkJqpn1Gew",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-22T06:51:05.692Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxyciiiq418a",
+    "status": "published",
+    "createdAt": "2026-12-22T06:51:05.692Z",
+    "theme": "Política e economia",
+    "title": "Reforma tributária adiada: o que muda no seu bolso?",
+    "hook": "A reforma do imposto foi empurrada para 2027, mas o que isso significa para você?",
+    "script": "O ministro Fux acompanhou Toffoli e aprovou o acordo que empurra a reforma tributária para primeiro de março de 2027. Antes, o governo esperava reduzir a carga de impostos sobre consumo e simplificar tributos. Agora, a mudança só acontece em três anos, mantendo as alíquotas atuais. Enquanto isso, o preço dos produtos permanece alto e o ajuste na conta de luz ainda não chega. Fique de olho nos próximos debates no Congresso, que podem antecipar algum ponto da reforma.",
+    "cta": "Quer entender como decisões do STF impactam seu dinheiro? Inscreva‑se e acompanhe as análises de política econômica diariamente.",
+    "destaques": [
+      {
+        "quando": "primeiro de março de 2027",
+        "mostrar": "01/03/2027"
+      }
+    ],
+    "visualNoticia": [
+      "Supremo Tribunal Federal"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "court building exterior",
+      "politicians shaking hands",
+      "tax document close up",
+      "shopping cart with price tags",
+      "calendar March 2027"
+    ],
+    "tags": [
+      "política",
+      "tributação",
+      "STF",
+      "reforma",
+      "economia"
+    ],
+    "captionKeywords": [
+      "reforma tributária",
+      "STF",
+      "impostos",
+      "economia",
+      "Brasil"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1o-de-marco-de-2027/",
+    "rationale": "Tema político com alta visualização, ligado ao bolso dos espectadores via carga tributária.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 37,
+      "previewFile": "data/previews/sh_mxyciiiq418a.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "PectJiSAWR8",
+    "previewUrl": "https://youtube.com/shorts/PectJiSAWR8",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-22T06:51:05.692Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxycj7ex4kco",
+    "status": "published",
+    "createdAt": "2026-12-22T06:51:05.692Z",
+    "theme": "Finanças corporativas",
+    "title": "JCPs aprovados: quem pode ganhar e quem paga?",
+    "hook": "Três empresas fecharam JCPs totalizando R$ 1,1 bilhão, mas quem sai ganhando?",
+    "script": "Três companhias anunciaram Juros sobre Capital Próprio no valor de R$ 1,1 bilhão. Investidores que já têm ações dessas empresas podem receber esse pagamento até 28 de dezembro, aumentando a renda dos cotistas. Por outro lado, as próprias empresas precisam usar parte do lucro para distribuir os JCPs, reduzindo o caixa disponível para novos investimentos ou expansão. Portanto, quem já investe recebe renda extra, enquanto a companhia sacrifica parte do seu crescimento futuro.",
+    "cta": "Quer saber como aproveitar oportunidades como JCPs sem riscos? Inscreva‑se no canal e fique por dentro das melhores estratégias de investimento.",
+    "destaques": [
+      {
+        "quando": "R$ 1,1 bilhão",
+        "mostrar": "R$ 1,1 bi"
+      },
+      {
+        "quando": "28 de dezembro",
+        "mostrar": "28/12"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "stock market screen",
+      "hand holding dividend check",
+      "company building facade",
+      "calendar December 28",
+      "money bag close up"
+    ],
+    "tags": [
+      "JCP",
+      "renda fixa",
+      "investimento",
+      "bolsa",
+      "dinheiro"
+    ],
+    "captionKeywords": [
+      "JCP",
+      "juros sobre capital próprio",
+      "investimento",
+      "renda",
+      "ações"
+    ],
+    "sourceLink": "https://www.seudinheiro.com/2026/bolsa-dolar/jcps-3-empresas-aprovam-r-11-bilhao-veja-como-aproveitar/",
+    "rationale": "Notícia financeira com impacto direto nos investidores, dentro do escopo de finanças pessoais.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 39,
+      "previewFile": "data/previews/sh_mxycj7ex4kco.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "SAPmXA4_IiU",
+    "previewUrl": "https://youtube.com/shorts/SAPmXA4_IiU",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-22T06:51:05.692Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mxycjz048hzl",
+    "status": "published",
+    "createdAt": "2026-12-22T06:51:05.692Z",
+    "theme": "Cripto e geopolítica",
+    "title": "Satoshi Nakamoto pode mover US$ 50 bilhões em Bitcoin: entenda o efeito",
+    "hook": "Um dos maiores bolsos do Bitcoin pode estar prestes a mexer 50 bilhões de dólares – veja o que isso traz para você.",
+    "script": "Adam Back, renomado criptógrafo, acredita que Satoshi Nakamoto vai transferir cerca de US$ 50 bilhões em Bitcoin. Essa movimentação pode gerar forte pressão de venda, fazendo o preço cair temporariamente. Para quem tem Bitcoin, isso pode significar oportunidade de compra a preços menores. Mas quem está de olho no mercado pode ver volatilidade aumentada nos próximos dias, exigindo cautela nos trades. Fique atento aos sinais de volume nas exchanges.",
+    "cta": "Curioso sobre como grandes movimentos de cripto afetam seu portfólio? Inscreva‑se e receba análises diárias de mercado.",
+    "destaques": [
+      {
+        "quando": "US$ 50 bilhões",
+        "mostrar": "US$ 50 bi"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin logo 3d",
+      "digital wallet animation",
+      "chart line downwards",
+      "person looking at laptop screen",
+      "global map with network lines"
+    ],
+    "tags": [
+      "bitcoin",
+      "cripto",
+      "investimento",
+      "mercado",
+      "volatilidade"
+    ],
+    "captionKeywords": [
+      "Bitcoin",
+      "Satoshi Nakamoto",
+      "crédito",
+      "volatilidade",
+      "crypto"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/satoshi-nakamoto-vai-movimentar-us-50-bilhoes-em-bitcoin-adam-back-acredita-sim/",
+    "rationale": "Cripto com alta repercussão, gera impacto direto no preço e no bolso dos investidores.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 50,
+      "previewFile": "data/previews/sh_mxycjz048hzl.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 10,
+      "cortes": 10
+    },
+    "youtubeId": "o2yAd-ZWFwI",
+    "previewUrl": "https://youtube.com/shorts/o2yAd-ZWFwI",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-22T06:51:05.692Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
