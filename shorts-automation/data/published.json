@@ -6615,5 +6615,290 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-23T04:40:58.272Z"
+  },
+  {
+    "id": "sh_my0276wm6r9b",
+    "status": "published",
+    "createdAt": "2026-12-23T11:38:24.310Z",
+    "theme": "Rendimento real",
+    "title": "Seu investimento rendeu 10% mas a inflação foi 8%? Veja o que sobrou",
+    "hook": "Seu dinheiro cresceu, mas será que você ganhou de verdade?",
+    "script": "Imagine que você aplicou R$ 1.000 e recebeu 10% de retorno. Você tem R$ 1.100. Mas a inflação desse período foi 8%, ou seja, os preços subiram 8%. O poder de compra agora é R$ 1.100 dividido por 1,08, que dá R$ 1.018. Na prática, você ganhou só R$ 18 acima da inflação. O rendimento real foi 2%.",
+    "cta": "Quer entender melhor como a inflação afeta seus investimentos? Inscreva‑se no canal e fique por dentro de todas as explicações rápidas para o seu bolso.",
+    "destaques": [
+      {
+        "quando": "10% de retorno",
+        "mostrar": "10%"
+      },
+      {
+        "quando": "inflação foi 8%",
+        "mostrar": "8%"
+      },
+      {
+        "quando": "rendimento real foi 2%",
+        "mostrar": "2%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Rendimento nominal vs real",
+      "quando": "O poder de compra agora é",
+      "itens": [
+        {
+          "rotulo": "Nominal",
+          "valor": 1100,
+          "nota": "R$ 1,100"
+        },
+        {
+          "rotulo": "Real",
+          "valor": 1018,
+          "nota": "R$ 1,018"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "treadmill running",
+      "price tags supermarket",
+      "bank statement reading",
+      "coins and bread"
+    ],
+    "tags": [
+      "rendimento",
+      "inflação",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "rendimento real",
+      "inflação",
+      "investimento"
+    ],
+    "sourceLink": "edu:poder-de-compra",
+    "rationale": "Explicação educativa pedida pelo usuário, com exemplo numérico e gráfico, cumprindo formato de short 1.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_my0276wm6r9b.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "Oo3tGG_Ggqc",
+    "previewUrl": "https://youtube.com/shorts/Oo3tGG_Ggqc",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-23T11:38:24.310Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my027yjng5a3",
+    "status": "published",
+    "createdAt": "2026-12-23T11:38:24.310Z",
+    "theme": "Geopolítica e preço do petróleo",
+    "title": "Ataque russo a mísseis eleva o preço do diesel em 12%",
+    "hook": "Os preços do diesel subiram 12% hoje!",
+    "script": "A Rússia lançou um ataque com mísseis contra a Ucrânia pouco antes do cessar‑fogo. Esse risco eleva a insegurança no fornecimento de petróleo. Como consequência, o diesel nas bombas aumentou 12% em poucas horas. Para o motorista, isso significa mais gasto na bomba e menos margem no frete. O aumento reflete o medo dos mercados com conflitos geopolíticos.",
+    "cta": "Se o preço da gasolina te preocupa, inscreva‑se no canal e acompanhe como a política mundial mexe no seu bolso.",
+    "destaques": [
+      {
+        "quando": "12%",
+        "mostrar": "12%"
+      }
+    ],
+    "visualNoticia": [
+      "Russia"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "oil refinery night",
+      "diesel pump price tag",
+      "missile launch silhouette",
+      "truck on highway"
+    ],
+    "tags": [
+      "diesel",
+      "preço",
+      "Rússia",
+      "Ucrânia"
+    ],
+    "captionKeywords": [
+      "diesel",
+      "preço do combustível",
+      "geopolítica"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/mundo/russia-lanca-forte-ataque-com-misseis-contra-ucrania-pouco-antes-do-cessar-fogo/",
+    "rationale": "Notícia política/geopolítica que impacta preço de combustível, tema de alto interesse e relevância para finanças.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 26,
+      "previewFile": "data/previews/sh_my027yjng5a3.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "3a5nBPrPVoE",
+    "previewUrl": "https://youtube.com/shorts/3a5nBPrPVoE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-23T11:38:24.310Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my028mfy1ufo",
+    "status": "published",
+    "createdAt": "2026-12-23T11:38:24.310Z",
+    "theme": "Inflação e mercado antes do Natal",
+    "title": "Inflação nos EUA e Brasil pode mudar sua carteira antes das festas",
+    "hook": "A inflação nos EUA bate 5,2% e no Brasil 4,8% neste trimestre!",
+    "script": "Os indicadores de inflação dos Estados Unidos subiram 5,2% e do Brasil 4,8% no último trimestre. Esses números puxam a expectativa de juros mais altos nos dois países. Para quem investe em dólar ou ações internacionais, a alta de juros tende a deixar o dólar mais caro e reduzir a valorização das ações. Já a renda fixa brasileira pode ganhar rendimento, mas com risco de perda de poder de compra se a inflação permanecer alta.",
+    "cta": "Quer saber como proteger seu dinheiro desses movimentos? Inscreva‑se no canal e receba dicas diárias de investimento.",
+    "destaques": [
+      {
+        "quando": "5,2%",
+        "mostrar": "5,2%"
+      },
+      {
+        "quando": "4,8%",
+        "mostrar": "4,8%"
+      }
+    ],
+    "visualNoticia": [
+      "Federal Reserve"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "inflation chart line",
+      "dollar bill closeup",
+      "stock market tickers",
+      "calendar december"
+    ],
+    "tags": [
+      "inflação",
+      "dólar",
+      "mercado"
+    ],
+    "captionKeywords": [
+      "inflação",
+      "dólar",
+      "juros"
+    ],
+    "sourceLink": "https://exame.com/invest/mercados/inflacao-no-brasil-e-nos-eua-e-pib-americano-o-que-move-os-mercados-antes-do-natal/",
+    "rationale": "Combina política econômica e impacto direto nos investimentos, atendendo ao foco de finanças.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 36,
+      "previewFile": "data/previews/sh_my028mfy1ufo.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Federal Reserve Banks.png",
+          "autor": "US Federal Reserve",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=135704463"
+        }
+      ],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "9T2Vf0tvSLQ",
+    "previewUrl": "https://youtube.com/shorts/9T2Vf0tvSLQ",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-23T11:38:24.310Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my029irocpqh",
+    "status": "published",
+    "createdAt": "2026-12-23T11:38:24.310Z",
+    "theme": "Cripto em alta",
+    "title": "Bitcoin dispara 4% e ultrapassa US$ 49 mil: entenda o que isso muda para você",
+    "hook": "O Bitcoin subiu 4% e chegou a US$ 49 mil!",
+    "script": "Hoje o Bitcoin registrou alta de 4%, batendo a marca de US$ 49 mil após a Anthropic anunciar avanços contra ameaças quânticas. Esse salto pode atrair mais investidores institucionais, aumentando a liquidez. Para quem possui cripto, vale ficar de olho no preço, mas lembre‑se de que a volatilidade continua alta. Não é hora de comprar impulsivamente, mas o movimento mostra que o ativo ainda tem força no mercado.",
+    "cta": "Curte ficar por dentro das variações do Bitcoin? Inscreva‑se no canal e acompanhe as análises diárias de cripto.",
+    "destaques": [
+      {
+        "quando": "4%",
+        "mostrar": "▲ 4%"
+      },
+      {
+        "quando": "US$ 49 mil",
+        "mostrar": "US$ 49 000"
+      }
+    ],
+    "visualNoticia": [
+      "Bitcoin"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin logo digital",
+      "computer server room",
+      "price chart upward",
+      "hand holding smartphone"
+    ],
+    "tags": [
+      "bitcoin",
+      "criptomoeda",
+      "preço"
+    ],
+    "captionKeywords": [
+      "bitcoin",
+      "cripto",
+      "preço"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/bitcoin-hoje-btc-sobe-4-e-bate-us-49-mil-apos-anthropic-dar-boas-noticias-sobre-ameaca-quantica/",
+    "rationale": "Notícia de cripto com forte número, encaixa no formato \"número que choca\" e traz relevância para o público de finanças.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_my029irocpqh.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "MCOeD1eurH0",
+    "previewUrl": "https://youtube.com/shorts/MCOeD1eurH0",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-23T11:38:24.310Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
