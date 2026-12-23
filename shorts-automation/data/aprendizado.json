@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T18:42:51.758Z",
+  "geradoEm": "2026-12-23T04:40:58.320Z",
   "amostra": 107,
   "achados": [
     {
@@ -9,39 +9,39 @@
       "melhor": {
         "braco": "até 30s",
         "n": 20,
-        "views": 24.5,
+        "views": 25,
         "retencao": 54.5,
-        "idade": 10.854765462962963
+        "idade": 11.270119189814814
       },
       "pior": {
         "braco": "41s+",
         "n": 34,
         "views": 8,
         "retencao": 59.2,
-        "idade": 22.954633136574074
+        "idade": 23.369986851851852
       },
-      "razao": 3.0625,
+      "razao": 3.125,
       "linhas": [
         {
           "braco": "até 30s",
           "n": 20,
-          "views": 24.5,
+          "views": 25,
           "retencao": 54.5,
-          "idade": 10.854765462962963
+          "idade": 11.270119189814814
         },
         {
           "braco": "31-40s",
           "n": 53,
           "views": 15,
-          "retencao": 58.7,
-          "idade": 20.36575296296296
+          "retencao": 57.6,
+          "idade": 20.781106689814816
         },
         {
           "braco": "41s+",
           "n": 34,
           "views": 8,
           "retencao": 59.2,
-          "idade": 22.954633136574074
+          "idade": 23.369986851851852
         }
       ]
     },
@@ -54,14 +54,14 @@
         "n": 10,
         "views": 39.5,
         "retencao": 49.85,
-        "idade": 12.499641961805555
+        "idade": 12.914995688657406
       },
       "pior": {
         "braco": "pt-BR-FranciscaNeural",
         "n": 18,
         "views": 14,
         "retencao": 59.7,
-        "idade": 18.560811828703706
+        "idade": 18.976165555555554
       },
       "razao": 2.8214285714285716,
       "linhas": [
@@ -70,21 +70,21 @@
           "n": 10,
           "views": 39.5,
           "retencao": 49.85,
-          "idade": 12.499641961805555
+          "idade": 12.914995688657406
         },
         {
           "braco": "pt-BR-ThalitaNeural",
           "n": 22,
           "views": 19,
-          "retencao": 64.65,
-          "idade": 22.858320792824074
+          "retencao": 59.2,
+          "idade": 23.273674519675925
         },
         {
           "braco": "pt-BR-FranciscaNeural",
           "n": 18,
           "views": 14,
           "retencao": 59.7,
-          "idade": 18.560811828703706
+          "idade": 18.976165555555554
         }
       ]
     },
@@ -97,14 +97,14 @@
         "n": 22,
         "views": 19.5,
         "retencao": 50.3,
-        "idade": 17.93812357638889
+        "idade": 18.35347730324074
       },
       "pior": {
         "braco": "sem CTA",
         "n": 27,
         "views": 12,
         "retencao": 69.65,
-        "idade": 20.36575296296296
+        "idade": 20.781106689814816
       },
       "razao": 1.625,
       "linhas": [
@@ -113,21 +113,21 @@
           "n": 22,
           "views": 19.5,
           "retencao": 50.3,
-          "idade": 17.93812357638889
+          "idade": 18.35347730324074
         },
         {
           "braco": "sem CTA",
           "n": 27,
           "views": 12,
           "retencao": 69.65,
-          "idade": 20.36575296296296
+          "idade": 20.781106689814816
         }
       ]
     }
   ],
   "descartados": [
     "formato: ainda não há 8 shorts em dois braços para comparar",
-    "voz (até 30s): vencedor é 2.5x mais velho — pode ser só tempo de exibição",
+    "voz (até 30s): vencedor é 2.4x mais velho — pode ser só tempo de exibição",
     "educativo: ainda não há 8 shorts em dois braços para comparar",
     "numeros: ainda não há 8 shorts em dois braços para comparar"
   ]
