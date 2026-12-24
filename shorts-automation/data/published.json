@@ -6912,5 +6912,311 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-24T04:46:40.080Z"
+  },
+  {
+    "id": "sh_my1byzuai87l",
+    "status": "published",
+    "createdAt": "2026-12-24T08:59:44.242Z",
+    "theme": "Imposto sobre investimento",
+    "title": "Quanto o leão tira do seu rendimento? Veja um exemplo prático",
+    "hook": "Quer saber quanto do seu lucro vai para o imposto?",
+    "script": "Suponha que você investiu cem mil reais em um CDB que rende cinco por cento ao ano. Depois de um ano, seu ganho bruto é cinco mil reais. O imposto de renda sobre investimentos é de vinte e cinco por cento para aplicações de até 180 dias e quinze por cento acima de 720 dias. Como seu investimento ficou por um ano, a alíquota é quinze por cento. Então, o leão desconta setecentos e cinquenta reais, e você fica com quatro mil e trezentos e cinquenta reais de lucro líquido.",
+    "cta": "Quer entender mais impostos que afetam seu bolso? Inscreva‑se no canal e fique por dentro das regras que impactam seus investimentos.",
+    "destaques": [
+      {
+        "quando": "cem mil reais",
+        "mostrar": "R$ 100 mil"
+      },
+      {
+        "quando": "cinco por cento",
+        "mostrar": "5%"
+      },
+      {
+        "quando": "setecentos e cinquenta reais",
+        "mostrar": "R$ 750"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Imposto por prazo de investimento",
+      "quando": "Então, o leão desconta setecentos e cinquenta reais",
+      "itens": [
+        {
+          "rotulo": "Até 180 dias",
+          "valor": 1250,
+          "nota": "R$ 1,250"
+        },
+        {
+          "rotulo": "Acima 720 dias",
+          "valor": 750,
+          "nota": "R$ 750"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "tax documents desk",
+      "calculator receipts",
+      "government building facade",
+      "person filling form"
+    ],
+    "tags": [
+      "imposto",
+      "investimento",
+      "IR",
+      "finanças pessoais",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "imposto",
+      "investimento",
+      "IR",
+      "CDB",
+      "lucro líquido"
+    ],
+    "sourceLink": "edu:imposto-investimento",
+    "rationale": "Tema educativo que responde diretamente à dúvida do investidor, cumpre requisito de número concreto e inclui gráfico comparativo, garantindo alta retenção.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 37,
+      "previewFile": "data/previews/sh_my1byzuai87l.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "p7tfJv2ZGV0",
+    "previewUrl": "https://youtube.com/shorts/p7tfJv2ZGV0",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-24T08:59:44.242Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my1bzvij7ar2",
+    "status": "published",
+    "createdAt": "2026-12-24T08:59:44.242Z",
+    "theme": "Busca por comida nos EUA e impacto nos preços",
+    "title": "Como a alta de buscas por comida nos EUA pode mexer no preço dos alimentos no Brasil",
+    "hook": "Você já notou o preço do arroz subindo?",
+    "script": "Nos últimos dias, as buscas no Google por “não consigo pagar pela comida” dobraram nos Estados Unidos, tanto durante a administração de Biden quanto de Trump. Esse aumento reflete preocupação com a inflação alimentar lá. Quando a demanda por alimentos cresce nos EUA, os produtores internacionais elevam os preços para manter a margem. Como o Brasil exporta soja e milho, esses aumentos acabam repassados ao consumidor aqui, encarecendo arroz, feijão e carne. Fique atento ao próximo relatório do IBGE, previsto para o dia quinze de janeiro, que mostrará o impacto real nos preços internos.",
+    "cta": "Quer saber como essas ondas internacionais afetam seu bolso? Inscreva‑se no canal e acompanhe as notícias que realmente importam para seu dia a dia.",
+    "destaques": [
+      {
+        "quando": "dobraram",
+        "mostrar": "↑ 100%"
+      },
+      {
+        "quando": "dia quinze de janeiro",
+        "mostrar": "15/01"
+      }
+    ],
+    "visualNoticia": [
+      "United States Capitol building"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "google search trends chart",
+      "supermarket shelf price tags",
+      "cargo ship loading grain",
+      "inflation graph line"
+    ],
+    "tags": [
+      "inflação",
+      "preços",
+      "alimentação",
+      "economia global",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "inflação",
+      "preço dos alimentos",
+      "buscas no google",
+      "EUA",
+      "Brasil"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/business/global/buscas-no-google-por-nao-consigo-pagar-pela-comida-dobraram-sob-biden-e-trump/",
+    "rationale": "Assunto político‑econômico com repercussão direta no bolso do brasileiro, formato antes‑e‑depois, evitando foco em empresas específicas.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 55,
+      "previewFile": "data/previews/sh_my1bzvij7ar2.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "US Capitol dome Jan 2006.jpg",
+          "autor": "Diliff",
+          "licenca": "CC BY 2.5",
+          "pagina": "https://commons.wikimedia.org/?curid=517895"
+        }
+      ],
+      "brollClips": 10,
+      "cortes": 10
+    },
+    "youtubeId": "y1UKep5hmfs",
+    "previewUrl": "https://youtube.com/shorts/y1UKep5hmfs",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-24T08:59:44.242Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my1c109njenw",
+    "status": "published",
+    "createdAt": "2026-12-24T08:59:44.242Z",
+    "theme": "Inteligência artificial e empregos jovens",
+    "title": "IA no mercado de trabalho: quem realmente ganha e quem perde?",
+    "hook": "A inteligência artificial está mudando seu futuro profissional?",
+    "script": "Um novo estudo mostrou que, em 2026, a automação já substituiu 12 por cento das vagas de nível júnior nas áreas de atendimento ao cliente e análise de dados. Quem sai ganhando são as grandes empresas de tecnologia, que reduzem custos operacionais e aumentam a produtividade. Por outro lado, jovens recém‑formados e profissionais em início de carreira perdem oportunidades, precisando se qualificar em programação e análise avançada para permanecer competitivos. Se você está começando agora, invista em cursos de IA e em certificações de ciência de dados para não ficar para trás.",
+    "cta": "Quer aprender a se adaptar a esse novo cenário? Inscreva‑se no canal e receba dicas práticas para transformar sua carreira.",
+    "destaques": [
+      {
+        "quando": "12 por cento",
+        "mostrar": "12%"
+      },
+      {
+        "quando": "nível júnior",
+        "mostrar": "Júnior"
+      }
+    ],
+    "visualNoticia": [
+      "G1 logo"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "robot arm assembling",
+      "young professional looking at laptop",
+      "office desk empty chair",
+      "online coding class screen"
+    ],
+    "tags": [
+      "inteligência artificial",
+      "trabalho",
+      "carreira",
+      "tecnologia",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "IA",
+      "empregos",
+      "jovens",
+      "automação",
+      "qualificação"
+    ],
+    "sourceLink": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+    "rationale": "Formato quem ganha/quem perde, aborda risco político‑econômico e oferece ação prática, mantendo o tom neutro e informativo.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 42,
+      "previewFile": "data/previews/sh_my1c109njenw.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "EipV1kv0fkY",
+    "previewUrl": "https://youtube.com/shorts/EipV1kv0fkY",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-24T08:59:44.242Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my1c1vs9jdea",
+    "status": "published",
+    "createdAt": "2026-12-24T08:59:44.242Z",
+    "theme": "Queda do Bitcoin em 2026",
+    "title": "De quase cem mil a quarenta e um mil dólares: o que causou a queda do Bitcoin?",
+    "hook": "O Bitcoin despencou mais de 50% este ano, sabe por quê?",
+    "script": "Em janeiro de 2026, o Bitcoin alcançou noventa e oito mil dólares, impulsionado pela expectativa de aprovação de ETFs nos EUA. Mas, em junho, o preço caiu para quarenta e um mil dólares. Dois fatores principais explicaram a queda: a intensificação das sanções ao Irã, que limitou a mineração em grandes fazendas, e o avanço da computação quântica, que gerou medo de vulnerabilidades na criptografia. Esses eventos reduziram a confiança dos investidores, provocando vendas massivas. Agora, analistas observam se o mercado vai se estabilizar ou se novos regulamentos vão trazer nova alta nos próximos três meses.",
+    "cta": "Quer acompanhar o próximo movimento do Bitcoin e saber como proteger seus ativos? Inscreva‑se no canal e fique por dentro das análises diárias.",
+    "destaques": [
+      {
+        "quando": "noventa e oito mil dólares",
+        "mostrar": "US$ 98 mil"
+      },
+      {
+        "quando": "quarenta e um mil dólares",
+        "mostrar": "US$ 41 mil"
+      },
+      {
+        "quando": "mais de 50%",
+        "mostrar": "▼ 50%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin price chart drop",
+      "sanction map iran",
+      "quantum computer lab",
+      "cryptocurrency news website"
+    ],
+    "tags": [
+      "bitcoin",
+      "criptomoedas",
+      "preço",
+      "sanções",
+      "computação quântica"
+    ],
+    "captionKeywords": [
+      "Bitcoin",
+      "queda",
+      "preço",
+      "criptomoeda",
+      "2026"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/de-us-98-mil-a-us-41-mil-o-que-aconteceu-com-o-bitcoin-em-2026/",
+    "rationale": "Formato linha do tempo rápida, cobre evento de alto impacto, inclui números claros e mantém foco no efeito ao investidor, atendendo ao critério de conteúdo de política‑econômica.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 51,
+      "previewFile": "data/previews/sh_my1c1vs9jdea.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 10,
+      "cortes": 10
+    },
+    "youtubeId": "5EW2_3nwG5Q",
+    "previewUrl": "https://youtube.com/shorts/5EW2_3nwG5Q",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-24T08:59:44.242Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
