@@ -7230,5 +7230,245 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-25T04:31:27.205Z"
+  },
+  {
+    "id": "sh_my2lviff2l0y",
+    "status": "published",
+    "createdAt": "2026-12-25T06:24:44.043Z",
+    "theme": "Inflação",
+    "title": "Por que R$100 compra menos a cada ano?",
+    "hook": "Seu dinheiro vale menos a cada ano?",
+    "script": "Em 2016, com cem reais você comprava dez quilos de arroz. Em 2021, só sete quilos. E em 2026, apenas cinco quilos. Isso acontece porque os preços sobem, a inflação corrói o poder de compra. Quando a inflação está alta, o que antes cabia no seu bolso agora não cabe mais.",
+    "cta": "Quer entender como a inflação afeta seu dia a dia? Inscreva‑se no canal e receba explicações rápidas como essa.",
+    "destaques": [
+      {
+        "quando": "dez quilos",
+        "mostrar": "10 kg"
+      },
+      {
+        "quando": "sete quilos",
+        "mostrar": "7 kg"
+      },
+      {
+        "quando": "cinco quilos",
+        "mostrar": "5 kg"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "O que R$100 comprava em arroz",
+      "quando": "Em 2016, 2021 e 2026",
+      "itens": [
+        {
+          "rotulo": "2016",
+          "valor": 10,
+          "nota": "10 kg"
+        },
+        {
+          "rotulo": "2021",
+          "valor": 7,
+          "nota": "7 kg"
+        },
+        {
+          "rotulo": "2026",
+          "valor": 5,
+          "nota": "5 kg"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "grocery cart receipt",
+      "bread bakery counter",
+      "coins hand close up",
+      "supermarket aisle walking"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "edu:inflacao",
+    "rationale": "Tema de alta demanda (inflação) explicado de forma simples, com exemplo numérico e gráfico, cumprindo o formato educacional solicitado.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 30,
+      "previewFile": "data/previews/sh_my2lviff2l0y.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "Y-AGTdVHvb4",
+    "previewUrl": "https://youtube.com/shorts/Y-AGTdVHvb4",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-25T06:24:44.043Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my2lw9kg24uf",
+    "status": "published",
+    "createdAt": "2026-12-25T06:24:44.043Z",
+    "theme": "Investimento em energia",
+    "title": "Itaú investe R$3,2 bi na Equatorial: o que muda?",
+    "hook": "Três vírgula dois bilhões de reais",
+    "script": "O Itaú vai investir três vírgula dois bilhões de reais na Equatorial, reforçando a rede de energia. Esse aporte aumenta a capacidade de expansão e pode gerar mais empregos na região. Na prática, o consumidor pode ver menos apagões e contas de energia mais estáveis.",
+    "cta": "Fique por dentro de como grandes investimentos podem impactar sua conta de luz. Inscreva‑se no canal para receber novidades diárias.",
+    "destaques": [
+      {
+        "quando": "três vírgula dois bilhões de reais",
+        "mostrar": "R$ 3,2 bi"
+      }
+    ],
+    "visualNoticia": [
+      "Equatorial Energia"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "power line tower",
+      "electric substation night",
+      "business handshake",
+      "city skyline lights",
+      "energy grid map"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://www.moneytimes.com.br/conselho-da-equatorial-aprova-investimento-de-r32-bi-do-itau-em-subsidiaria-de-distribuicao/",
+    "rationale": "Notícia de investimento com número impactante, atende ao formato \"número que choca\" e traz relevância financeira ao público.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 19,
+      "previewFile": "data/previews/sh_my2lw9kg24uf.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Equatorial Energia Piauí em Campo Maior.jpg",
+          "autor": "seu nome ou assinatura (Almanaque Lusofonista (talk))",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=99980162"
+        }
+      ],
+      "brollClips": 4,
+      "cortes": 4
+    },
+    "youtubeId": "PPY27ivvPgc",
+    "previewUrl": "https://youtube.com/shorts/PPY27ivvPgc",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-25T06:24:44.043Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my2lwtviai7b",
+    "status": "published",
+    "createdAt": "2026-12-25T06:24:44.043Z",
+    "theme": "Pix no Natal",
+    "title": "Bancos fecham no Natal, mas o Pix funciona?",
+    "hook": "Os bancos vão fechar no Natal, mas e o Pix?",
+    "script": "Mesmo com as agências fechadas, o Pix continua funcionando 24 horas por dia, inclusive no dia 25 de dezembro. Você ainda pode pagar contas, transferir para amigos ou receber seu salário sem interrupções. Resposta: Pix funciona normalmente no Natal.",
+    "cta": "Quer saber como usar o Pix em qualquer data? Inscreva‑se no canal e receba dicas práticas todos os dias.",
+    "destaques": [],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "smartphone payment app",
+      "person using phone at home",
+      "calendar December 25",
+      "bank logo offline",
+      "notification ping"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://exame.com/invest/minhas-financas/bancos-abrem-no-dia-25-de-dezembro-veja-como-fica-o-pix-no-natal/",
+    "rationale": "Formato pergunta e resposta direta, assunto de uso cotidiano (Pix) com relevância imediata.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 22,
+      "previewFile": "data/previews/sh_my2lwtviai7b.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "fsKIkx_FRok",
+    "previewUrl": "https://youtube.com/shorts/fsKIkx_FRok",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-25T06:24:44.043Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my2lxdgwbilo",
+    "status": "published",
+    "createdAt": "2026-12-25T06:24:44.043Z",
+    "theme": "Stablecoins para empresas",
+    "title": "Stablecoins são complicadas? Não mais!",
+    "hook": "Todo mundo acha que stablecoins são complicadas",
+    "script": "Muitos pensam que usar stablecoins exige entender blockchain. Na verdade, a Trybit já converte automaticamente para stablecoins e cuida da verificação AML, permitindo que empresas paguem em massa sem complicação. A confusão vem da associação com criptomoedas voláteis. Use a plataforma e simplifique pagamentos internacionais.",
+    "cta": "Quer facilitar pagamentos internacionais sem dor de cabeça? Inscreva‑se no canal e acompanhe novidades sobre tecnologia financeira.",
+    "destaques": [],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "computer server room",
+      "digital payment interface",
+      "business meeting",
+      "currency symbols overlay",
+      "mobile payment screen"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://livecoins.com.br/trybit-unifica-conversao-para-stablecoins-verificacao-aml-kyt-e-pagamentos-em-massa-para-empresas-de-igaming/",
+    "rationale": "Desmistifica um mito comum sobre stablecoins, usando formato \"mito contra realidade\" e trazendo valor prático ao público de finanças.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_my2lxdgwbilo.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "eBxrJAa-GMU",
+    "previewUrl": "https://youtube.com/shorts/eBxrJAa-GMU",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-25T06:24:44.043Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
