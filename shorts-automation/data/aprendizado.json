@@ -1,6 +1,6 @@
 {
-  "geradoEm": "2026-12-25T04:31:27.245Z",
-  "amostra": 115,
+  "geradoEm": "2026-12-25T13:00:00.283Z",
+  "amostra": 119,
   "achados": [
     {
       "variavel": "duracao",
@@ -11,14 +11,14 @@
         "n": 23,
         "views": 24,
         "retencao": 59.3,
-        "idade": 9.888153773148149
+        "idade": 10.24131394675926
       },
       "pior": {
         "braco": "41s+",
-        "n": 34,
+        "n": 35,
         "views": 8,
-        "retencao": 59.2,
-        "idade": 25.3633771875
+        "retencao": 57.650000000000006,
+        "idade": 25.71653736111111
       },
       "razao": 3,
       "linhas": [
@@ -27,21 +27,21 @@
           "n": 23,
           "views": 24,
           "retencao": 59.3,
-          "idade": 9.888153773148149
+          "idade": 10.24131394675926
         },
         {
           "braco": "31-40s",
-          "n": 58,
+          "n": 61,
           "views": 15,
-          "retencao": 59.7,
-          "idade": 20.969555868055558
+          "retencao": 60.8,
+          "idade": 20.700027800925927
         },
         {
           "braco": "41s+",
-          "n": 34,
+          "n": 35,
           "views": 8,
-          "retencao": 59.2,
-          "idade": 25.3633771875
+          "retencao": 57.650000000000006,
+          "idade": 25.71653736111111
         }
       ]
     },
@@ -51,40 +51,40 @@
       "contexto": "31-40s",
       "melhor": {
         "braco": "pt-BR-AntonioNeural",
-        "n": 13,
-        "views": 31,
-        "retencao": 51.5,
-        "idade": 10.451469988425925
+        "n": 14,
+        "views": 33,
+        "retencao": 51.55,
+        "idade": 10.522972060185186
       },
       "pior": {
         "braco": "pt-BR-FranciscaNeural",
-        "n": 20,
+        "n": 21,
         "views": 15,
-        "retencao": 62.6,
-        "idade": 18.745504247685183
+        "retencao": 61.150000000000006,
+        "idade": 17.497301030092594
       },
-      "razao": 2.066666666666667,
+      "razao": 2.2,
       "linhas": [
         {
           "braco": "pt-BR-AntonioNeural",
-          "n": 13,
-          "views": 31,
-          "retencao": 51.5,
-          "idade": 10.451469988425925
+          "n": 14,
+          "views": 33,
+          "retencao": 51.55,
+          "idade": 10.522972060185186
         },
         {
           "braco": "pt-BR-ThalitaNeural",
-          "n": 22,
+          "n": 23,
           "views": 19,
-          "retencao": 55.349999999999994,
-          "idade": 25.26706484375
+          "retencao": 61.9,
+          "idade": 24.508596909722222
         },
         {
           "braco": "pt-BR-FranciscaNeural",
-          "n": 20,
+          "n": 21,
           "views": 15,
-          "retencao": 62.6,
-          "idade": 18.745504247685183
+          "retencao": 61.150000000000006,
+          "idade": 17.497301030092594
         }
       ]
     },
@@ -97,14 +97,14 @@
         "n": 26,
         "views": 20,
         "retencao": 52,
-        "idade": 16.68876451388889
+        "idade": 17.0419246875
       },
       "pior": {
         "braco": "sem CTA",
-        "n": 28,
+        "n": 31,
         "views": 12,
-        "retencao": 70.5,
-        "idade": 22.77449701388889
+        "retencao": 69.65,
+        "idade": 19.718462199074075
       },
       "razao": 1.6666666666666667,
       "linhas": [
@@ -113,22 +113,22 @@
           "n": 26,
           "views": 20,
           "retencao": 52,
-          "idade": 16.68876451388889
+          "idade": 17.0419246875
         },
         {
           "braco": "sem CTA",
-          "n": 28,
+          "n": 31,
           "views": 12,
-          "retencao": 70.5,
-          "idade": 22.77449701388889
+          "retencao": 69.65,
+          "idade": 19.718462199074075
         }
       ]
     }
   ],
   "descartados": [
     "formato: ainda não há 8 shorts em dois braços para comparar",
-    "voz (até 30s): vencedor é 2.2x mais velho — pode ser só tempo de exibição",
+    "voz (até 30s): vencedor é 2.1x mais velho — pode ser só tempo de exibição",
     "educativo: ainda não há 8 shorts em dois braços para comparar",
-    "numeros: ainda não há 8 shorts em dois braços para comparar"
+    "numeros (31-40s): vencedor é 1.6x mais velho — pode ser só tempo de exibição"
   ]
 }
