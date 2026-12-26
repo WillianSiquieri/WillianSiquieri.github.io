@@ -7482,5 +7482,307 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-26T04:29:12.565Z"
+  },
+  {
+    "id": "sh_my4bcfkb4oes",
+    "status": "published",
+    "createdAt": "2026-12-26T11:05:30.059Z",
+    "theme": "educativo",
+    "title": "Investir tudo em um só ativo pode te fazer perder até 50%?",
+    "hook": "Já pensou perder metade do seu dinheiro num único investimento?",
+    "script": "Imagine que você tem R$ 10 mil para aplicar. Se colocar tudo em uma única ação e ela cair 50%, você fica com R$ 5 mil. Agora, divida esses R$ 10 mil em cinco ativos diferentes. Se um deles cair 50%, só perde R$ 2 mil, mantendo R$ 8 mil. A diversificação reduz o risco de grandes perdas.",
+    "cta": "Quer aprender mais truques para proteger seu bolso? Inscreva-se e receba dicas diárias de finanças.",
+    "destaques": [
+      {
+        "quando": "R$ 10 mil",
+        "mostrar": "R$ 10 mil"
+      },
+      {
+        "quando": "cair 50%",
+        "mostrar": "▼ 50%"
+      },
+      {
+        "quando": "R$ 5 mil",
+        "mostrar": "R$ 5 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Comparação de perdas entre investimento único e diversificado",
+      "quando": "Se colocar tudo em uma única ação e ela cair 50%, você fica com R$ 5 mil",
+      "itens": [
+        {
+          "rotulo": "Único",
+          "valor": 5,
+          "nota": "R$ 5 mil"
+        },
+        {
+          "rotulo": "Diversificado",
+          "valor": 8,
+          "nota": "R$ 8 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "eggs in basket",
+      "portfolio pie documents",
+      "multiple screens trading",
+      "warehouse shelves variety"
+    ],
+    "tags": [
+      "diversificação",
+      "investimento",
+      "educação financeira",
+      "risco"
+    ],
+    "captionKeywords": [
+      "diversificação",
+      "risco",
+      "investimento",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:diversificacao",
+    "rationale": "Ensina conceito chave de finanças pessoais com exemplo numérico, alta retenção e sem tom político.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_my4bcfkb4oes.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "OGgwYv07rJk",
+    "previewUrl": "https://youtube.com/shorts/OGgwYv07rJk",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-26T11:05:30.059Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my4bd799a5z5",
+    "status": "published",
+    "createdAt": "2026-12-26T11:05:30.059Z",
+    "theme": "política",
+    "title": "Senado renovado: o que muda para o seu bolso?",
+    "hook": "A nova composição do Senado pode mexer no seu dinheiro.",
+    "script": "Com 54 novos senadores, a bancada ficou mais alinhada ao governo. Antes, decisões no STF eram mais lentas, impactando a segurança jurídica para investimentos. Agora, projetos de reforma tributária avançam mais rápido, podendo reduzir a carga de impostos sobre consumo. Fique de olho na proposta de ajuste de ICMS que deve ser votada ainda em março.",
+    "cta": "Quer saber como decisões políticas afetam seu dinheiro? Inscreva-se e acompanhe as mudanças que realmente importam.",
+    "destaques": [
+      {
+        "quando": "54 novos senadores",
+        "mostrar": "54"
+      },
+      {
+        "quando": "março",
+        "mostrar": "Março"
+      }
+    ],
+    "visualNoticia": [
+      "Supremo Tribunal Federal",
+      "Senado Federal Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "senate chamber interior",
+      "parliament members voting",
+      "tax form hand holding",
+      "city skyline with graphs"
+    ],
+    "tags": [
+      "política",
+      "STF",
+      "impostos",
+      "economia"
+    ],
+    "captionKeywords": [
+      "senado",
+      "STF",
+      "impostos",
+      "reforma tributária"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/politica/o-que-a-nova-composicao-do-senado-pode-significar-para-o-stf/",
+    "rationale": "Tema político com alta visualização, foco no impacto fiscal para o público.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 36,
+      "previewFile": "data/previews/sh_my4bd799a5z5.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "2024-11-12, Senado Federal do Brasil - 405.jpg",
+          "autor": "Senado Federal",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=180604338"
+        }
+      ],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "Wgb1etkWrYo",
+    "previewUrl": "https://youtube.com/shorts/Wgb1etkWrYo",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-26T11:05:30.059Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my4bdyvski6y",
+    "status": "published",
+    "createdAt": "2026-12-26T11:05:30.059Z",
+    "theme": "economia",
+    "title": "Recuperação judicial de gigantes: quem sente o efeito na conta?",
+    "hook": "Grandes empresas em recuperação mudam o jogo para o seu crédito.",
+    "script": "Casas Bahia, Raízen e outras entraram em recuperação judicial em 2026 por juros altos e endividamento. Quem ganha: credores que recebem acordos e investidores de títulos de dívida com descontos. Quem perde: consumidores que veem aumento nos juros de crédito e menos opções de parcelamento. O Banco Central deve rever a política de crédito nos próximos meses.",
+    "cta": "Quer entender como esses movimentos afetam seu cartão de crédito? Inscreva-se e fique por dentro das mudanças econômicas.",
+    "destaques": [
+      {
+        "quando": "2026",
+        "mostrar": "2026"
+      },
+      {
+        "quando": "juros altos",
+        "mostrar": "↑ juros"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "shopping interior empty",
+      "factory smokestack",
+      "credit card close up",
+      "bank building exterior"
+    ],
+    "tags": [
+      "recuperação judicial",
+      "crédito",
+      "economia",
+      "consumidor"
+    ],
+    "captionKeywords": [
+      "recuperação judicial",
+      "crédito",
+      "juros",
+      "consumidor"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/de-casas-bahia-a-raizen-as-gigantes-que-entraram-em-recuperacao-judicial-ou-extrajudicial-em-2026-lmrs/",
+    "rationale": "Aborda impacto direto no crédito do consumidor, usando formato quem ganha/quem perde.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_my4bdyvski6y.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Edificio Sede del Banco Central de Brasil en São Paulo.jpg",
+          "autor": "Wilfredo Rodríguez (Wilfredor)",
+          "licenca": "CC0",
+          "pagina": "https://commons.wikimedia.org/?curid=37162033"
+        }
+      ],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "Q3esJCdeL6k",
+    "previewUrl": "https://youtube.com/shorts/Q3esJCdeL6k",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-26T11:05:30.059Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my4beqwvfewd",
+    "status": "published",
+    "createdAt": "2026-12-26T11:05:30.059Z",
+    "theme": "tecnologia",
+    "title": "Hackathon cripto no Brasil: US$ 750 mil para startups",
+    "hook": "O Brasil acabou de ganhar US$ 750 mil para projetos de cripto.",
+    "script": "A Solana organizou o maior hackathon cripto da história e o Brasil liderou com quase 3 mil inscrições. Sete startups foram premiadas, recebendo um total de US$ 750 mil em investimentos. Isso pode acelerar a criação de novas carteiras digitais e serviços de pagamento, reduzindo taxas para quem usa cripto no dia a dia. Nos próximos meses, espere mais opções de serviços financeiros descentralizados no país.",
+    "cta": "Quer acompanhar como a inovação cripto pode baixar seus custos? Inscreva-se e receba as novidades em primeira mão.",
+    "destaques": [
+      {
+        "quando": "US$ 750 mil",
+        "mostrar": "US$ 750 mil"
+      },
+      {
+        "quando": "2 mil 973 projetos",
+        "mostrar": "2.973"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "programmers coding hackathon",
+      "crypto logo solana",
+      "award ceremony podium",
+      "mobile phone crypto app"
+    ],
+    "tags": [
+      "cripto",
+      "hackathon",
+      "inovação",
+      "fintech"
+    ],
+    "captionKeywords": [
+      "hackathon",
+      "cripto",
+      "Solana",
+      "startups"
+    ],
+    "sourceLink": "https://livecoins.com.br/brasil-vence-maior-hackathon-cripto-da-historia-na-solana-e-garante-us-750-mil-para-startups/",
+    "rationale": "Notícia de tecnologia com repercussão financeira, usando formato linha do tempo rápida.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_my4beqwvfewd.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "LnS8Iurw5LE",
+    "previewUrl": "https://youtube.com/shorts/LnS8Iurw5LE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-26T11:05:30.059Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
