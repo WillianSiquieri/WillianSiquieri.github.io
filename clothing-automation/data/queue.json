@@ -36625,5 +36625,135 @@
     "instagram": {
       "published": false
     }
+  },
+  {
+    "id": "cl_my4x2pdigzjx",
+    "status": "draft",
+    "createdAt": "2026-12-26T21:13:47.766Z",
+    "vendor": {
+      "number": "5511999990001",
+      "name": "Fornecedora Ana"
+    },
+    "source": {
+      "messageId": "mock_1798319627765_0",
+      "receivedAt": "2026-12-26T21:13:47.765Z",
+      "caption": "Vestido midi floral, tecido viscose, tam M. R$ 79,90"
+    },
+    "images": [
+      "data/media/cl_my4x2pdigzjx_1.svg"
+    ],
+    "basePrice": 79.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 103.9,
+    "product": {
+      "title": "Vestido Midi Floral em Viscose",
+      "description": "Vestido midi com delicada estampa floral, confeccionado em viscose leve que garante caimento fluido e conforto. Ideal para um almoço de fim de semana ou um happy hour, combina perfeitamente com sandálias ou salto alto.",
+      "category": "vestido",
+      "size": "M",
+      "color": "estampa floral multicolorida"
+    },
+    "caption": "🌸 Elegância em cada detalhe! Esse vestido midi floral em viscose traz leveza e estilo para o seu dia. Disponível no tamanho M. Quer garantir o seu? Chama no direct ou WhatsApp! 📲\nTam: M · estampa floral multicolorida\n💰 R$ 103,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#modafeminina #vestidomidi #floral #viscose #lookdodia #comprasonline #tendencia",
+    "hashtags": [
+      "modafeminina",
+      "vestidomidi",
+      "floral",
+      "viscose",
+      "lookdodia",
+      "comprasonline",
+      "tendencia"
+    ],
+    "rationale": "A descrição destaca o tipo de peça, a estampa floral, o tecido viscose e o caimento, além de sugerir combinações. A legenda curta e simpática usa emojis moderados, menciona o tamanho e inclui chamada clara para contato via direct/WhatsApp, sem mencionar preço. As hashtags foram escolhidas para alcançar público interessado em moda feminina e vendas online.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
+  },
+  {
+    "id": "cl_my4x2qmtdeux",
+    "status": "draft",
+    "createdAt": "2026-12-26T21:13:47.766Z",
+    "vendor": {
+      "number": "5511999990002",
+      "name": "Fornecedora Bruna"
+    },
+    "source": {
+      "messageId": "mock_1798319627765_1",
+      "receivedAt": "2026-12-26T21:12:47.765Z",
+      "caption": "Blusa cropped canelada branca, tam P/M. 49,90"
+    },
+    "images": [
+      "data/media/cl_my4x2qmtdeux_1.svg"
+    ],
+    "basePrice": 49.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 64.9,
+    "product": {
+      "title": "Blusa Cropped Canelada Branca",
+      "description": "Blusa cropped em tecido canelado, cor branca, modelagem curta que valoriza a silhueta. Caimento leve e estruturado, ideal para looks casuais ou para compor um visual mais elegante com acessórios. Disponível nos tamanhos P e M. Preço: R$ 49,90.",
+      "category": "Blusa",
+      "size": "P, M",
+      "color": "Branca"
+    },
+    "caption": "✨ Blusa cropped canelada branca, perfeita para arrasar em qualquer ocasião! 🌿 Disponível nos tamanhos P e M. 👉 Envie um direct ou WhatsApp para garantir a sua.\nTam: P, M · Branca\n💰 R$ 64,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#modafeminina #blusacropped #lookcasual #tendencia2024 #estilosa #comprasonline #bazarwilli",
+    "hashtags": [
+      "modafeminina",
+      "blusacropped",
+      "lookcasual",
+      "tendencia2024",
+      "estilosa",
+      "comprasonline",
+      "bazarwilli"
+    ],
+    "rationale": "A descrição destaca o tipo de peça, cor, tecido canelado e caimento, oferecendo informação clara e atraente. O título resume o produto para facilitar a busca. O caption tem 3 linhas, usa emojis moderados, menciona os tamanhos e finaliza com chamada ao direct/WhatsApp, sem citar preço. As hashtags foram escolhidas para alcançar público interessado em moda feminina, blusas cropped e compras online, mantendo entre 4 e 8 termos conforme solicitado.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
+  },
+  {
+    "id": "cl_my4x2rifgl56",
+    "status": "draft",
+    "createdAt": "2026-12-26T21:13:47.766Z",
+    "vendor": {
+      "number": "5511999990001",
+      "name": "Fornecedora Ana"
+    },
+    "source": {
+      "messageId": "mock_1798319627765_2",
+      "receivedAt": "2026-12-26T21:11:47.765Z",
+      "caption": "Calça jeans wide leg, cintura alta, tam 40. R$ 119,90"
+    },
+    "images": [
+      "data/media/cl_my4x2rifgl56_1.svg"
+    ],
+    "basePrice": 119.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 155.9,
+    "product": {
+      "title": "Calça Jeans Wide Leg Cintura Alta",
+      "description": "Calça jeans em denim de lavagem tradicional, modelagem wide leg que garante movimento e conforto, cintura alta que valoriza a silhueta. Acabamento com costura reforçada e detalhes sutis. Disponível no tamanho 40.",
+      "category": "Calça Jeans",
+      "size": "40",
+      "color": "Azul"
+    },
+    "caption": "✨ Arrase com a tendência wide leg! Calça jeans cintura alta, modelagem fluida e super confortável. Tamanho 40. 📩 Chama no direct ou WhatsApp e garanta a sua!\nTam: 40 · Azul\n💰 R$ 155,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#calçajeans #wideleg #modafeminina #tendência #lookdodia #bazarwilli #comprasonline #estilosa",
+    "hashtags": [
+      "calçajeans",
+      "wideleg",
+      "modafeminina",
+      "tendência",
+      "lookdodia",
+      "bazarwilli",
+      "comprasonline",
+      "estilosa"
+    ],
+    "rationale": "O título destaca modelo e detalhe chave (cintura alta). A descrição detalha tecido, caimento e acabamento, usando informações inferidas (denim, lavagem tradicional). A cor foi inferida como azul, padrão para jeans. A legenda tem 3 linhas, emojis moderados, chamada clara ao direct/WhatsApp e sem preço, conforme orientação. As hashtags foram escolhidas para alcançar público de moda feminina, tendências e a loja específica, totalizando 8 palavras sem o símbolo '#'.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
   }
 ]
