@@ -7796,5 +7796,287 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-27T04:08:59.876Z"
+  },
+  {
+    "id": "sh_my5ma29c7ada",
+    "status": "published",
+    "createdAt": "2026-12-27T08:59:21.456Z",
+    "theme": "educativo",
+    "title": "Quanto rende R$ 1.000 em 10 anos? Veja o efeito dos juros compostos",
+    "hook": "Já imaginou transformar mil reais em quase três mil em dez anos?",
+    "script": "Imagine que você aplica R$ 1 mil a uma taxa de dez por cento ao ano, sem mexer no valor. No primeiro ano rende R$ 100, totalizando R$ 1.100. No segundo ano, os dez por cento incidem sobre R$ 1.100, gerando R$ 110. Esse ciclo se repete, e em dez anos seu dinheiro chega a quase R$ 2.594. O segredo? O juros incide sobre o saldo já acumulado, fazendo o rendimento acelerar a cada período.",
+    "cta": "Quer entender mais truques que fazem seu dinheiro crescer? Inscreva‑se no canal e acompanhe explicações simples como esta todos os dias.",
+    "destaques": [
+      {
+        "quando": "dez por cento ao ano",
+        "mostrar": "10%"
+      },
+      {
+        "quando": "R$ 2.594",
+        "mostrar": "R$ 2,6 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Crescimento do investimento a 10% ao ano",
+      "quando": "em dez anos seu dinheiro chega a quase R$ 2.594",
+      "itens": [
+        {
+          "rotulo": "Ano 1",
+          "valor": 1100,
+          "nota": "R$ 1,1 mil"
+        },
+        {
+          "rotulo": "Ano 5",
+          "valor": 1611,
+          "nota": "R$ 1,6 mil"
+        },
+        {
+          "rotulo": "Ano 10",
+          "valor": 2594,
+          "nota": "R$ 2,6 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "coins stacking growth",
+      "calculator desk finance",
+      "hourglass time passing",
+      "plant growing timelapse"
+    ],
+    "tags": [
+      "juros compostos",
+      "educação financeira",
+      "como investir",
+      "dinheiro"
+    ],
+    "captionKeywords": [
+      "juros compostos",
+      "investimento",
+      "rendimentos",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:juros-compostos",
+    "rationale": "Explicação clara e numérica do conceito de juros compostos, tema de alto interesse e totalmente alinhado ao nicho de finanças.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 42,
+      "previewFile": "data/previews/sh_my5ma29c7ada.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "7Reva4fcXcc",
+    "previewUrl": "https://youtube.com/shorts/7Reva4fcXcc",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-27T08:59:21.456Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my5mb29ddgx2",
+    "status": "published",
+    "createdAt": "2026-12-27T08:59:21.456Z",
+    "theme": "política",
+    "title": "STF define prazo para Mendonça: entenda o impacto no mercado",
+    "hook": "O Supremo deu 15 dias para o ministro se manifestar.",
+    "script": "O presidente do Supremo Tribunal Federal, ministro Fachin, estabeleceu um prazo de quinze dias para o ministro Mendonça responder ao pedido da Procuradoria‑Geral da República sobre sua participação no caso Master. Esse limite cria urgência nas decisões judiciais, o que pode gerar volatilidade nos ativos ligados a processos de grandes empresas. Na prática, investidores ficam de olho nas próximas movimentações, pois um desfecho rápido pode mudar expectativas de risco e afetar preços de ações e títulos ligados ao setor envolvido.",
+    "cta": "Fique por dentro de como decisões judiciais mexem no seu bolso; inscreva‑se no canal para receber as análises de economia política todos os dias.",
+    "destaques": [
+      {
+        "quando": "quinze dias",
+        "mostrar": "15 dias"
+      }
+    ],
+    "visualNoticia": [
+      "Supremo Tribunal Federal"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "courtroom interior",
+      "gavel hitting wood",
+      "stock market screen fluctuation",
+      "person watching news on phone"
+    ],
+    "tags": [
+      "política",
+      "STF",
+      "jurídico",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "STF",
+      "Mendonça",
+      "caso Master",
+      "impacto mercado"
+    ],
+    "sourceLink": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+    "rationale": "Notícia política com forte repercussão no mercado, atendendo ao critério de alto engajamento e foco em impactos financeiros.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 47,
+      "previewFile": "data/previews/sh_my5mb29ddgx2.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 10,
+      "cortes": 10
+    },
+    "youtubeId": "VXMPa31GdYU",
+    "previewUrl": "https://youtube.com/shorts/VXMPa31GdYU",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-27T08:59:21.456Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my5mc3ra7prx",
+    "status": "published",
+    "createdAt": "2026-12-27T08:59:21.456Z",
+    "theme": "economia",
+    "title": "Fundos imobiliários: por que 114 bilhões giraram e ainda caíram?",
+    "hook": "Os fundos imobiliários movimentaram R$ 114 bilhões em 2026.",
+    "script": "Em 2026, os fundos imobiliários registraram um volume de negociação de R$ 114 bilhões, mas ainda assim apresentaram queda no preço médio das cotas. O grande fluxo indica interesse dos investidores, porém a pressão de juros altos e a desaceleração do mercado de imóveis reduziram a atratividade. Para quem tem cotas, isso significa que o valor de revenda pode estar menor, mas também abre oportunidade para quem pretende comprar com desconto, esperando a recuperação em 2027.",
+    "cta": "Quer saber como aproveitar essas oscilações nos fundos? Inscreva‑se no canal e acompanhe dicas de investimento imobiliário.",
+    "destaques": [
+      {
+        "quando": "R$ 114 bilhões",
+        "mostrar": "R$ 114 bi"
+      },
+      {
+        "quando": "queda no preço médio",
+        "mostrar": "▼ preço médio"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "real estate building exterior",
+      "financial chart down trend",
+      "person looking at tablet with portfolio",
+      "city skyline sunrise"
+    ],
+    "tags": [
+      "fundos imobiliários",
+      "mercado imobiliário",
+      "investimento",
+      "economia"
+    ],
+    "captionKeywords": [
+      "fundos imobiliários",
+      "investimento",
+      "cotas",
+      "juros"
+    ],
+    "sourceLink": "https://exame.com/invest/mercados/fundos-imobiliarios-giram-r-114-bilhoes-mas-caem-em-2026-o-que-pode-mudar-em-2027/",
+    "rationale": "Tema econômico de grande relevância para investidores, com números claros e impacto direto no bolso dos espectadores.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 39,
+      "previewFile": "data/previews/sh_my5mc3ra7prx.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "ykUIme9j7o4",
+    "previewUrl": "https://youtube.com/shorts/ykUIme9j7o4",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-27T08:59:21.456Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my5mcyi01ihu",
+    "status": "published",
+    "createdAt": "2026-12-27T08:59:21.456Z",
+    "theme": "cripto",
+    "title": "Novas regras de imposto para cripto em 2027: o que muda?",
+    "hook": "A Receita vai exigir retenção de 24 horas nas criptomoedas.",
+    "script": "A partir de 2027, a Receita Federal passa a exigir que as exchanges retenham 24 horas de imposto sobre cada operação de cripto. Além disso, haverá fiscalização mais rigorosa e necessidade de declarar todas as transações mensais. Para o investidor, isso significa que a carga tributária pode subir, reduzindo o lucro líquido das operações. É importante manter registros detalhados e planejar a estratégia para minimizar o impacto no seu rendimento.",
+    "cta": "Quer acompanhar as mudanças regulatórias que afetam seus ativos digitais? Inscreva‑se no canal e fique atualizado sobre cripto e finanças.",
+    "destaques": [
+      {
+        "quando": "retenção de 24 horas",
+        "mostrar": "24h retenção"
+      },
+      {
+        "quando": "2027",
+        "mostrar": "2027"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "cryptocurrency coins on table",
+      "tax form close up",
+      "person typing on laptop with crypto chart",
+      "government building facade"
+    ],
+    "tags": [
+      "cripto",
+      "impostos",
+      "regulação",
+      "finanças"
+    ],
+    "captionKeywords": [
+      "cripto",
+      "imposto",
+      "regulamentação",
+      "receita federal"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/criptomoedas-em-2027-o-que-muda-nos-impostos-e-nas-regras-para-investidores/",
+    "rationale": "Notícia de cripto com relevância fiscal, trazendo informação prática para investidores e alinhada ao nicho de finanças.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 34,
+      "previewFile": "data/previews/sh_my5mcyi01ihu.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "102DjVr-ekE",
+    "previewUrl": "https://youtube.com/shorts/102DjVr-ekE",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-27T08:59:21.456Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
