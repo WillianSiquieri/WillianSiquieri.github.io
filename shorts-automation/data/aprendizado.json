@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-27T12:37:12.587Z",
+  "geradoEm": "2026-12-27T21:51:55.287Z",
   "amostra": 127,
   "achados": [
     {
@@ -10,15 +10,15 @@
         "braco": "até 30s",
         "n": 25,
         "views": 24,
-        "retencao": 57,
-        "idade": 12.225484131944444
+        "retencao": 58.6,
+        "idade": 12.610700555555555
       },
       "pior": {
         "braco": "41s+",
         "n": 38,
         "views": 8,
         "retencao": 59.2,
-        "idade": 22.816103425925924
+        "idade": 23.201319849537036
       },
       "razao": 3,
       "linhas": [
@@ -26,22 +26,58 @@
           "braco": "até 30s",
           "n": 25,
           "views": 24,
-          "retencao": 57,
-          "idade": 12.225484131944444
+          "retencao": 58.6,
+          "idade": 12.610700555555555
         },
         {
           "braco": "31-40s",
           "n": 64,
           "views": 15.5,
           "retencao": 57.7,
-          "idade": 20.592051793981483
+          "idade": 20.97726821759259
         },
         {
           "braco": "41s+",
           "n": 38,
           "views": 8,
           "retencao": 59.2,
-          "idade": 22.816103425925924
+          "idade": 23.201319849537036
+        }
+      ]
+    },
+    {
+      "variavel": "educativo",
+      "rotulo": "conteúdo educativo",
+      "contexto": "31-40s",
+      "melhor": {
+        "braco": "notícia",
+        "n": 19,
+        "views": 19,
+        "retencao": 57.4,
+        "idade": 10.552465011574075
+      },
+      "pior": {
+        "braco": "educativo",
+        "n": 8,
+        "views": 8,
+        "retencao": 84.05000000000001,
+        "idade": 8.132269739583332
+      },
+      "razao": 2.375,
+      "linhas": [
+        {
+          "braco": "notícia",
+          "n": 19,
+          "views": 19,
+          "retencao": 57.4,
+          "idade": 10.552465011574075
+        },
+        {
+          "braco": "educativo",
+          "n": 8,
+          "views": 8,
+          "retencao": 84.05000000000001,
+          "idade": 8.132269739583332
         }
       ]
     },
@@ -54,14 +90,14 @@
         "n": 14,
         "views": 33,
         "retencao": 51.55,
-        "idade": 12.507142256944444
+        "idade": 12.892358668981482
       },
       "pior": {
         "braco": "pt-BR-FranciscaNeural",
         "n": 22,
         "views": 15.5,
         "retencao": 59.7,
-        "idade": 19.02609489583333
+        "idade": 19.41131130787037
       },
       "razao": 2.129032258064516,
       "linhas": [
@@ -70,21 +106,21 @@
           "n": 14,
           "views": 33,
           "retencao": 51.55,
-          "idade": 12.507142256944444
+          "idade": 12.892358668981482
         },
         {
           "braco": "pt-BR-ThalitaNeural",
           "n": 25,
           "views": 19,
           "retencao": 57.4,
-          "idade": 26.49276710648148
+          "idade": 26.87798351851852
         },
         {
           "braco": "pt-BR-FranciscaNeural",
           "n": 22,
           "views": 15.5,
           "retencao": 59.7,
-          "idade": 19.02609489583333
+          "idade": 19.41131130787037
         }
       ]
     },
@@ -97,14 +133,14 @@
         "n": 27,
         "views": 20,
         "retencao": 51.5,
-        "idade": 18.57071855324074
+        "idade": 18.95593497685185
       },
       "pior": {
         "braco": "sem CTA",
         "n": 33,
         "views": 13,
         "retencao": 69.65,
-        "idade": 19.48147121527778
+        "idade": 19.866687638888887
       },
       "razao": 1.5384615384615385,
       "linhas": [
@@ -113,14 +149,14 @@
           "n": 27,
           "views": 20,
           "retencao": 51.5,
-          "idade": 18.57071855324074
+          "idade": 18.95593497685185
         },
         {
           "braco": "sem CTA",
           "n": 33,
           "views": 13,
           "retencao": 69.65,
-          "idade": 19.48147121527778
+          "idade": 19.866687638888887
         }
       ]
     }
@@ -128,7 +164,6 @@
   "descartados": [
     "formato: ainda não há 8 shorts em dois braços para comparar",
     "voz (até 30s): vencedor é 1.6x mais velho — pode ser só tempo de exibição",
-    "educativo (31-40s): vencedor é 1.3x mais velho — pode ser só tempo de exibição",
     "numeros (31-40s): vencedor é 1.4x mais velho — pode ser só tempo de exibição"
   ]
 }
