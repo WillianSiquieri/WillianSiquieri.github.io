@@ -8090,5 +8090,313 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-28T04:38:28.691Z"
+  },
+  {
+    "id": "sh_my6xax1ybmsb",
+    "status": "published",
+    "createdAt": "2026-12-28T06:55:43.318Z",
+    "theme": "educativo",
+    "title": "Por que um investimento que rende 15% ao ano costuma ser muito arriscado?",
+    "hook": "Quer saber por que altos retornos vêm acompanhados de risco?",
+    "script": "Imagine que você aplica R$ 10 mil em um fundo que promete 15% ao ano. Em cinco anos, seu dinheiro vira quase R$ 20 mil. Mas para alcançar esse retorno, o fundo investe em startups que podem falir. Se a taxa de falência for 30%, há grande chance de você perder parte do capital. Já um CDB que paga 6% ao ano tem risco bem menor, mas seu ganho em cinco anos seria só R$ 13,4 mil. Ou seja, quanto maior o retorno esperado, maior a chance de perder parte ou tudo o que você investiu.",
+    "cta": "Quer entender mais como equilibrar risco e retorno nos seus investimentos? Se inscreva no canal e receba dicas práticas todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 10 mil",
+        "mostrar": "R$ 10 mil"
+      },
+      {
+        "quando": "15% ao ano",
+        "mostrar": "15 %"
+      },
+      {
+        "quando": "30%",
+        "mostrar": "30 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Retorno esperado ao ano vs risco",
+      "quando": "Imagine que você aplica R$ 10 mil em um fundo que promete 15% ao ano",
+      "itens": [
+        {
+          "rotulo": "Baixo risco",
+          "valor": 6,
+          "nota": "6%"
+        },
+        {
+          "rotulo": "Risco médio",
+          "valor": 12,
+          "nota": "12%"
+        },
+        {
+          "rotulo": "Alto risco",
+          "valor": 15,
+          "nota": "15%"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "tightrope walker balance",
+      "poker chips table",
+      "mountain climber rope",
+      "stock chart volatile"
+    ],
+    "tags": [
+      "investimento",
+      "risco",
+      "retorno",
+      "finanças pessoais",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "risco",
+      "retorno",
+      "investimento",
+      "cdb",
+      "startups"
+    ],
+    "sourceLink": "edu:risco-retorno",
+    "rationale": "Explica conceito de risco‑retorno com exemplo numérico simples, atende ao pedido de conteúdo educativo e não‑político, usando linguagem clara.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 42,
+      "previewFile": "data/previews/sh_my6xax1ybmsb.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "-g2duMi_e3c",
+    "previewUrl": "https://youtube.com/shorts/-g2duMi_e3c",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-28T06:55:43.318Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my6xbp4y71wx",
+    "status": "published",
+    "createdAt": "2026-12-28T06:55:43.318Z",
+    "theme": "notícia",
+    "title": "Lula 4: crescimento de 0,4% e inflação alta — o que isso muda no seu bolso?",
+    "hook": "A nova fase do governo pode deixar seu salário ainda mais apertado.",
+    "script": "O governo começou o mandato com projeção de crescimento entre 0,3% e 0,5% no ano. A inflação está em 5,2% ao ano, acima da meta. Isso significa que, mesmo que a economia cresça pouco, os preços sobem mais rápido, diminuindo o poder de compra. A dívida pública já ultrapassa R$ 1,5 trilhão, o que pode elevar os juros da dívida e encarecer empréstimos. Em resumo, menos crescimento, mais inflação e juros altos pesam diretamente na sua conta bancária.",
+    "cta": "Quer saber como proteger seu dinheiro quando a economia anda lenta? Inscreva‑se no canal e acompanhe as análises que ajudam seu bolso.",
+    "destaques": [
+      {
+        "quando": "0,3% e 0,5%",
+        "mostrar": "0,3 %‑0,5 %"
+      },
+      {
+        "quando": "5,2% ao ano",
+        "mostrar": "5,2 %"
+      },
+      {
+        "quando": "R$ 1,5 trilhão",
+        "mostrar": "R$ 1,5 tri"
+      }
+    ],
+    "visualNoticia": [
+      "Lula"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "government building Brasilia exterior",
+      "inflation graph rising line",
+      "person checking bank statement on phone",
+      "stack of bills with price tags"
+    ],
+    "tags": [
+      "Lula",
+      "inflação",
+      "juros",
+      "economia",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "crescimento econômico",
+      "inflação",
+      "dívida pública",
+      "juros"
+    ],
+    "sourceLink": "https://www.seudinheiro.com/2026/economia/lula-4-comeca-com-risco-de-estagnacao-inflacao-alta-e-divida-crescente-veja-os-5-desafios-do-governo-para-2027-rmjk/",
+    "rationale": "Notícia política‑econômica com impacto direto nos preços e nos juros, tema que gera alta visualização e segue a linha de finanças pessoais.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 42,
+      "previewFile": "data/previews/sh_my6xbp4y71wx.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "fKLUZ-xL-Sc",
+    "previewUrl": "https://youtube.com/shorts/fKLUZ-xL-Sc",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-28T06:55:43.318Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my6xch1tdbd9",
+    "status": "published",
+    "createdAt": "2026-12-28T06:55:43.318Z",
+    "theme": "notícia",
+    "title": "Semana de dados de 2026: desemprego em queda, contas públicas melhoram – quem sai ganhando?",
+    "hook": "Os números da última semana do ano podem mudar sua carteira.",
+    "script": "Na última semana de 2026, a taxa de desemprego caiu para 6,8%, a menor marca desde 2020. As contas públicas registraram superavit de R$ 12 bilhões, indicando menos pressão fiscal. Essa combinação costuma reduzir a taxa básica de juros, que pode cair de 13,75% para 12,5% nos próximos meses. Quem ganha com isso? Quem tem empréstimo ou financiamento sente a diferença nas parcelas menores. Já quem tem aplicação em renda fixa com taxa fixa pode ver seu rendimento ficar atrás da inflação.",
+    "cta": "Quer ficar por dentro de como esses indicadores afetam seus investimentos? Inscreva‑se no canal e receba a análise completa sempre que houver novidade.",
+    "destaques": [
+      {
+        "quando": "6,8%",
+        "mostrar": "6,8 %"
+      },
+      {
+        "quando": "R$ 12 bilhões",
+        "mostrar": "R$ 12 bi"
+      },
+      {
+        "quando": "13,75% para 12,5%",
+        "mostrar": "13,75 % → 12,5 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "chart showing unemployment decline",
+      "government budget documents on desk",
+      "person holding credit card with lower interest sign",
+      "bank interest rate board"
+    ],
+    "tags": [
+      "dados econômicos",
+      "desemprego",
+      "juros",
+      "Brasil",
+      "2026"
+    ],
+    "captionKeywords": [
+      "desemprego",
+      "contas públicas",
+      "juros",
+      "rendimento"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+    "rationale": "Formato 'quem ganha e quem perde' com dados macro que afetam juros e crédito, gerando relevância para o público de finanças.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 37,
+      "previewFile": "data/previews/sh_my6xch1tdbd9.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "BgZQ68AE6wg",
+    "previewUrl": "https://youtube.com/shorts/BgZQ68AE6wg",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-28T06:55:43.318Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my6xdch14je6",
+    "status": "published",
+    "createdAt": "2026-12-28T06:55:43.318Z",
+    "theme": "notícia",
+    "title": "Bitcoin despenca 17,8% em dezembro: o que isso significa para quem investe?",
+    "hook": "O pior dezembro de Bitcoin em três anos chegou.",
+    "script": "Em dezembro, o Bitcoin caiu 17,8%, passando de US$ 43 mil para cerca de US$ 35 mil. O volume de vendas atingiu US$ 137,9 bilhões, o maior de um mês. Essa queda reflete medo de regulações mais rígidas e volatilidade pós‑férias. Para quem tem a criptomoeda na carteira, o valor total pode ter diminuído em dezenas de milhares de reais. Já quem pretende comprar agora encontra preço mais baixo, mas ainda corre risco de nova desvalorização.",
+    "cta": "Quer entender como proteger seu portfólio de criptomoedas em momentos de alta volatilidade? Inscreva‑se no canal e acompanhe nossas análises diárias.",
+    "destaques": [
+      {
+        "quando": "17,8%",
+        "mostrar": "▼ 17,8 %"
+      },
+      {
+        "quando": "US$ 43 mil",
+        "mostrar": "US$ 43 mil"
+      },
+      {
+        "quando": "US$ 137,9 bilhões",
+        "mostrar": "US$ 137,9 bi"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin logo on screen",
+      "chart showing sharp decline",
+      "person looking worried at laptop",
+      "hand holding smartphone with crypto app"
+    ],
+    "tags": [
+      "bitcoin",
+      "criptomoedas",
+      "queda",
+      "mercado",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "bitcoin",
+      "queda",
+      "crédito",
+      "crypto",
+      "volatilidade"
+    ],
+    "sourceLink": "https://livecoins.com.br/bitcoin-tem-pior-dezembro-em-tres-anos-com-queda-de-178-e-pico-de-vendas-de-us-1379-bilhoes/",
+    "rationale": "Notícia de cripto com grande impacto financeiro, formato de linha do tempo rápida, atende ao limite de 30 segundos e traz números relevantes.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 41,
+      "previewFile": "data/previews/sh_my6xdch14je6.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "KwDR-gSpN2Y",
+    "previewUrl": "https://youtube.com/shorts/KwDR-gSpN2Y",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-28T06:55:43.318Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
