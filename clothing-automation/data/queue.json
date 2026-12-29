@@ -37808,5 +37808,137 @@
     "instagram": {
       "published": false
     }
+  },
+  {
+    "id": "cl_my98blwjlatd",
+    "status": "draft",
+    "createdAt": "2026-12-29T21:39:43.651Z",
+    "vendor": {
+      "number": "5511999990001",
+      "name": "Fornecedora Ana"
+    },
+    "source": {
+      "messageId": "mock_1798580383650_0",
+      "receivedAt": "2026-12-29T21:39:43.650Z",
+      "caption": "Vestido midi floral, tecido viscose, tam M. R$ 79,90"
+    },
+    "images": [
+      "data/media/cl_my98blwjlatd_1.svg"
+    ],
+    "basePrice": 79.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 103.9,
+    "product": {
+      "title": "Vestido Midi Floral em Viscose",
+      "description": "Vestido midi com estampa floral vibrante, confeccionado em tecido viscose leve que garante um caimento fluido e confortável. Ideal para compor looks elegantes e descontraídos na primavera/verão, disponível no tamanho M.",
+      "category": "Vestido",
+      "size": "M",
+      "color": "Estampa floral multicolorida"
+    },
+    "caption": "✨ Novo Vestido Midi Floral! Confeccionado em viscose, tem caimento leve e estampa que encanta. Tamanho M, pronto para arrasar no seu próximo evento. 📩 Chama no direct ou WhatsApp e garanta o seu!\nTam: M · Estampa floral multicolorida\n💰 R$ 103,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#vestido #modafeminina #floral #viscose #lookdodia #tendência #comprasonline #estilosa",
+    "hashtags": [
+      "vestido",
+      "modafeminina",
+      "floral",
+      "viscose",
+      "lookdodia",
+      "tendência",
+      "comprasonline",
+      "estilosa"
+    ],
+    "rationale": "A descrição destaca tipo, estampa, tecido e caimento, oferecendo detalhes que ajudam a cliente a imaginar a peça. O título resume as principais características. A legenda tem 3 linhas, usa emojis moderados, inclui chamada para direct/WhatsApp e não menciona preço, conforme solicitado. As hashtags foram escolhidas para alcançar público interessado em vestidos, moda feminina, estampas florais e compras online, mantendo entre 4 e 8 termos.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
+  },
+  {
+    "id": "cl_my98bmu19qks",
+    "status": "draft",
+    "createdAt": "2026-12-29T21:39:43.651Z",
+    "vendor": {
+      "number": "5511999990002",
+      "name": "Fornecedora Bruna"
+    },
+    "source": {
+      "messageId": "mock_1798580383650_1",
+      "receivedAt": "2026-12-29T21:38:43.650Z",
+      "caption": "Blusa cropped canelada branca, tam P/M. 49,90"
+    },
+    "images": [
+      "data/media/cl_my98bmu19qks_1.svg"
+    ],
+    "basePrice": 49.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 64.9,
+    "product": {
+      "title": "Blusa Cropped Canelada Branca",
+      "description": "Blusa cropped em tecido canelado, cor branca, caimento leve e estruturado que valoriza a silhueta. Disponível nos tamanhos P e M. Preço final: R$ 49,90. Perfeita para compor looks frescos e modernos no dia a dia.",
+      "category": "Blusa",
+      "size": "P/M",
+      "color": "Branca"
+    },
+    "caption": "Arrase no visual com essa blusa cropped canelada branca! 🌟\nCaimento leve e acabamento impecável, ideal para looks de verão.\nChama no direct ou WhatsApp e garanta a sua! 📲\nTam: P/M · Branca\n💰 R$ 64,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#modafeminina #blusacropped #estilocasuall #lookdodia #tendencia2024 #bazzardawilli #revenda #outfit",
+    "hashtags": [
+      "modafeminina",
+      "blusacropped",
+      "estilocasuall",
+      "lookdodia",
+      "tendencia2024",
+      "bazzardawilli",
+      "revenda",
+      "outfit"
+    ],
+    "rationale": "A descrição destaca tipo, cor, tecido e caimento, além do tamanho e preço (fora da legenda). A legenda tem 3 linhas, tom simpático, emojis moderados e chamada clara ao direct/WhatsApp. As hashtags foram escolhidas para alcançar público interessado em moda feminina, peças cropped e a loja específica, respeitando o limite de 4 a 8 palavras.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
+  },
+  {
+    "id": "cl_my98bnv9ieav",
+    "status": "draft",
+    "createdAt": "2026-12-29T21:39:43.651Z",
+    "vendor": {
+      "number": "5511999990001",
+      "name": "Fornecedora Ana"
+    },
+    "source": {
+      "messageId": "mock_1798580383650_2",
+      "receivedAt": "2026-12-29T21:37:43.650Z",
+      "caption": "Calça jeans wide leg, cintura alta, tam 40. R$ 119,90"
+    },
+    "images": [
+      "data/media/cl_my98bnv9ieav_1.svg"
+    ],
+    "basePrice": 119.9,
+    "spreadPercent": 30,
+    "rounding": "psychological",
+    "price": 155.9,
+    "product": {
+      "title": "Calça Jeans Wide Leg Cintura Alta",
+      "description": "Calça jeans em denim de lavagem azul escura, modelo wide leg que oferece um caimento fluido e elegante. Possui cintura alta que alonga a silhueta, fechamento com zíper e botão, bolsos frontais e traseiros. Tamanho 40. Valor: R$ 119,90.",
+      "category": "Calça Jeans",
+      "size": "40",
+      "color": "Azul escuro"
+    },
+    "caption": "✨ Calça jeans wide leg com cintura alta, perfeita para deixar o look leve e moderno. Tamanho 40, modelagem que alonga e valoriza. 🌿 Entre em contato pelo direct ou WhatsApp e garanta a sua!\nTam: 40 · Azul escuro\n💰 R$ 155,90\nChama no direct 💬 ou WhatsApp para comprar\n\n#modafeminina #jeans #wideleg #altacintura #lookdodia #bazarwilli #revenda #tendência",
+    "hashtags": [
+      "modafeminina",
+      "jeans",
+      "wideleg",
+      "altacintura",
+      "lookdodia",
+      "bazarwilli",
+      "revenda",
+      "tendência"
+    ],
+    "rationale": "A descrição detalha tipo, cor, tecido e caimento, atendendo ao pedido de ser atraente e honesta. O preço foi incluído apenas na descrição, não na legenda, conforme instruções. A legenda curta tem 2‑4 linhas, emojis moderados e chamada clara para direct/WhatsApp. As hashtags foram escolhidas entre 4‑8, focando em moda feminina, jeans, estilo wide leg e a marca da loja.",
+    "aiProvider": "groq",
+    "instagram": {
+      "published": false
+    }
   }
 ]
