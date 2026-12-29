@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-28T15:30:05.818Z",
+  "geradoEm": "2026-12-29T01:27:32.406Z",
   "amostra": 131,
   "achados": [
     {
@@ -11,14 +11,14 @@
         "n": 28,
         "views": 27.5,
         "retencao": 57.8,
-        "idade": 11.870109652777778
+        "idade": 12.285000717592592
       },
       "pior": {
         "braco": "41s+",
         "n": 38,
         "views": 8,
         "retencao": 59.2,
-        "idade": 23.93616395833333
+        "idade": 24.35105502314815
       },
       "razao": 3.4375,
       "linhas": [
@@ -27,21 +27,21 @@
           "n": 28,
           "views": 27.5,
           "retencao": 57.8,
-          "idade": 11.870109652777778
+          "idade": 12.285000717592592
         },
         {
           "braco": "31-40s",
           "n": 65,
           "views": 15,
-          "retencao": 57.6,
-          "idade": 20.60153173611111
+          "retencao": 58.7,
+          "idade": 21.016422800925927
         },
         {
           "braco": "41s+",
           "n": 38,
           "views": 8,
           "retencao": 59.2,
-          "idade": 23.93616395833333
+          "idade": 24.35105502314815
         }
       ]
     },
@@ -54,14 +54,14 @@
         "n": 20,
         "views": 17.5,
         "retencao": 57.4,
-        "idade": 10.78999380787037
+        "idade": 11.204884872685184
       },
       "pior": {
         "braco": "educativo",
         "n": 8,
         "views": 8,
         "retencao": 84.05000000000001,
-        "idade": 8.867113836805554
+        "idade": 9.28200490162037
       },
       "razao": 2.1875,
       "linhas": [
@@ -70,14 +70,14 @@
           "n": 20,
           "views": 17.5,
           "retencao": 57.4,
-          "idade": 10.78999380787037
+          "idade": 11.204884872685184
         },
         {
           "braco": "educativo",
           "n": 8,
           "views": 8,
           "retencao": 84.05000000000001,
-          "idade": 8.867113836805554
+          "idade": 9.28200490162037
         }
       ]
     },
@@ -90,14 +90,14 @@
         "n": 14,
         "views": 33,
         "retencao": 51.55,
-        "idade": 13.627202777777779
+        "idade": 14.042093842592593
       },
       "pior": {
         "braco": "pt-BR-FranciscaNeural",
         "n": 22,
         "views": 15.5,
         "retencao": 59.7,
-        "idade": 20.146155416666666
+        "idade": 20.561046481481483
       },
       "razao": 2.129032258064516,
       "linhas": [
@@ -106,21 +106,21 @@
           "n": 14,
           "views": 33,
           "retencao": 51.55,
-          "idade": 13.627202777777779
+          "idade": 14.042093842592593
         },
         {
           "braco": "pt-BR-ThalitaNeural",
           "n": 26,
           "views": 17,
-          "retencao": 51.9,
-          "idade": 26.92235777199074
+          "retencao": 60.849999999999994,
+          "idade": 27.337248836805557
         },
         {
           "braco": "pt-BR-FranciscaNeural",
           "n": 22,
           "views": 15.5,
           "retencao": 59.7,
-          "idade": 20.146155416666666
+          "idade": 20.561046481481483
         }
       ]
     }
@@ -128,7 +128,7 @@
   "descartados": [
     "formato: ainda não há 8 shorts em dois braços para comparar",
     "cta (31-40s): efeito fraco (1.46x)",
-    "voz (até 30s): vencedor é 1.8x mais velho — pode ser só tempo de exibição",
+    "voz (até 30s): vencedor é 1.7x mais velho — pode ser só tempo de exibição",
     "numeros (31-40s): vencedor é 1.4x mais velho — pode ser só tempo de exibição"
   ]
 }
