@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-29T14:29:30.853Z",
+  "geradoEm": "2026-12-29T23:01:54.759Z",
   "amostra": 135,
   "achados": [
     {
@@ -11,14 +11,14 @@
         "n": 8,
         "views": 28,
         "retencao": 57.55,
-        "idade": 13.857156105324073
+        "idade": 14.212988362268518
       },
       "pior": {
         "braco": "3 na tela",
         "n": 9,
         "views": 8,
         "retencao": 64.3,
-        "idade": 12.245237766203704
+        "idade": 12.601070023148148
       },
       "razao": 3.5,
       "linhas": [
@@ -27,21 +27,21 @@
           "n": 8,
           "views": 28,
           "retencao": 57.55,
-          "idade": 13.857156105324073
+          "idade": 14.212988362268518
         },
         {
           "braco": "2 na tela",
           "n": 14,
           "views": 13,
-          "retencao": 54.95,
-          "idade": 8.870794890046296
+          "retencao": 52.5,
+          "idade": 9.22662714699074
         },
         {
           "braco": "3 na tela",
           "n": 9,
           "views": 8,
           "retencao": 64.3,
-          "idade": 12.245237766203704
+          "idade": 12.601070023148148
         }
       ]
     },
@@ -54,14 +54,14 @@
         "n": 28,
         "views": 27.5,
         "retencao": 57.8,
-        "idade": 12.828038310185185
+        "idade": 13.183870555555556
       },
       "pior": {
         "braco": "41s+",
         "n": 38,
         "views": 8,
         "retencao": 59.2,
-        "idade": 24.89409261574074
+        "idade": 25.24992486111111
       },
       "razao": 3.4375,
       "linhas": [
@@ -70,21 +70,21 @@
           "n": 28,
           "views": 27.5,
           "retencao": 57.8,
-          "idade": 12.828038310185185
+          "idade": 13.183870555555556
         },
         {
           "braco": "31-40s",
           "n": 69,
           "views": 15,
-          "retencao": 57.5,
-          "idade": 21.559460393518517
+          "retencao": 57.45,
+          "idade": 21.91529263888889
         },
         {
           "braco": "41s+",
           "n": 38,
           "views": 8,
           "retencao": 59.2,
-          "idade": 24.89409261574074
+          "idade": 25.24992486111111
         }
       ]
     },
@@ -96,15 +96,15 @@
         "braco": "notícia",
         "n": 23,
         "views": 15,
-        "retencao": 57.4,
-        "idade": 10.266508958333333
+        "retencao": 54.95,
+        "idade": 10.622341215277778
       },
       "pior": {
         "braco": "educativo",
         "n": 9,
         "views": 8,
         "retencao": 83.7,
-        "idade": 9.383576030092593
+        "idade": 9.739408287037037
       },
       "razao": 1.875,
       "linhas": [
@@ -112,15 +112,15 @@
           "braco": "notícia",
           "n": 23,
           "views": 15,
-          "retencao": 57.4,
-          "idade": 10.266508958333333
+          "retencao": 54.95,
+          "idade": 10.622341215277778
         },
         {
           "braco": "educativo",
           "n": 9,
           "views": 8,
           "retencao": 83.7,
-          "idade": 9.383576030092593
+          "idade": 9.739408287037037
         }
       ]
     },
@@ -133,14 +133,14 @@
         "n": 16,
         "views": 13.5,
         "retencao": 60.900000000000006,
-        "idade": 22.17011234375
+        "idade": 22.52594458912037
       },
       "pior": {
         "braco": "pt-BR-FranciscaNeural",
         "n": 9,
         "views": 8,
         "retencao": 35.6,
-        "idade": 26.007563668981483
+        "idade": 26.36339591435185
       },
       "razao": 1.6875,
       "linhas": [
@@ -149,14 +149,14 @@
           "n": 16,
           "views": 13.5,
           "retencao": 60.900000000000006,
-          "idade": 22.17011234375
+          "idade": 22.52594458912037
         },
         {
           "braco": "pt-BR-FranciscaNeural",
           "n": 9,
           "views": 8,
           "retencao": 35.6,
-          "idade": 26.007563668981483
+          "idade": 26.36339591435185
         }
       ]
     }
