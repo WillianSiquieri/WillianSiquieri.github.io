@@ -8410,5 +8410,279 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-29T01:27:32.370Z"
+  },
+  {
+    "id": "sh_my84ggg97o2w",
+    "status": "published",
+    "createdAt": "2026-12-29T03:03:45.225Z",
+    "theme": "educativo",
+    "title": "Por que R$100 de 2016 não compram o mesmo em 2026?",
+    "hook": "Você sabia que R$ 100 de 2016 já não compram o mesmo em 2026?",
+    "script": "Em 2016, cem reais compravam dez quilos de arroz. Em 2021, o mesmo dinheiro compra oito quilos. Em 2026, só seis quilos. Isso acontece porque a inflação corrói o poder de compra. Cada ano, os preços sobem e o que você podia comprar antes fica mais caro hoje.",
+    "cta": "Quer entender como a inflação mexe no seu bolso? Inscreva‑se no canal e receba explicações rápidas todo dia.",
+    "destaques": [
+      {
+        "quando": "dez quilos",
+        "mostrar": "10 kg"
+      },
+      {
+        "quando": "oito quilos",
+        "mostrar": "8 kg"
+      },
+      {
+        "quando": "seis quilos",
+        "mostrar": "6 kg"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "O que R$100 compravam em diferentes anos",
+      "quando": "Em 2016, cem reais compravam dez quilos de arroz.",
+      "itens": [
+        {
+          "rotulo": "2016",
+          "valor": 10,
+          "nota": "10 kg"
+        },
+        {
+          "rotulo": "2021",
+          "valor": 8,
+          "nota": "8 kg"
+        },
+        {
+          "rotulo": "2026",
+          "valor": 6,
+          "nota": "6 kg"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "grocery cart receipt",
+      "bread bakery counter",
+      "coins hand close up",
+      "supermarket aisle walking"
+    ],
+    "tags": [
+      "inflação",
+      "poder de compra",
+      "preços",
+      "economia doméstica"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "edu:inflacao",
+    "rationale": "Explicação clara do efeito da inflação com exemplo numérico, tema educativo e alta retenção.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_my84ggg97o2w.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "Jq7s-RE6SWc",
+    "previewUrl": "https://youtube.com/shorts/Jq7s-RE6SWc",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-29T03:03:45.225Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my84gzybj81j",
+    "status": "published",
+    "createdAt": "2026-12-29T03:03:45.225Z",
+    "theme": "notícia",
+    "title": "Casas Bahia registra prejuízo de R$ 661 milhões",
+    "hook": "R$ 661 milhões",
+    "script": "Casas Bahia registrou prejuízo de seiscentos e sessenta e um milhões de reais em outubro. A perda representa queda de sessenta e três ponto seis por cento em relação a setembro. Com menos lucro, a rede pode reduzir promoções e repassar custos aos consumidores, elevando preços nas lojas.",
+    "cta": "Fique por dentro de como as decisões das grandes varejistas afetam seu bolso. Inscreva‑se no canal para receber as novidades econômicas.",
+    "destaques": [
+      {
+        "quando": "R$ 661 milhões",
+        "mostrar": "R$ 661 mi"
+      },
+      {
+        "quando": "sessenta e três ponto seis por cento",
+        "mostrar": "▼ 63,6%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "store interior aisle",
+      "cash register display",
+      "price tag hanging",
+      "shopping cart empty",
+      "financial report document"
+    ],
+    "tags": [
+      "Casas Bahia",
+      "prejuízo",
+      "varejo",
+      "preços",
+      "economia"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/",
+    "rationale": "Notícia política/econômica com impacto direto no consumidor, cumpre formato de número que choca.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 26,
+      "previewFile": "data/previews/sh_my84gzybj81j.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "-3MrKtwXPPo",
+    "previewUrl": "https://youtube.com/shorts/-3MrKtwXPPo",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-29T03:03:45.225Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my84hhwc125t",
+    "status": "published",
+    "createdAt": "2026-12-29T03:03:45.225Z",
+    "theme": "notícia",
+    "title": "Novas regras de cripto no Brasil: o que muda?",
+    "hook": "Como as novas regras do Banco Central afetam sua carteira de cripto?",
+    "script": "A partir de 2026, todas as corretoras de cripto precisam registrar cada cliente e reportar as transações ao Banco Central. Isso aumenta a segurança e reduz fraudes, mas traz custos de custódia que podem ser repassados ao investidor. Portanto, sua carteira fica mais protegida, porém com tarifas possivelmente maiores.",
+    "cta": "Quer entender as mudanças regulatórias que impactam seus investimentos? Inscreva‑se no canal e acompanhe as atualizações diárias.",
+    "destaques": [
+      {
+        "quando": "2026",
+        "mostrar": "2026"
+      },
+      {
+        "quando": "custos de custódia",
+        "mostrar": "↑ tarifas"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "cryptocurrency exchange screen",
+      "person using laptop wallet",
+      "government building facade",
+      "security lock icon",
+      "tax document close up"
+    ],
+    "tags": [
+      "cripto",
+      "regulação",
+      "Banco Central",
+      "investimento",
+      "segurança"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/regulacao-das-criptomoedas-no-brasil-o-que-mudou-em-2026-e-o-que-esperar-para-2027/",
+    "rationale": "Formato de pergunta e resposta direta, tema de regulação com efeito financeiro para o público.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_my84hhwc125t.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "MqQsjR3rWQI",
+    "previewUrl": "https://youtube.com/shorts/MqQsjR3rWQI",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-29T03:03:45.225Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_my84i0o0ikus",
+    "status": "published",
+    "createdAt": "2026-12-29T03:03:45.225Z",
+    "theme": "notícia",
+    "title": "Guerra distante pode elevar o preço da gasolina no Brasil",
+    "hook": "Todo mundo acha que guerra distante não mexe no seu bolso",
+    "script": "Quando os EUA atacaram Cuba, o dólar subiu 0,8 por cento frente ao real. Esse aumento encarece a importação de petróleo, refletindo em alta de 3 por cento no preço da gasolina nas bombas. Assim, conflitos internacionais podem elevar custos do dia a dia, mesmo sem ligação direta com o Brasil.",
+    "cta": "Quer saber como eventos globais influenciam seus gastos? Inscreva‑se no canal e fique atualizado.",
+    "destaques": [
+      {
+        "quando": "0,8 por cento",
+        "mostrar": "▲ 0,8%"
+      },
+      {
+        "quando": "3 por cento",
+        "mostrar": "▲ 3%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "airplane carrier military",
+      "dollar bill close up",
+      "gas pump price display",
+      "world map conflict zones",
+      "consumer filling car"
+    ],
+    "tags": [
+      "dólar",
+      "gasolina",
+      "geopolítica",
+      "preço",
+      "custo de vida"
+    ],
+    "captionKeywords": [],
+    "sourceLink": "https://www.infomoney.com.br/mundo/nao-somos-a-venezuela-cubanos-marcham-em-havana-apos-ataque-dos-eua/",
+    "rationale": "Mito contra realidade mostrando efeito de conflito externo nos preços internos, formato distinto.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_my84i0o0ikus.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "dUG85_KB7hM",
+    "previewUrl": "https://youtube.com/shorts/dUG85_KB7hM",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-29T03:03:45.225Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
