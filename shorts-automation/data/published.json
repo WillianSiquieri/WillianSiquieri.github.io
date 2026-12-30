@@ -8696,5 +8696,300 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-30T04:49:49.946Z"
+  },
+  {
+    "id": "sh_mya3168x6com",
+    "status": "published",
+    "createdAt": "2026-12-30T11:59:24.897Z",
+    "theme": "educativo",
+    "title": "Quanto o Leão tira do seu investimento? Veja um exemplo prático",
+    "hook": "Quer saber quanto de imposto você paga ao investir?",
+    "script": "Imagine que você aplicou mil reais em um CDB de 180 dias que rende 6% ao ano. No vencimento, o rendimento bruto é seis reais. O imposto de renda para esse prazo é 22,5%, então o Leão tira um real e meio. Você recebe quatro reais e meio de lucro. Agora, se o mesmo investimento fosse por 720 dias, a alíquota cai para 15%, e o imposto seria de apenas um real, deixando cinco reais de lucro. O prazo muda o peso do imposto no seu bolso.",
+    "cta": "Quer entender mais truques que afetam seu dinheiro? Inscreva‑se no canal e receba dicas simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "mil reais",
+        "mostrar": "R$ 1 mi"
+      },
+      {
+        "quando": "seis por cento",
+        "mostrar": "6%"
+      },
+      {
+        "quando": "um real e meio",
+        "mostrar": "R$ 1,5"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Imposto por prazo de investimento",
+      "quando": "O prazo muda o peso do imposto no seu bolso.",
+      "itens": [
+        {
+          "rotulo": "180 dias",
+          "valor": 1.5,
+          "nota": "R$ 1,5"
+        },
+        {
+          "rotulo": "720 dias",
+          "valor": 1,
+          "nota": "R$ 1"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "tax documents desk",
+      "calculator receipts",
+      "government building facade",
+      "person filling form"
+    ],
+    "tags": [
+      "imposto",
+      "investimento",
+      "cdb",
+      "renda fixa",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "imposto",
+      "investimento",
+      "CDB",
+      "alíquota",
+      "rendimento"
+    ],
+    "sourceLink": "edu:imposto-investimento",
+    "rationale": "Tema educativo sobre imposto de renda em investimentos, com exemplo numérico claro, atende ao pedido de explicar impacto no bolso.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 36,
+      "previewFile": "data/previews/sh_mya3168x6com.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "zpQpHDwXbzk",
+    "previewUrl": "https://youtube.com/shorts/zpQpHDwXbzk",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-30T11:59:24.897Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mya320lm94k3",
+    "status": "published",
+    "createdAt": "2026-12-30T11:59:24.897Z",
+    "theme": "antes e depois",
+    "title": "BRB e a suposta perda de R$ 20 bilhões: o que mudou de verdade?",
+    "hook": "O Banco de Brasília falou que não há como medir uma perda de 20 bilhões.",
+    "script": "Até agora, o BRB dizia que seu patrimônio poderia ter caído 20 bilhões de reais, gerando preocupação nos investidores. Hoje, o banco esclareceu que não tem dados suficientes para confirmar essa queda e que o número foi apenas uma estimativa. O que mudou? O mercado perdeu a ansiedade de um possível choque no balanço, mas ainda observa a saúde financeira do banco. Fique de olho nos relatórios trimestrais que virão em maio para entender a real situação.",
+    "cta": "Quer ficar por dentro de como decisões bancárias afetam seu dinheiro? Inscreva‑se no canal e acompanhe as novidades econômicas.",
+    "destaques": [
+      {
+        "quando": "20 bilhões de reais",
+        "mostrar": "R$ 20 bi"
+      },
+      {
+        "quando": "maio",
+        "mostrar": "Maio"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "exterior of Banco Central building",
+      "person reading financial report on tablet",
+      "graph line showing uncertainty",
+      "bank logo on facade"
+    ],
+    "tags": [
+      "BRB",
+      "banco",
+      "patrimônio",
+      "economia",
+      "notícia"
+    ],
+    "captionKeywords": [
+      "BRB",
+      "patrimônio",
+      "perda",
+      "banco",
+      "finanças públicas"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/mercados/brb-diz-nao-ter-elementos-para-confirmar-suposta-reducao-de-r-20-bi-no-patrimonio/",
+    "rationale": "Notícia política/econômica que impacta finanças pessoais, segue formato antes e depois, destaca número relevante.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 42,
+      "previewFile": "data/previews/sh_mya320lm94k3.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 9,
+      "cortes": 9
+    },
+    "youtubeId": "8you3edaND4",
+    "previewUrl": "https://youtube.com/shorts/8you3edaND4",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-30T11:59:24.897Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mya32zcy1pdt",
+    "status": "published",
+    "createdAt": "2026-12-30T11:59:24.897Z",
+    "theme": "quem ganha e quem perde",
+    "title": "Déficit de R$ 12,4 bilhões em novembro: quem sente na conta?",
+    "hook": "As contas públicas fecharam o mês com déficit de 12,4 bilhões de reais.",
+    "script": "O governo registrou déficit de 12,4 bilhões de reais em novembro e a dívida subiu para 83,6% do PIB, o maior nível em quase seis anos. Quem ganha? O mercado de títulos, que vê maior demanda por papéis de dívida, pode ter juros mais altos. Quem perde? O contribuinte, que pode enfrentar aumento de impostos ou menos serviços públicos. O impacto chega ao bolso de quem paga impostos e ao custo de crédito para empresas. Em dezembro, fique atento ao índice de inflação, que pode mudar a política fiscal.",
+    "cta": "Quer saber como o déficit do Estado afeta seu salário? Inscreva‑se no canal e receba análises rápidas todos os dias.",
+    "destaques": [
+      {
+        "quando": "12,4 bilhões de reais",
+        "mostrar": "R$ 12,4 bi"
+      },
+      {
+        "quando": "83,6 por cento",
+        "mostrar": "83,6%"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "close up of government building facade",
+      "person looking at tax notice",
+      "chart showing debt to GDP ratio",
+      "hand holding credit card"
+    ],
+    "tags": [
+      "déficit",
+      "dívida pública",
+      "economia",
+      "impostos",
+      "Brasil"
+    ],
+    "captionKeywords": [
+      "déficit",
+      "dívida pública",
+      "PIB",
+      "impostos",
+      "crédito"
+    ],
+    "sourceLink": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
+    "rationale": "Notícia de economia política com números claros, formato quem ganha/quem perde, foco no impacto ao bolso.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 52,
+      "previewFile": "data/previews/sh_mya32zcy1pdt.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "default",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 10,
+      "cortes": 10
+    },
+    "youtubeId": "K2dvFJR5K8A",
+    "previewUrl": "https://youtube.com/shorts/K2dvFJR5K8A",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-30T11:59:24.897Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mya347e2dhfb",
+    "status": "published",
+    "createdAt": "2026-12-30T11:59:24.897Z",
+    "theme": "linha do tempo rápida",
+    "title": "Mega da Virada 2026: até quando dá para apostar no bilhão?",
+    "hook": "A Mega da Virada 2026 tem prêmio de um bilhão de reais – veja o prazo final.",
+    "script": "A Mega da Virada 2026 oferece um prêmio de um bilhão de reais. As apostas podem ser feitas até o dia 31 de dezembro, meia‑noite, horário de Brasília. Depois disso, o sorteio acontece no dia 31, e o vencedor recebe o valor integral. Se ninguém acertar, o prêmio acumula para a próxima edição. Fique de olho: quem comprar o bilhete até o último minuto tem mais chance de concorrer ao maior prêmio da história da loteria.",
+    "cta": "Quer acompanhar outras oportunidades que podem mudar seu bolso? Inscreva‑se no canal e não perca nenhuma novidade.",
+    "destaques": [
+      {
+        "quando": "um bilhão de reais",
+        "mostrar": "R$ 1 bi"
+      },
+      {
+        "quando": "31 de dezembro",
+        "mostrar": "31/12"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "lottery ticket close up",
+      "digital countdown timer",
+      "crowd buying tickets",
+      "confetti celebration"
+    ],
+    "tags": [
+      "Mega da Virada",
+      "loteria",
+      "prêmio",
+      "Brasil",
+      "notícia"
+    ],
+    "captionKeywords": [
+      "Mega da Virada",
+      "prêmio",
+      "lotérica",
+      "apostas",
+      "bilhão"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/mega-da-virada-veja-ate-quando-apostar-rsgp/",
+    "rationale": "Notícia de grande interesse público com impacto financeiro direto, segue formato linha do tempo rápida, dentro do limite de tempo.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 26,
+      "previewFile": "data/previews/sh_mya347e2dhfb.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "zD-qfKyRlqI",
+    "previewUrl": "https://youtube.com/shorts/zD-qfKyRlqI",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-30T11:59:24.897Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
