@@ -9003,5 +9003,287 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2026-12-31T04:54:55.095Z"
+  },
+  {
+    "id": "sh_mybdczfsgsar",
+    "status": "published",
+    "createdAt": "2026-12-31T09:36:18.280Z",
+    "theme": "educativo",
+    "title": "Renda fixa x renda variável: quem rende mais em 12 meses?",
+    "hook": "Quer saber a diferença real entre renda fixa e variável?",
+    "script": "Renda fixa é como deixar seu dinheiro num cofrinho que paga juros certos. Por exemplo, R$ 10 mil investidos em um CDB a 6% ao ano rendem R$ 600 ao fim de 12 meses. Já a mesma quantia em ações pode subir 12% ou cair 8%, variando de R$ 1.200 a R$ 800. No melhor cenário, você ganha R$ 600 a mais que a renda fixa, mas no pior perde R$ 200 a menos. O risco decide o retorno.",
+    "cta": "Quer entender mais sobre como escolher seus investimentos? Se inscreva e receba explicações simples todo dia.",
+    "destaques": [
+      {
+        "quando": "R$ 10 mil",
+        "mostrar": "R$ 10 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Rendimento em 12 meses",
+      "quando": "R$ 10 mil investidos em um CDB a 6% ao ano",
+      "itens": [
+        {
+          "rotulo": "Renda fixa",
+          "valor": 600,
+          "nota": "R$ 600"
+        },
+        {
+          "rotulo": "Renda variável",
+          "valor": 1200,
+          "nota": "R$ 1.200"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "stock market screen",
+      "safe deposit box",
+      "investor laptop charts",
+      "roller coaster motion"
+    ],
+    "tags": [
+      "finanças",
+      "investimento",
+      "renda fixa",
+      "renda variável",
+      "educação financeira"
+    ],
+    "captionKeywords": [
+      "renda fixa",
+      "renda variável",
+      "exemplo",
+      "investimento",
+      "risco"
+    ],
+    "sourceLink": "edu:renda-fixa-variavel",
+    "rationale": "Tema educativo de alta relevância, atende ao pedido de explicar diferença com exemplo numérico, inclui gráfico e destaque único.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 36,
+      "previewFile": "data/previews/sh_mybdczfsgsar.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "Acwp8Jdzl2Y",
+    "previewUrl": "https://youtube.com/shorts/Acwp8Jdzl2Y",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-31T09:36:18.280Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mybddlyzhdg2",
+    "status": "published",
+    "createdAt": "2026-12-31T09:36:18.280Z",
+    "theme": "ouro",
+    "title": "Ouro despenca 19%: o que isso faz com seu bolso?",
+    "hook": "19% de queda no ouro em dólares!",
+    "script": "O metal precioso caiu mais de dezenove por cento depois de subir sessenta e cinco por cento no ano passado. Essa reversão significa que quem comprou ouro a R$ 300 por grama vê seu investimento valer cerca de R$ 243 agora. Para quem paga o ouro em reais, o efeito pode ser ainda maior se o dólar subir. No dia a dia, menos pressão inflacionária nos produtos que usam ouro, mas também menos proteção para quem busca reserva de valor.",
+    "cta": "Quer saber como a variação do ouro afeta seu patrimônio? Inscreva-se e acompanhe análises de mercado diariamente.",
+    "destaques": [
+      {
+        "quando": "dezesseis por cento",
+        "mostrar": "▼ 19%"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "gold bars close up",
+      "gold price chart falling",
+      "person holding gold coin",
+      "dollar bill close up"
+    ],
+    "tags": [
+      "ouro",
+      "preço do ouro",
+      "dólar",
+      "investimento",
+      "mercado"
+    ],
+    "captionKeywords": [
+      "ouro",
+      "queda",
+      "dólar",
+      "investimento",
+      "preço"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/onde-investir/ouro-de-campeao-a-vice-lanterna-veja-o-ranking-dos-investimentos-em-2026/",
+    "rationale": "Notícia de preço de ativo relevante, número de destaque forte, foco no impacto ao bolso, sem politização.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 33,
+      "previewFile": "data/previews/sh_mybddlyzhdg2.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    },
+    "youtubeId": "ZvmacEdVMII",
+    "previewUrl": "https://youtube.com/shorts/ZvmacEdVMII",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-31T09:36:18.280Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mybde5ls20pw",
+    "status": "published",
+    "createdAt": "2026-12-31T09:36:18.280Z",
+    "theme": "juros",
+    "title": "Até onde os juros podem subir em 2027?",
+    "hook": "Até onde os juros vão subir?",
+    "script": "A expectativa dos analistas é que a taxa Selic atinja nove por cento ao ano até o fim de 2027. Isso representa um aumento de três pontos percentuais em relação ao nível atual. O efeito imediato será o encarecimento dos empréstimos, como financiamento de carro e crédito rotativo. Por outro lado, a rentabilidade da poupança e da renda fixa sobe, protegendo parte do seu dinheiro da inflação.",
+    "cta": "Quer acompanhar como a variação da taxa Selic mexe no seu crédito? Inscreva-se e fique por dentro das mudanças econômicas.",
+    "destaques": [
+      {
+        "quando": "nove por cento",
+        "mostrar": "9 %"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "central bank building exterior",
+      "interest rate chart rising",
+      "person looking at loan contract",
+      "calculator with numbers"
+    ],
+    "tags": [
+      "juros",
+      "Selic",
+      "economia",
+      "crédito",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "juros",
+      "Selic",
+      "2027",
+      "crédito",
+      "renda fixa"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
+    "rationale": "Formato pergunta e resposta direta, número impactante, relevância macroeconômica ligada ao bolso.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mybde5ls20pw.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
+    },
+    "youtubeId": "uU54JVbFEk0",
+    "previewUrl": "https://youtube.com/shorts/uU54JVbFEk0",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-31T09:36:18.280Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mybden4m3gc3",
+    "status": "published",
+    "createdAt": "2026-12-31T09:36:18.280Z",
+    "theme": "bolsa",
+    "title": "Mito: a bolsa só sobe – a realidade para 2027",
+    "hook": "Todo mundo acha que a bolsa só sobe.",
+    "script": "Esse mito vem das fases de alta que vimos nos últimos anos, mas os analistas projetam que o Ibovespa pode variar entre cento e sessenta mil e duzentos mil pontos em 2027. Ou seja, há risco de queda de até vinte por cento ou chance de alta de quinze por cento. A confusão acontece porque o histórico recente esquece ciclos de correção. O melhor caminho é diversificar e não contar só com a expectativa de alta.",
+    "cta": "Quer aprender a proteger seu portfólio contra ciclos de alta e baixa? Inscreva‑se e receba dicas práticas de investimento.",
+    "destaques": [
+      {
+        "quando": "sessenta mil a duzentos mil",
+        "mostrar": "60‑200 mil"
+      }
+    ],
+    "visualNoticia": [
+      "B3 – Brasil Bolsa Balcão"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "stock exchange floor Brazil",
+      "ibovespa chart volatile",
+      "person reviewing portfolio on laptop",
+      "diversified investment icons"
+    ],
+    "tags": [
+      "bolsa",
+      "Ibovespa",
+      "investimento",
+      "risco",
+      "mercado"
+    ],
+    "captionKeywords": [
+      "bolsa",
+      "Ibovespa",
+      "2027",
+      "risco",
+      "diversificação"
+    ],
+    "sourceLink": "https://exame.com/invest/mercados/o-que-esperar-da-bolsa-em-2027-de-rali-a-tombo-bancos-veem-cenarios-opostos/",
+    "rationale": "Formato mito vs realidade, destaca intervalo de pontos do Ibovespa, traz orientação prática, cumpre regra de não repetir tema.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 36,
+      "previewFile": "data/previews/sh_mybden4m3gc3.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "+6%",
+      "comCta": true,
+      "creditos": [
+        {
+          "titulo": "Werner Haberkorn - Vista interna de Pregão de Bolsa.jpg",
+          "autor": "Werner Haberkorn/Fotolabor/Museu Paulista da USP",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=69081154"
+        }
+      ],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "uo7_MHVkHjc",
+    "previewUrl": "https://youtube.com/shorts/uo7_MHVkHjc",
+    "privacyStatus": "public",
+    "publishedAt": "2026-12-31T09:36:18.280Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
