@@ -51,9 +51,17 @@ async function fetchRetention(auth, ids, startDate) {
     const ip = cols.indexOf('averageViewPercentage');
     const id_ = cols.indexOf('averageViewDuration');
     for (const row of res.data.rows || []) {
+      const pct = ip >= 0 && row[ip] != null ? Math.round(Number(row[ip]) * 10) / 10 : null;
+      const seg = id_ >= 0 && row[id_] != null ? Math.round(Number(row[id_])) : null;
+      // Retenção 0 COM 0 segundo assistido não é "ninguém assistiu": é o
+      // Analytics ainda processando, que devolve a linha zerada. Gravar isso
+      // como 0 contaminava a média — e contaminava justamente os vídeos
+      // recentes, fazendo qualquer mudança parecer piora. Fica null até haver
+      // dado de verdade.
+      const semDado = pct === 0 && seg === 0;
       out[row[iv]] = {
-        avgViewPct: ip >= 0 && row[ip] != null ? Math.round(Number(row[ip]) * 10) / 10 : null,
-        avgViewSec: id_ >= 0 && row[id_] != null ? Math.round(Number(row[id_])) : null,
+        avgViewPct: semDado ? null : pct,
+        avgViewSec: semDado ? null : seg,
       };
     }
   }
@@ -101,7 +109,14 @@ export async function refreshAnalytics() {
     const s = stats[p.youtubeId];
     if (!s) return p;
     const r = ret[p.youtubeId] || {};
-    const merged = { ...s, avgViewPct: r.avgViewPct ?? p.avgViewPct ?? null, avgViewSec: r.avgViewSec ?? p.avgViewSec ?? null };
+    // O valor já gravado também pode ser um zero falso de antes desta correção;
+    // sem isto o fallback o ressuscitaria para sempre.
+    const guardadoVale = !(p.avgViewPct === 0 && p.avgViewSec === 0);
+    const merged = {
+      ...s,
+      avgViewPct: r.avgViewPct ?? (guardadoVale ? p.avgViewPct ?? null : null),
+      avgViewSec: r.avgViewSec ?? (guardadoVale ? p.avgViewSec ?? null : null),
+    };
     return { ...p, ...merged, score: scoreOf(merged), analyticsUpdatedAt: new Date().toISOString() };
   });
 
