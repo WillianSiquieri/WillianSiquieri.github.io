@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shorts · Desempenho</title>
+  <link rel="stylesheet" href="../dashboard/style.css" />
+  <style>
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 1rem 16px 4rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .75rem; margin: 1rem 0 1.5rem; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1rem; }
+    .card .n { font-size: 1.7rem; font-weight: 700; line-height: 1.1; }
+    .card .l { color: var(--muted); font-size: .78rem; margin-top: .2rem; }
+    .box { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem; margin-bottom: 1.2rem; }
+    .box h2 { font-size: 1rem; }
+    /* Sem isto a tabela de 6 colunas empurra a página inteira no celular. */
+    .rolagem { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; font-size: .86rem; min-width: 460px; }
+    th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; font-size: .76rem; text-transform: uppercase; letter-spacing: .03em; }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .bar { height: 9px; border-radius: 5px; background: var(--accent-2); display: block; min-width: 2px; }
+    .bar.win { background: var(--green); }
+    .bar.lose { background: var(--amber); }
+    .achado { border-left: 3px solid var(--green); padding: .55rem .8rem; margin-bottom: .6rem; background: var(--panel-2); border-radius: 0 8px 8px 0; }
+    .achado .r { font-weight: 700; color: var(--green); }
+    .descartado { border-left-color: var(--muted); }
+    .descartado .r { color: var(--muted); }
+    svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .legenda { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .78rem; color: var(--muted); margin-top: .5rem; }
+    .legenda i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .3rem; vertical-align: middle; }
+    .aviso { border-left: 3px solid var(--amber); background: var(--panel-2); padding: .6rem .85rem; border-radius: 0 8px 8px 0; font-size: .85rem; margin-top: .8rem; }
+    .topbar .btn { white-space: nowrap; }
+    @media (max-width: 560px) { .card .n { font-size: 1.35rem; } table { font-size: .8rem; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">▶</span>
+      <div>
+        <h1>Desempenho dos Shorts</h1>
+        <p class="sub" id="sub">Carregando…</p>
+      </div>
+    </div>
+    <div>
+      <a class="btn ghost" href="../dashboard/">← Painel</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <p class="muted">Carregando os dados publicados…</p>
+  </main>
+
+<script>
+/* Página de acompanhamento — só leitura, sem token.
+   Lê os mesmos JSON que o motor versiona, então se atualiza sozinha a cada run
+   do CI. Reimplementa de propósito as MESMAS salvaguardas de src/learn.js: se a
+   página usasse outro critério, mostraria conclusões diferentes das que o loop
+   aplica, que é a pior coisa que um painel de acompanhamento pode fazer. */
+const REGRAS = { minPorBraco: 8, efeitoMin: 1.5, idadeMinDias: 3, toleranciaIdade: 1.3 };
+const LOOP_EM = '2026-12-22'; // dia em que o loop passou a rodar
+// A correcao do orcamento de palavras (a que de fato encurta os shorts) so
+// entrou neste dia: videos anteriores nao a tem, e misturar os dois periodos
+// faria a pagina parecer dizer que a correcao nao funcionou.
+const DUR_EM = '2026-12-31';
+
+const med = (v) => {
+  const s = v.filter((x) => typeof x === 'number' && Number.isFinite(x)).sort((a, b) => a - b);
+  if (!s.length) return null;
+  const m = Math.floor(s.length / 2);
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+};
+const idade = (e) => (Date.now() - new Date(e.publishedAt || e.createdAt).getTime()) / 86400000;
+const diaDe = (e) => new Date(e.publishedAt || e.createdAt).toISOString().slice(0, 10);
+// Linha do Analytics ainda em processamento vem 0%/0s; não é retenção real.
+const semDado = (e) => e.avgViewPct === 0 && e.avgViewSec === 0 && e.views > 0;
+const retOk = (e) => e.avgViewPct != null && !semDado(e);
+const faixa = (s) => (s == null ? null : s <= 30 ? 'até 30s' : s <= 40 ? '31-40s' : '41s+');
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const n1 = (x) => (x == null ? '—' : Math.round(x * 10) / 10);
+
+async function carregar(nome) {
+  const r = await fetch(`../data/${nome}?t=${Date.now()}`, { cache: 'no-store' });
+  if (!r.ok) throw new Error(`${nome}: HTTP ${r.status}`);
+  return r.json();
+}
+
+function serie(pub) {
+  // Mediana de retenção por dia. Views por dia não serve para série temporal:
+  // vídeo antigo acumulou mais tempo, então a curva mediria idade, não qualidade.
+  const dias = {};
+  for (const e of pub) {
+    if (!retOk(e)) continue;
+    (dias[diaDe(e)] = dias[diaDe(e)] || []).push(e.avgViewPct);
+  }
+  return Object.keys(dias).sort().map((d) => ({ dia: d, ret: med(dias[d]), n: dias[d].length }));
+}
+
+function grafico(pontos) {
+  if (pontos.length < 2) return '<p class="muted small">Ainda sem dias suficientes para o gráfico.</p>';
+  const W = 960, H = 220, pad = { t: 12, r: 10, b: 28, l: 34 };
+  const maxY = Math.max(100, Math.ceil(Math.max(...pontos.map((p) => p.ret)) / 20) * 20);
+  const x = (i) => pad.l + (i * (W - pad.l - pad.r)) / Math.max(1, pontos.length - 1);
+  const y = (v) => pad.t + (1 - v / maxY) * (H - pad.t - pad.b);
+  const corte = pontos.findIndex((p) => p.dia >= LOOP_EM);
+  const corteDur = pontos.findIndex((p) => p.dia >= DUR_EM);
+  const marca = (i, cor, rotulo, dy) => i > 0 ? `<line x1="${x(i)}" y1="${pad.t}" x2="${x(i)}" y2="${H - pad.b}" stroke="${cor}" stroke-width="2" stroke-dasharray="5 4"/>
+      <text x="${x(i) + 6}" y="${pad.t + dy}" fill="${cor}" font-size="11">${rotulo}</text>` : '';
+  const linha = pontos.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.ret).toFixed(1)}`).join(' ');
+  const grades = [0, 25, 50, 75, 100].filter((v) => v <= maxY);
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Retenção mediana por dia">
+    ${grades.map((v) => `<line x1="${pad.l}" y1="${y(v)}" x2="${W - pad.r}" y2="${y(v)}" stroke="var(--border)" stroke-width="1"/>
+      <text x="${pad.l - 6}" y="${y(v) + 4}" fill="var(--muted)" font-size="11" text-anchor="end">${v}%</text>`).join('')}
+    ${marca(corte, 'var(--accent)', 'loop entra', 12)}
+    ${marca(corteDur, 'var(--amber)', 'duração corrigida', 26)}
+    <path d="${linha}" fill="none" stroke="var(--accent-2)" stroke-width="2" stroke-linejoin="round"/>
+    ${pontos.map((p, i) => `<circle cx="${x(i)}" cy="${y(p.ret)}" r="2.5" fill="var(--accent-2)"><title>${p.dia}: ${n1(p.ret)}% (n=${p.n})</title></circle>`).join('')}
+    <text x="${pad.l}" y="${H - 8}" fill="var(--muted)" font-size="11">${pontos[0].dia}</text>
+    <text x="${W - pad.r}" y="${H - 8}" fill="var(--muted)" font-size="11" text-anchor="end">${pontos[pontos.length - 1].dia}</text>
+  </svg>`;
+}
+
+// Comparação de um braço contra outro, com as três guardas do loop.
+function comparar(itens, valor) {
+  const b = new Map();
+  for (const e of itens) {
+    const k = valor(e);
+    if (k == null) continue;
+    if (!b.has(k)) b.set(k, []);
+    b.get(k).push(e);
+  }
+  return [...b.entries()]
+    .filter(([, v]) => v.length >= REGRAS.minPorBraco)
+    .map(([k, v]) => ({
+      braco: k, n: v.length,
+      views: med(v.map((e) => e.views)),
+      ret: med(v.filter(retOk).map((e) => e.avgViewPct)),
+      idade: med(v.map(idade)),
+    }))
+    .filter((l) => l.views != null)
+    .sort((a, b2) => b2.views - a.views);
+}
+
+// `dentroDe` restringe a uma faixa de duracao. Sem isso a tabela mostra a
+// visao global e pode CONTRADIZER o loop, que controla a duracao: o CTA, por
+// exemplo, da 1,7x global e 1,19x quando a duracao e controlada. Painel que
+// discorda do que o motor aplica e pior do que painel nenhum.
+function tabelaComparacao(titulo, linhas, nota) {
+  if (!linhas || linhas.length < 2) return '';
+  const max = Math.max(...linhas.map((l) => l.views)) || 1;
+  const topo = linhas[0], base = linhas[linhas.length - 1];
+  const razao = base.views > 0 ? topo.views / base.views : null;
+  const velho = base.idade > 0 ? topo.idade / base.idade : 1;
+  const suspeito = velho > REGRAS.toleranciaIdade;
+  const fraco = razao != null && razao < REGRAS.efeitoMin;
+  return `<div class="box">
+    <h2>${esc(titulo)}</h2>
+    ${nota ? `<p class="muted small" style="margin:.1rem 0 .7rem">${esc(nota)}</p>` : ''}
+    <div class="rolagem"><table><thead><tr><th>opção</th><th class="num">shorts</th><th class="num">views (mediana)</th><th></th><th class="num">retenção</th><th class="num">idade</th></tr></thead><tbody>
+    ${linhas.map((l, i) => `<tr>
+      <td>${esc(l.braco)}</td>
+      <td class="num">${l.n}</td>
+      <td class="num"><strong>${n1(l.views)}</strong></td>
+      <td style="width:28%"><span class="bar ${i === 0 ? 'win' : i === linhas.length - 1 ? 'lose' : ''}" style="width:${(l.views / max * 100).toFixed(0)}%"></span></td>
+      <td class="num">${l.ret == null ? '—' : n1(l.ret) + '%'}</td>
+      <td class="num">${Math.round(l.idade)}d</td>
+    </tr>`).join('')}
+    </tbody></table></div>
+    ${razao == null ? '' : fraco
+      ? `<div class="aviso">Diferença de apenas ${razao.toFixed(2)}x — <strong>abaixo do mínimo de ${REGRAS.efeitoMin}x</strong>, então o loop não age sobre isto. Pode ser só variação.</div>`
+      : suspeito
+        ? `<div class="aviso">O vencedor é ${velho.toFixed(1)}x mais velho que o perdedor. Vídeo antigo teve mais tempo para acumular view, então <strong>o loop descarta este achado</strong> — pode ser só tempo de exibição.</div>`
+        : ''}
+  </div>`;
+}
+
+function render(pub, apr) {
+  const maduros = pub.filter((e) => idade(e) >= REGRAS.idadeMinDias && e.views != null);
+  const antes = maduros.filter((e) => diaDe(e) < LOOP_EM);
+  const depois = maduros.filter((e) => diaDe(e) >= LOOP_EM);
+  const retDe = (g) => med(g.filter(retOk).map((e) => e.avgViewPct));
+  const dias = {};
+  for (const e of pub) (dias[diaDe(e)] = dias[diaDe(e)] || []).push(e);
+  const ultimos7 = Object.keys(dias).sort().slice(-7);
+  const vazios = ultimos7.filter((d) => !dias[d].length).length;
+
+  // Faixa de duracao com mais amostra: dentro dela a duracao nao confunde as
+  // demais comparacoes, que e exatamente o que o loop faz.
+  const contagem = {};
+  for (const e of maduros) { const f = faixa(e.video?.durationSec); if (f) contagem[f] = (contagem[f] || 0) + 1; }
+  const BANDA = Object.entries(contagem).sort((a, b) => b[1] - a[1])[0]?.[0] || '31-40s';
+  const naBanda = maduros.filter((e) => faixa(e.video?.durationSec) === BANDA);
+  const notaBanda = `Medido só entre shorts de ${BANDA}, para a duração não contaminar a comparação — é o mesmo controle que o loop aplica.`;
+
+  const cards = [
+    ['publicados', pub.length, 'total no canal'],
+    ['maduros', maduros.length, `com 3+ dias, base da análise`],
+    ['retenção agora', (n1(retDe(depois)) ?? '—') + '%', 'mediana desde o loop'],
+    ['retenção antes', (n1(retDe(antes)) ?? '—') + '%', 'mediana antes do loop'],
+    ['duração', (med(depois.map((e) => e.video?.durationSec)) ?? '—') + 's', 'mediana desde o loop'],
+    ['até 30s', Math.round(depois.filter((e) => faixa(e.video?.durationSec) === 'até 30s').length / Math.max(1, depois.filter((e) => e.video?.durationSec != null).length) * 100) + '%', 'dos shorts recentes'],
+  ];
+
+  const achados = (apr?.achados || []).map((a) => `<div class="achado">
+      <span class="r">${a.razao === Infinity ? '∞' : a.razao.toFixed(1)}x</span> —
+      <strong>${esc(a.rotulo)}</strong>: prefira <strong>${esc(a.melhor.braco)}</strong>
+      (${n1(a.melhor.views)} x ${n1(a.pior.views)} views, n=${a.melhor.n} e ${a.pior.n})
+      ${a.contexto ? `<span class="muted small">· medido entre shorts de ${esc(a.contexto)}</span>` : ''}
+    </div>`).join('') || '<p class="muted small">Nenhum achado passou nas guardas ainda.</p>';
+
+  const descartados = (apr?.descartados || []).map((d) => `<div class="achado descartado"><span class="r">✕</span> ${esc(d)}</div>`).join('');
+
+  document.getElementById('sub').textContent =
+    `${pub.length} shorts · aprendizado de ${apr?.geradoEm ? new Date(apr.geradoEm).toLocaleString('pt-BR') : '—'}`;
+
+  document.getElementById('main').innerHTML = `
+    <div class="cards">${cards.map(([l, n, s]) => `<div class="card"><div class="n">${n}</div><div class="l">${esc(l)}</div><div class="l small">${esc(s)}</div></div>`).join('')}</div>
+    <div class="aviso" style="margin:-.6rem 0 1.4rem">Não leia "retenção agora x antes" como veredito: a variação diária é grande e o período novo ainda é curto. A correção que encurta os shorts entrou em ${DUR_EM}, então os números acima ainda são quase todos de vídeos <strong>sem</strong> ela.</div>
+
+    <div class="box">
+      <h2>Retenção mediana por dia</h2>
+      <p class="muted small" style="margin:.1rem 0 .7rem">A retenção não depende da idade do vídeo, então serve para comparar épocas. Views, não: vídeo antigo teve mais tempo para acumular, e a curva mediria idade em vez de qualidade.</p>
+      ${grafico(serie(pub))}
+      <div class="legenda">
+        <span><i style="background:var(--accent-2)"></i>retenção mediana do dia</span>
+        <span><i style="background:var(--accent)"></i>entrada do loop (${LOOP_EM})</span>
+        <span><i style="background:var(--amber)"></i>correção da duração (${DUR_EM})</span>
+      </div>
+      <div class="aviso">A variação de um dia para o outro é grande (4 shorts por dia). Só confie numa diferença que se sustente por <strong>duas semanas ou mais</strong>; um pico isolado é ruído.</div>
+    </div>
+
+    <div class="box">
+      <h2>O que o loop está aplicando agora</h2>
+      <p class="muted small" style="margin:.1rem 0 .7rem">Achados que passaram nas três guardas: amostra mínima de ${REGRAS.minPorBraco} por lado, efeito mínimo de ${REGRAS.efeitoMin}x e vencedor não mais velho que o perdedor.</p>
+      ${achados}
+      ${descartados ? `<h2 style="margin-top:1rem;font-size:.9rem">Descartados (e por quê)</h2>${descartados}` : ''}
+    </div>
+
+    ${tabelaComparacao('Duração', comparar(maduros, (e) => faixa(e.video?.durationSec)), `A alavanca mais forte encontrada até agora. O orçamento de palavras foi corrigido em ${DUR_EM}; só os shorts a partir dessa data nascem dentro da faixa.`)}
+    ${tabelaComparacao('Educativo x notícia', comparar(maduros, (e) => (e.educativo == null ? null : e.educativo ? 'educativo' : 'notícia')), 'Comparável sem ressalva: os dois lados têm a mesma idade e a mesma duração medianas.')}
+    ${tabelaComparacao(`Voz da narração · só shorts de ${BANDA}`, comparar(naBanda, (e) => e.video?.ttsVoice), notaBanda)}
+    ${tabelaComparacao(`Convite para se inscrever · só shorts de ${BANDA}`, comparar(naBanda, (e) => (e.video?.comCta == null ? null : e.video.comCta ? 'com CTA' : 'sem CTA')), `${notaBanda} Sem esse controle o CTA aparenta 1,7x de vantagem, que é só o efeito de ele alongar o vídeo.`)}
+    ${tabelaComparacao('Formato do roteiro', comparar(maduros, (e) => e.formato))}
+
+    <div class="box">
+      <h2>Como ler esta página</h2>
+      <ul class="muted small" style="margin:.2rem 0 0;padding-left:1.1rem;line-height:1.7">
+        <li><strong>Mediana, não média.</strong> Um vídeo viral de 1.200 views distorce a média do canal inteiro; a mediana mostra o short típico.</li>
+        <li><strong>Views comparam mal.</strong> Use-as só dentro de uma mesma tabela, onde a coluna "idade" mostra se os lados são comparáveis.</li>
+        <li><strong>Retenção acima de 100% é normal</strong> no Shorts: quem assiste em loop conta mais de uma vez.</li>
+        <li><strong>Linha sem retenção ("—")</strong> é vídeo cujo Analytics ainda não processou, não retenção zero.</li>
+        <li><strong>Um aviso laranja numa tabela</strong> significa que aquele resultado <em>não</em> está sendo aplicado pelo loop, e explica o motivo.</li>
+      </ul>
+    </div>`;
+}
+
+(async () => {
+  try {
+    const [pub, apr] = await Promise.all([
+      carregar('published.json'),
+      carregar('aprendizado.json').catch(() => ({ achados: [], descartados: [] })),
+    ]);
+    render(Array.isArray(pub) ? pub : [], apr);
+  } catch (e) {
+    document.getElementById('main').innerHTML =
+      `<div class="box"><h2>Não deu para carregar</h2><p class="muted">${esc(e.message)}</p>
+       <p class="muted small">Esta página lê <code>shorts-automation/data/published.json</code>. Se você abriu o arquivo direto do disco (<code>file://</code>), o navegador bloqueia a leitura — abra pela URL do site.</p></div>`;
+  }
+})();
+</script>
+</body>
+</html>
