@@ -95,6 +95,10 @@ async function main() {
   // Loop de retroalimentação: o que o modelo controla vai como orientação no
   // prompt; o que só o pipeline controla é aplicado aqui, na config do ciclo.
   const ajuste = ajustes(aprendizado, config);
+  if (ajuste.educativoRate != null) {
+    log(`Aprendizado: taxa de educativo ${config.educativo?.rate ?? 0.25} -> ${ajuste.educativoRate}.`);
+    config.educativo = { ...(config.educativo || {}), rate: ajuste.educativoRate };
+  }
   if (ajuste.ctaRate != null) {
     log(`Aprendizado: taxa de CTA ${config.cta?.subscribeRate ?? 0.4} -> ${ajuste.ctaRate}.`);
     config.cta = { ...(config.cta || {}), subscribeRate: ajuste.ctaRate };
