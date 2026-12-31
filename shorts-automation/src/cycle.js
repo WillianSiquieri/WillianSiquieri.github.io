@@ -165,6 +165,8 @@ async function main() {
     educativo,
     // Achados do loop de retroalimentação, medidos no próprio canal.
     aprendizado,
+    // Entra no orçamento de palavras: o CTA acrescenta ~7,7s de áudio.
+    ctaRate: config.cta?.subscribeRate ?? 0.4,
   });
   log(`${drafts.length} drafts gerados.`);
 
@@ -225,6 +227,17 @@ async function main() {
         descartados.push(`${id}: ${asm.reason}`);
         continue;
       }
+      // A duração pedida nunca era conferida depois, e por isso 60-75% dos
+      // shorts estouravam a própria faixa em silêncio por semanas. Agora o
+      // estouro aparece no log do run.
+      const teto = Math.max(...(String(entry.duracaoPedida || '').match(/\d+/g) || [0]).map(Number));
+      if (teto && asm.durationSec > teto) {
+        warn(
+          `Short ${id} saiu com ${asm.durationSec}s, acima dos ${teto}s pedidos (${entry.duracaoPedida}) — ` +
+            `roteiro de ${String(entry.script || '').trim().split(/\s+/).length} palavras.`
+        );
+      }
+
       // Guarda voz/ritmo/cortes: serve para o painel e para correlacionar
       // depois qual combinação de voz e formato retém mais.
       entry.video = {

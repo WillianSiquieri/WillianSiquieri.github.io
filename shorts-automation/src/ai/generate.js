@@ -152,11 +152,33 @@ const FORMATOS = [
 
 // Segundos não seguram o modelo; contagem de palavras sim. Converte "30–40s"
 // no número de palavras correspondente.
-function palavrasPara(duracao) {
-  const nums = String(duracao || '').match(/\d+/g)?.map(Number) || [];
-  if (!nums.length) return 95;
-  const seg = nums.reduce((a, b) => a + b, 0) / nums.length;
-  return Math.round((seg * 2.5) / 5) * 5;
+// Quantas palavras cabem na duração pedida.
+//
+// Media em 155 shorts publicados: a voz faz 2,24 palavras/segundo, e o CTA
+// acrescenta 7,7s de áudio que NÃO está no `script` (o texto do CTA é um campo
+// à parte). Com esses dois números o erro residual é 0,0s.
+//
+// O valor antigo aqui era 2,5 palavras/s e ignorava o CTA, o que inflava o
+// orçamento em ~30%: pedia-se 22-32s, o modelo escrevia 70 palavras e o vídeo
+// saía com 36s. Era por isso que 60-75% dos shorts estouravam a própria faixa,
+// e o achado mais forte do loop (até 30s rende 3,8x mais views) nunca chegava
+// a acontecer na prática.
+export const FALA_PALAVRAS_SEG = 2.24;
+const CTA_SEGUNDOS = 7.7;
+
+function palavrasPara(duracao, ctaRate = 0.4) {
+  const nums = String(duracao || '')
+    .match(/\d+/g)
+    ?.map(Number) || [];
+  if (!nums.length) return 45;
+  // Mira no terço inferior da faixa, não no meio: short curto rende mais.
+  const lo = Math.min(...nums);
+  const hi = Math.max(...nums);
+  const alvo = nums.length > 1 ? lo + (hi - lo) / 3 : lo;
+  // Nesta altura ainda não se sabe se ESTE short vai levar CTA (quem decide é
+  // wantsCta pelo id, já na montagem), então desconta-se o acréscimo esperado.
+  const sobra = Math.max(8, alvo - CTA_SEGUNDOS * ctaRate);
+  return Math.max(25, Math.round((sobra * FALA_PALAVRAS_SEG) / 5) * 5);
 }
 
 // Rotaciona por dia, para lotes consecutivos não repetirem a forma.
@@ -255,7 +277,7 @@ function outputToolSchema(count) {
 
 // O free tier da Groq limita ~8k tokens por minuto, então o prompt precisa ser
 // enxuto. `size` permite encolher ainda mais caso a API responda 413.
-function buildUserPrompt({ items, preferences, topPerformers, worstPerformers, count, niche, formats, educativo, aprendizado }, size = {}) {
+function buildUserPrompt({ items, preferences, topPerformers, worstPerformers, count, niche, formats, educativo, aprendizado, ctaRate }, size = {}) {
   // Achados do loop de retroalimentação (learn.js). Entram como fato medido, não
   // como preferência: são medianas do próprio canal, já controladas por
   // duração e idade.
@@ -341,17 +363,19 @@ em dois shorts deste lote:
 ${fs_
   .map(
     (f, i) =>
-      `Short ${i + offset} — "${f.nome}": ${f.estrutura} Duração: ${f.duracao}, ou seja ~${palavrasPara(f.duracao)} palavras no "script". ${f.fecho}`
+      `Short ${i + offset} — "${f.nome}": ${f.estrutura} Duração: ${f.duracao}, ou seja NO MÁXIMO ${palavrasPara(f.duracao, ctaRate)} palavras no "script". ${f.fecho}`
   )
   .join('\n')}
-A narração roda a ~2,5 palavras por segundo; roteiro longo demais estoura a
-duração do short. Varie também o comprimento das frases e o ritmo entre eles.
+A narração roda a ~2,2 palavras por segundo e ainda entra uma chamada no fim,
+então o limite de palavras acima é RÍGIDO: passar dele estoura a duração do
+short, e short curto rende muito mais. Conte as palavras antes de entregar.
+Varie o comprimento das frases e o ritmo entre eles.
 
 Selecione os ${count} melhores temas dentre as manchetes acima (evite os indesejados)
 e entregue os shorts via a ferramenta 'entregar_shorts'.`;
 }
 
-async function generateWithClaude({ items, preferences, topPerformers, count, niche, llm, prompt, formats, educativo, aprendizado }) {
+async function generateWithClaude({ items, preferences, topPerformers, count, niche, llm, prompt, formats, educativo, aprendizado, ctaRate }) {
   const { default: Anthropic } = await import('@anthropic-ai/sdk');
   const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
   const tool = outputToolSchema(count);
@@ -362,7 +386,7 @@ async function generateWithClaude({ items, preferences, topPerformers, count, ni
     system: systemPrompt({ prompt }),
     tools: [tool],
     tool_choice: { type: 'tool', name: tool.name },
-    messages: [{ role: 'user', content: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo, aprendizado }) }],
+    messages: [{ role: 'user', content: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo, aprendizado, ctaRate }) }],
   });
 
   const block = resp.content.find((b) => b.type === 'tool_use');
@@ -398,11 +422,11 @@ const GEMINI_DEFAULT_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-2
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Uma chamada a um modelo específico do Gemini.
-async function callGemini(model, { items, preferences, topPerformers, count, niche, prompt, formats, educativo, aprendizado }) {
+async function callGemini(model, { items, preferences, topPerformers, count, niche, prompt, formats, educativo, aprendizado, ctaRate }) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${process.env.GEMINI_API_KEY}`;
   const body = {
     system_instruction: { parts: [{ text: systemPrompt({ prompt }) }] },
-    contents: [{ role: 'user', parts: [{ text: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo, aprendizado }) }] }],
+    contents: [{ role: 'user', parts: [{ text: buildUserPrompt({ items, preferences, topPerformers, count, niche, formats, educativo, aprendizado, ctaRate }) }] }],
     generationConfig: { responseMimeType: 'application/json', responseSchema: geminiSchema(), temperature: 0.9, maxOutputTokens: 4096 },
   };
   const res = await fetch(url, {
