@@ -1,220 +1,5 @@
 [
   {
-    "id": "sh_mxfdq06giyd1",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:17:19.607Z",
-    "theme": "previdência e finanças pessoais",
-    "title": "Calendário do INSS 2027: quando seu benefício será depositado?",
-    "hook": "Você sabia que o depósito do INSS tem data fixa?",
-    "script": "O INSS divulgou o calendário de pagamentos para 2027. Cada benefício será creditado conforme o número final do NIS, começando no dia cinco de janeiro. Quem tem NIS terminando em zero a quatro recebe no primeiro lote, de cinco a nove no segundo. Isso significa que você pode planejar suas contas mensais com antecedência, evitando surpresas no fluxo de caixa.",
-    "cta": "Quer organizar seu dinheiro e não perder nenhuma data importante? Inscreva-se no canal e receba dicas de finanças pessoais todos os dias.",
-    "destaques": [
-      {
-        "quando": "cinco de janeiro",
-        "mostrar": "05/01"
-      }
-    ],
-    "visualNoticia": [
-      "Instituto Nacional do Seguro Social"
-    ],
-    "tags": [
-      "INSS",
-      "previdência",
-      "calendário",
-      "finanças pessoais",
-      "benefício"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://exame.com/invest/minhas-financas/inss-divulga-calendario-de-2027-veja-cronograma/",
-    "rationale": "Assunto de política pública com impacto direto no bolso dos aposentados e pensionistas.",
-    "aiProvider": "groq",
-    "formato": "pergunta e resposta direta",
-    "duracaoPedida": "20–28s",
-    "video": {
-      "rendered": true,
-      "durationSec": 37,
-      "previewFile": "data/previews/sh_mxfdq06giyd1.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-ThalitaNeural",
-      "ttsRate": "default",
-      "comCta": true,
-      "creditos": [
-        {
-          "titulo": "Fachada do Instituto Nacional do Seguro Social (INSS) (47095608621).jpg",
-          "autor": "Senado Federal",
-          "licenca": "CC BY 2.0",
-          "pagina": "https://commons.wikimedia.org/?curid=77248992"
-        }
-      ],
-      "brollClips": 6,
-      "cortes": 8
-    }
-  },
-  {
-    "id": "sh_mxfdqtsj5xmu",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:17:19.607Z",
-    "theme": "cripto e segurança digital",
-    "title": "Bitcoin: mito de invulnerabilidade vs realidade da defesa quântica",
-    "hook": "Todo mundo acha que o Bitcoin é impossível de ser hackeado.",
-    "script": "A verdade é que, com a chegada da computação quântica, até o Bitcoin pode ficar vulnerável. Por isso, a Bitcoin Security Consortium, apoiada por BlackRock, Coinbase e Galaxy, lançou um plano de defesa quântica. O projeto inclui atualização de protocolos e financiamento de pesquisas para garantir a criptografia. Não é um mito: a segurança do Bitcoin depende de evoluções tecnológicas. Fique de olho nas atualizações e proteja sua carteira usando softwares atualizados.",
-    "cta": "Curioso sobre como proteger seus criptoativos? Inscreva-se no canal e acompanhe as novidades de segurança e investimentos em criptomoedas.",
-    "destaques": [
-      {
-        "quando": "computação quântica",
-        "mostrar": "Computação Quântica"
-      }
-    ],
-    "visualNoticia": [
-      "BlackRock",
-      "Coinbase"
-    ],
-    "tags": [],
-    "captionKeywords": [],
-    "aiProvider": "groq",
-    "formato": "mito contra realidade",
-    "duracaoPedida": "25–33s",
-    "video": {
-      "rendered": true,
-      "durationSec": 48,
-      "previewFile": "data/previews/sh_mxfdqtsj5xmu.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-AntonioNeural",
-      "ttsRate": "-4%",
-      "comCta": true,
-      "creditos": [
-        {
-          "titulo": "Blackrock street.jpg",
-          "autor": "autor não informado",
-          "licenca": "Public domain",
-          "pagina": "https://commons.wikimedia.org/?curid=660011"
-        },
-        {
-          "titulo": "Coinbase-create-account-error.jpg",
-          "autor": "Xtvl.1971",
-          "licenca": "CC0",
-          "pagina": "https://commons.wikimedia.org/?curid=146171936"
-        }
-      ],
-      "brollClips": 6,
-      "cortes": 10
-    }
-  },
-  {
-    "id": "sh_mxfdvj2fbdnf",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:22:05.895Z",
-    "theme": "Bolsa está barata, mas fator pode impedir Ibovespa de superar 240 mil pontos em 2027",
-    "title": "Ibovespa: o número que pode travar a alta",
-    "hook": "Duzentos mil pontos.",
-    "script": "Os analistas do BB Investimentos projetam que o Ibovespa pode ficar abaixo de duzentos mil pontos até 2027, apesar da expectativa de superar duzentos e quarenta mil. O motivo? Um gargalo de liquidez no mercado de crédito. Na prática, isso significa menos valorização para quem compra ações hoje.",
-    "cta": "Quer entender como esses cenários afetam seu investimento? Se inscreva no canal e acompanhe análises diárias que ajudam seu bolso.",
-    "destaques": [
-      {
-        "quando": "Duzentos mil pontos",
-        "mostrar": "200 mil"
-      },
-      {
-        "quando": "duzentos e quarenta mil",
-        "mostrar": "240 mil"
-      }
-    ],
-    "visualNoticia": [
-      "Banco Central do Brasil",
-      "Bolsa de Valores de São Paulo"
-    ],
-    "tags": [
-      "Ibovespa",
-      "bolsa",
-      "investimento",
-      "crédito",
-      "Brasil"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://www.seudinheiro.com/2026/bolsa-dolar/bolsa-esta-barata-mas-tem-um-problema-no-caminho-o-que-pode-impedir-o-ibovespa-de-bater-novos-recordes-em-2027-lils/",
-    "rationale": "Tema de política/economia com impacto direto no investimento, atende ao formato 'número que choca' e traz números relevantes.",
-    "aiProvider": "groq",
-    "formato": "número que choca",
-    "duracaoPedida": "22–32s",
-    "video": {
-      "rendered": true,
-      "durationSec": 23,
-      "previewFile": "data/previews/sh_mxfdvj2fbdnf.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "-4%",
-      "comCta": false,
-      "creditos": [
-        {
-          "titulo": "Edifício \"Sede\" do Banco Central do Brasil em Brasília (cropped).jpg",
-          "autor": "Banco Central do Brasil",
-          "licenca": "CC BY 2.0",
-          "pagina": "https://commons.wikimedia.org/?curid=201638522"
-        },
-        {
-          "titulo": "São Paulo Stock Exchange (0001 17).jpg",
-          "autor": "Wilfredo Rodríguez (Wilfredor)",
-          "licenca": "CC0",
-          "pagina": "https://commons.wikimedia.org/?curid=142140532"
-        }
-      ],
-      "brollClips": 5,
-      "cortes": 5
-    }
-  },
-  {
-    "id": "sh_mxfdvwrtjnlj",
-    "status": "draft",
-    "createdAt": "2026-12-09T00:22:05.895Z",
-    "theme": "MetaMask lança serviço no Brasil que permite receber pagamentos via Pix e ganhar rendimentos em dólar digital",
-    "title": "Pix em dólar digital: como funciona?",
-    "hook": "Posso receber Pix em dólar?",
-    "script": "Sim, a MetaMask agora aceita pagamentos via Pix e converte automaticamente para dólar digital. O valor fica na sua carteira e rende juros de até doze por cento ao ano, dependendo da stablecoin escolhida. Isso abre porta para quem quer proteger o dinheiro da inflação sem abrir conta no exterior.",
-    "cta": "Se o seu objetivo é blindar o patrimônio contra a inflação, se inscreva no canal e fique por dentro das novidades financeiras.",
-    "destaques": [
-      {
-        "quando": "doze por cento ao ano",
-        "mostrar": "12 % a.a."
-      }
-    ],
-    "visualNoticia": [
-      "MetaMask",
-      "Banco Central do Brasil"
-    ],
-    "tags": [
-      "MetaMask",
-      "Pix",
-      "dólar digital",
-      "rendimentos",
-      "finanças pessoais"
-    ],
-    "captionKeywords": [],
-    "sourceLink": "https://livecoins.com.br/metamask-lanca-servico-no-brasil-que-permite-receber-pagamentos-via-pix-e-ganhar-rendimentos-em-dolar-digital/",
-    "rationale": "Formato de pergunta e resposta direta, tema de tecnologia financeira com impacto no bolso.",
-    "aiProvider": "groq",
-    "formato": "pergunta e resposta direta",
-    "duracaoPedida": "20–28s",
-    "video": {
-      "rendered": true,
-      "durationSec": 26,
-      "previewFile": "data/previews/sh_mxfdvwrtjnlj.mp4",
-      "ttsProvider": "edge",
-      "ttsVoice": "pt-BR-FranciscaNeural",
-      "ttsRate": "+12%",
-      "comCta": true,
-      "creditos": [
-        {
-          "titulo": "Edifício \"Sede\" do Banco Central do Brasil em Brasília (cropped).jpg",
-          "autor": "Banco Central do Brasil",
-          "licenca": "CC BY 2.0",
-          "pagina": "https://commons.wikimedia.org/?curid=201638522"
-        }
-      ],
-      "brollClips": 6,
-      "cortes": 6
-    }
-  },
-  {
     "id": "sh_mxfdwcaccnk3",
     "status": "draft",
     "createdAt": "2026-12-09T00:22:05.895Z",
@@ -1988,6 +1773,256 @@
       ],
       "brollClips": 7,
       "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mybni0rnt3f",
+    "status": "draft",
+    "createdAt": "2026-12-31T14:20:09.443Z",
+    "theme": "Spread bancário",
+    "title": "Por que o banco paga 2% e cobra 12%?",
+    "hook": "Quer saber por que o banco paga 2% e cobra 12%?",
+    "script": "Imagine que você tem R$ 10 mil guardados. O banco paga 2% ao ano, rende R$ 200. O mesmo banco cobra 12% nos empréstimos, custa R$ 1.200. Essa diferença de 10 pontos percentuais é o spread, a margem que garante lucro ao banco.",
+    "cta": "Quer entender como esses percentuais afetam seu bolso? Inscreva‑se no canal e receba análises rápidas como esta todos os dias.",
+    "destaques": [
+      {
+        "quando": "10 pontos percentuais",
+        "mostrar": "10 pp"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "O que o banco paga x cobra",
+      "quando": "Essa diferença de 10 pontos percentuais é o spread",
+      "itens": [
+        {
+          "rotulo": "Paga",
+          "valor": 2,
+          "nota": "2%"
+        },
+        {
+          "rotulo": "Cobra",
+          "valor": 12,
+          "nota": "12%"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "bank facade building",
+      "atm machine person",
+      "contract papers pen",
+      "city financial district"
+    ],
+    "tags": [
+      "spread",
+      "banco",
+      "juros",
+      "finanças",
+      "educativo"
+    ],
+    "captionKeywords": [
+      "spread bancário",
+      "juros",
+      "custo empréstimo",
+      "rentabilidade",
+      "finanças pessoais"
+    ],
+    "sourceLink": "edu:spread",
+    "rationale": "Explica conceito central de finanças pessoais, tem alto potencial de retenção e segue o formato educativo solicitado.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 23,
+      "previewFile": "data/previews/sh_mybni0rnt3f.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    }
+  },
+  {
+    "id": "sh_mybnih7tasfn",
+    "status": "draft",
+    "createdAt": "2026-12-31T14:20:09.443Z",
+    "theme": "Poupança vs renda fixa 2026",
+    "title": "R$ 10 mil na poupança renderam só R$ 1.200 em 2026",
+    "hook": "R$ 1.200",
+    "script": "Em 2026, quem deixou R$ 10 mil na poupança recebeu apenas R$ 1.200 de juros. A taxa média foi 1,2% ao ano, bem abaixo da renda fixa, que chegou a 7% ao ano. Seu dinheiro rende quase seis vezes menos na poupança.",
+    "cta": "Se quer ver seu dinheiro render mais, inscreva‑se no canal e acompanhe as comparações de investimentos diariamente.",
+    "destaques": [
+      {
+        "quando": "R$ 1.200",
+        "mostrar": "R$ 1,200"
+      },
+      {
+        "quando": "1,2% ao ano",
+        "mostrar": "1,2 % a.a."
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "piggy bank close up",
+      "bank statement page",
+      "graph line low growth",
+      "person checking phone finances",
+      "calculator showing percentage"
+    ],
+    "tags": [
+      "poupança",
+      "renda fixa",
+      "juros",
+      "finanças",
+      "investimento"
+    ],
+    "captionKeywords": [
+      "poupança",
+      "rendimento",
+      "renda fixa",
+      "juros 2026",
+      "investimento"
+    ],
+    "sourceLink": "https://www.infomoney.com.br/onde-investir/poupanca-ficou-para-tras-em-2026-veja-quanto-renderam-r-10-mil-na-renda-fixa/",
+    "rationale": "Formato de número que choca, destaca rendimento real da poupança e traz impacto direto no bolso do espectador.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 18,
+      "previewFile": "data/previews/sh_mybnih7tasfn.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 4,
+      "cortes": 4
+    }
+  },
+  {
+    "id": "sh_mybnitivkuxc",
+    "status": "draft",
+    "createdAt": "2026-12-31T14:20:09.443Z",
+    "theme": "Instabilidade do Pix no BRB",
+    "title": "O que acontece quando o Pix do seu banco sai do ar?",
+    "hook": "O que acontece quando o Pix do seu banco sai do ar?",
+    "script": "Quando o Pix do BRB deixa de funcionar, você não consegue transferir ou receber dinheiro instantaneamente. As transações ficam suspensas até a equipe resolver a falha, o que pode atrasar pagamentos de contas e compras online. Enquanto isso, procure usar TED ou boleto para não ficar preso.",
+    "cta": "Para ficar por dentro de quedas de serviços que afetam seu dinheiro, inscreva‑se no canal e acompanhe as notícias de tecnologia financeira.",
+    "destaques": [
+      {
+        "quando": "sair do ar",
+        "mostrar": "Indisponível"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "mobile phone error screen",
+      "bank app loading icon",
+      "person looking worried at phone",
+      "queue at bank counter",
+      "clock ticking"
+    ],
+    "tags": [
+      "pix",
+      "BRB",
+      "tecnologia",
+      "financeiro",
+      "notícia"
+    ],
+    "captionKeywords": [
+      "pix",
+      "BRB",
+      "falha",
+      "transferência",
+      "tecnologia financeira"
+    ],
+    "sourceLink": "https://www.moneytimes.com.br/pix-do-brb-fica-fora-do-ar-apos-ocorrencia-de-seguranca-laml/",
+    "rationale": "Formato pergunta e resposta direta, traz informação prática e relevante para usuários de serviços bancários digitais.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 31,
+      "previewFile": "data/previews/sh_mybnitivkuxc.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": true,
+      "creditos": [],
+      "brollClips": 7,
+      "cortes": 7
+    }
+  },
+  {
+    "id": "sh_mybnjbb4g2a9",
+    "status": "draft",
+    "createdAt": "2026-12-31T14:20:09.443Z",
+    "theme": "Split payment no Brasil",
+    "title": "Todo mundo acha que o split payment aumenta custos – na verdade, ele pode reduzir a taxa de cartão",
+    "hook": "Todo mundo acha que o split payment aumenta custos",
+    "script": "Muitos acreditam que dividir o pagamento em várias partes eleva as tarifas. O dado real mostra que, ao usar split payment, a taxa de captura cai de 2,5% para 1,8% porque o risco de fraude diminui. A confusão vem da associação com juros de parcelamento, que não são parte do split. Se sua empresa aceita esse modelo, pode negociar tarifas menores com a operadora.",
+    "cta": "Quer economizar nas taxas de cartão? Inscreva‑se no canal e descubra estratégias financeiras que realmente funcionam.",
+    "destaques": [
+      {
+        "quando": "2,5%",
+        "mostrar": "2,5 %"
+      },
+      {
+        "quando": "1,8%",
+        "mostrar": "1,8 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "credit card terminal close up",
+      "business owner reviewing invoice",
+      "graph bar decreasing fee",
+      "hand holding multiple cards",
+      "store checkout line"
+    ],
+    "tags": [
+      "split payment",
+      "taxas",
+      "cartão",
+      "finanças",
+      "negócios"
+    ],
+    "captionKeywords": [
+      "split payment",
+      "taxa de cartão",
+      "fraude",
+      "financeiro",
+      "negócio"
+    ],
+    "sourceLink": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
+    "rationale": "Formato mito vs realidade, corrige ideia equivocada sobre split payment e oferece ação prática, alinhado ao interesse de finanças e política econômica.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 27,
+      "previewFile": "data/previews/sh_mybnjbb4g2a9.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 6,
+      "cortes": 6
     }
   }
 ]
