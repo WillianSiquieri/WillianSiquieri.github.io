@@ -103,6 +103,32 @@ export function analisar(publicados) {
           itens: maduros.filter((e) => faixaDuracao(e.video?.durationSec) === f),
         }));
 
+    // A estratificação por duração protege do confundidor mas custa amostra:
+    // com 4 shorts/dia cada faixa fica pequena e o achado morre no mínimo de
+    // amostra. Foi o que aconteceu com "educativo" — pior em TODAS as faixas
+    // (13x27,5 / 8x16 / 6,5x7,5) e invisível ao loop, porque por faixa a
+    // amostra era 5, 9 e 4.
+    //
+    // Quando os braços já estão equilibrados em duração, não há o que
+    // controlar, e aí a comparação global é legítima — e tem a amostra inteira.
+    if (!v.global) {
+      const equilibrado = (() => {
+        const braços = new Map();
+        for (const e of maduros) {
+          const k = v.valor(e);
+          if (k == null || e.video?.durationSec == null) continue;
+          if (!braços.has(k)) braços.set(k, []);
+          braços.get(k).push(e.video.durationSec);
+        }
+        const durs = [...braços.values()].filter((d) => d.length >= REGRAS.minPorBraco).map((d) => mediana(d));
+        if (durs.length < 2) return false;
+        // Nenhuma faixa de duração desequilibrada entre os braços: no máximo
+        // 15% de diferença entre a maior e a menor duração mediana.
+        return Math.max(...durs) / Math.min(...durs) <= 1.15;
+      })();
+      if (equilibrado) conjuntos.unshift({ contexto: null, itens: maduros, equilibrado: true });
+    }
+
     let melhorAchado = null;
     let teveComparacao = false;
     for (const { contexto, itens } of conjuntos) {
@@ -165,6 +191,17 @@ export function orientacoes(aprendizado) {
  */
 export function ajustes(aprendizado, config) {
   const out = {};
+  const edu = (aprendizado?.achados || []).find((a) => a.variavel === 'educativo');
+  if (edu) {
+    const atual = config?.educativo?.rate ?? 0.25;
+    const passo = edu.melhor.braco === 'educativo' ? 0.05 : -0.05;
+    // Piso de 0,10 e não 0: o conteúdo educativo foi pedido explicitamente, e
+    // o loop pode ajustar a dose, não extinguir a ideia. Teto de 0,35 para o
+    // canal não virar só aula.
+    const alvo = Math.min(0.35, Math.max(0.1, Number((atual + passo).toFixed(2))));
+    if (alvo !== atual) out.educativoRate = alvo;
+  }
+
   const cta = (aprendizado?.achados || []).find((a) => a.variavel === 'cta');
   if (cta) {
     const atual = config?.cta?.subscribeRate ?? 0.4;
