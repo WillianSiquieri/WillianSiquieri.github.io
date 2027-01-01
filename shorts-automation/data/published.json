@@ -9297,5 +9297,253 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2027-01-01T05:14:23.164Z"
+  },
+  {
+    "id": "sh_mycnpw1s8dcf",
+    "status": "published",
+    "createdAt": "2027-01-01T07:14:02.752Z",
+    "theme": "educativo",
+    "title": "Quanto você precisa guardar antes de começar a investir?",
+    "hook": "Quer saber quanto dinheiro deve ter guardado antes de começar a investir?",
+    "script": "Para investir, recomenda‑se uma reserva de emergência. Guarde entre três e seis meses de despesas. Se sua conta mensal é dois mil reais, o mínimo é seis mil reais, e o ideal doze mil reais. Assim, imprevistos não vão mexer nos seus investimentos.",
+    "cta": "Quer aprender mais sobre como organizar seu dinheiro? Se inscreva no canal e receba dicas práticas todos os dias.",
+    "destaques": [
+      {
+        "quando": "três e seis meses",
+        "mostrar": "3‑6 meses"
+      },
+      {
+        "quando": "seis mil reais",
+        "mostrar": "R$ 6 mil"
+      },
+      {
+        "quando": "doze mil reais",
+        "mostrar": "R$ 12 mil"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Meses de gasto guardados",
+      "quando": "Se sua conta mensal é dois mil reais, o mínimo é seis mil reais, e o ideal doze mil reais",
+      "itens": [
+        {
+          "rotulo": "Mínimo",
+          "valor": 6000,
+          "nota": "R$ 6 mil"
+        },
+        {
+          "rotulo": "Ideal",
+          "valor": 12000,
+          "nota": "R$ 12 mil"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "piggy bank coins",
+      "car repair garage",
+      "hospital corridor",
+      "family kitchen table"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "edu:reserva-emergencia",
+    "rationale": "Tema educativo que responde à pergunta central do short, inclui exemplo numérico e gráfico, atende ao formato solicitado e foca no impacto direto no bolso do espectador.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 20,
+      "previewFile": "data/previews/sh_mycnpw1s8dcf.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "+6%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 4,
+      "cortes": 4
+    },
+    "youtubeId": "H_qwBmgr6xE",
+    "previewUrl": "https://youtube.com/shorts/H_qwBmgr6xE",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-01T07:14:02.752Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mycnqfkdiy2u",
+    "status": "published",
+    "createdAt": "2027-01-01T07:14:02.752Z",
+    "theme": "politica",
+    "title": "Calendário do IPVA 2027: o que muda nas datas e descontos?",
+    "hook": "O calendário do IPVA mudou em 21 estados, e isso pode mexer no seu bolso.",
+    "script": "Antes, cada estado tinha data única, muitas vezes no início do ano. Agora, 21 estados publicaram calendário com prazos diferentes e descontos para quem paga até a data de vencimento. Quem paga cedo economiza até cinco por cento. Fique de olho na data do seu estado para não perder a vantagem.",
+    "cta": "Quer saber como economizar nos impostos? Se inscreva no canal e acompanhe as novidades que afetam seu dinheiro.",
+    "destaques": [
+      {
+        "quando": "cinco por cento",
+        "mostrar": "▼ 5 %"
+      },
+      {
+        "quando": "21 estados",
+        "mostrar": "21 estados"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "car license plate close up",
+      "government office building exterior",
+      "calendar page with highlighted dates",
+      "person paying bill on laptop"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://g1.globo.com/carros/noticia/2027/01/01/ipva-2027-calendario.ghtml",
+    "rationale": "Formato antes e depois sobre mudança de calendário do IPVA, assunto de política com impacto direto nos custos dos motoristas, dentro do limite de palavras e duração.",
+    "aiProvider": "groq",
+    "formato": "antes e depois",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 24,
+      "previewFile": "data/previews/sh_mycnqfkdiy2u.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "FJLmAHQqDw8",
+    "previewUrl": "https://youtube.com/shorts/FJLmAHQqDw8",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-01T07:14:02.752Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mycnqvwr3ith",
+    "status": "published",
+    "createdAt": "2027-01-01T07:14:02.752Z",
+    "theme": "politica",
+    "title": "Tarifa de 15% no cobre: quem ganha e quem perde nos EUA?",
+    "hook": "EUA acabou de colocar 15% de tarifa no cobre importado.",
+    "script": "O governo dos Estados Unidos impôs 15% de tarifa sobre cobre refinado importado. Quem ganha são os produtores domésticos, que veem a demanda interna subir. Quem perde são as indústrias que usam cobre, como construção e eletrônicos, que terão custos mais altos. Você sente o aumento nos preços dos produtos?",
+    "cta": "Quer entender como decisões políticas afetam o preço dos produtos que você compra? Se inscreva no canal e fique por dentro das mudanças que mexem no seu bolso.",
+    "destaques": [
+      {
+        "quando": "15% de tarifa",
+        "mostrar": "15 %"
+      }
+    ],
+    "visualNoticia": [
+      "Donald Trump portrait"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "copper wire coil close up",
+      "shipping container at port",
+      "factory workers with machinery",
+      "consumer looking at price tag"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
+    "rationale": "Formato quem ganha quem perde, aborda tarifa de cobre, tema político‑econômico com efeito direto nos custos ao consumidor.",
+    "aiProvider": "groq",
+    "formato": "quem ganha e quem perde",
+    "duracaoPedida": "28–35s",
+    "video": {
+      "rendered": true,
+      "durationSec": 25,
+      "previewFile": "data/previews/sh_mycnqvwr3ith.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "default",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Donald Trump official portrait (cropped).jpg",
+          "autor": "Shealeah Craighead",
+          "licenca": "Public domain",
+          "pagina": "https://commons.wikimedia.org/?curid=63769676"
+        }
+      ],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "FXlQ8WW2_zY",
+    "previewUrl": "https://youtube.com/shorts/FXlQ8WW2_zY",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-01T07:14:02.752Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mycnrfmth785",
+    "status": "published",
+    "createdAt": "2027-01-01T07:14:02.752Z",
+    "theme": "criptomoedas",
+    "title": "As 11 tendências que vão dominar as criptomoedas em 2027",
+    "hook": "Veja as 11 tendências que vão moldar o mercado de cripto em 2027.",
+    "script": "Primeiro, o Bitcoin volta a subir, ultrapassando a marca de quarenta mil dólares. Segundo, as stablecoins ganham regulamentação global, trazendo mais segurança. Terceiro, as finanças descentralizadas crescem em volume, atraindo investidores institucionais. Por fim, a adoção de pagamentos em cripto acelera nos varejistas. Fique atento, porque essas mudanças podem impactar seu portfólio nos próximos meses.",
+    "cta": "Quer acompanhar as novidades que podem mudar seu investimento em cripto? Se inscreva no canal e receba análises diárias.",
+    "destaques": [
+      {
+        "quando": "quarenta mil dólares",
+        "mostrar": "US$ 40 mil"
+      },
+      {
+        "quando": "11 tendências",
+        "mostrar": "11"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin logo digital",
+      "stablecoin symbol chart",
+      "decentralized finance app interface",
+      "retail store with crypto payment sign"
+    ],
+    "tags": [],
+    "captionKeywords": [],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/11-tendencias-que-devem-dominar-o-mercado-de-criptomoedas-em-2027/",
+    "rationale": "Linha do tempo rápida que resume tendências cripto, atende ao formato solicitado e destaca números relevantes para o público de finanças.",
+    "aiProvider": "groq",
+    "formato": "linha do tempo rápida",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 37,
+      "previewFile": "data/previews/sh_mycnrfmth785.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 8,
+      "cortes": 8
+    },
+    "youtubeId": "3dLohn89b80",
+    "previewUrl": "https://youtube.com/shorts/3dLohn89b80",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-01T07:14:02.752Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
