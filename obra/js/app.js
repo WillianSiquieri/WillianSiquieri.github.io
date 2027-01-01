@@ -98,11 +98,11 @@ const telas = {
     const passo = Math.ceil(meses.length / 6);
     const ROT = { concluida: 'Concluída', atrasada: 'Atrasada', andamento: 'Em andamento', comecar: 'Era para ter começado', fazer: 'A fazer' };
     return html`${titulo('Andamento da obra', `${l.filter((x) => x.progresso >= 100).length} de ${plural(l.length, 'etapa concluída', 'etapas concluídas')}`, bt('etapa', 'Nova etapa', { cls: 'b p', ic: 'mais' }))}
-    <section class="faixa-azul">${trena()}</section>
+    <section class="faixa-cor">${trena()}</section>
     ${l.length ? html`<div class="gantt">${tot > 0 && html`<div class="eixo" aria-hidden="true"><div>${meses.filter((_, i) => i % passo === 0).map((m) => html`<span style="left:${pos(m)}%">${fmtData(m, { month: 'short' })}</span>`)}</div></div>`}
     ${l.map((x) => { const st = N.situacao(x), ok = tot && x.inicio && x.fim; return html`<article class="etapa ${st}"><button type="button" class="corpo" data-a="etapa" data-id="${x.id}"><span>${x.nome}</span><small>${ROT[st]}${x.inicio && ` · ${fmtData(x.inicio)}${x.fim ? ` a ${fmtData(x.fim)}` : ''}`}${nomeForn(x.fornecedorId) && ' · ' + nomeForn(x.fornecedorId)}</small></button>
       <div class="tempo">${ok ? html`<span class="bar" style="left:${pos(x.inicio)}%;width:${(N.entre(x.inicio, x.fim) + 1) / tot * 100}%"><i style="width:${x.progresso}%"></i></span>` : html`<small>Sem datas: toque na etapa para marcar</small>`}${ok && h >= a && h <= b && html`<i class="agora" style="left:${pos(h)}%"></i>`}</div>
-      <span class="faixa"><input type="range" min="0" max="100" step="5" value="${x.progresso}" data-c="progresso" data-id="${x.id}" aria-label="Andamento de ${x.nome}"><output>${x.progresso}%</output></span></article>`; })}</div><p class="suave">O total é a média das etapas. A linha vermelha marca hoje.</p>` : vazio('Nenhuma etapa', 'Divida a obra em partes, como demolição, elétrica e pintura.', bt('etapa', 'Nova etapa', { ic: 'mais' }))}`;
+      <span class="faixa"><input type="range" min="0" max="100" step="5" value="${x.progresso}" data-c="progresso" data-id="${x.id}" aria-label="Andamento de ${x.nome}"><output>${x.progresso}%</output></span></article>`; })}</div><p class="suave">O total é a média das etapas. A linha vertical marca hoje.</p>` : vazio('Nenhuma etapa', 'Divida a obra em partes, como demolição, elétrica e pintura.', bt('etapa', 'Nova etapa', { ic: 'mais' }))}`;
   },
 
   gastos() {
@@ -207,7 +207,7 @@ const CAMPOS_OBRA = [{ k: 'nome', l: 'Nome da obra', obr: true, ex: 'Nosso apart
 const conferirObra = (x) => { if (x.inicio && x.fim && x.fim < x.inicio) throw new Error('A entrega precisa ser depois do início.'); };
 function boasVindas() {
   if (app.querySelector('.bv')) return;
-  app.innerHTML = html`<div class="bv"><div class="lado-azul">${planta}<h1>Vamos organizar a sua obra</h1><p>Tarefas da semana, gastos, comparação de fornecedores e documentos num lugar só.</p></div>
+  app.innerHTML = html`<div class="bv"><div class="lado-cor">${planta}<h1>Vamos organizar a sua obra</h1><p>Tarefas da semana, gastos, comparação de fornecedores e documentos num lugar só.</p></div>
   <form data-f="comecar"><h2>Comece por aqui</h2>${campos([...CAMPOS_OBRA, { k: 'sug', l: 'Já trazer etapas e categorias comuns de reforma', t: 'sim', dica: cru(' Você pode mudar ou apagar tudo depois.') }], { sug: true })}<p class="msg" role="alert"></p><button class="b p">Criar a obra</button>
   <p class="suave">Já começou em outro aparelho? ${bt('conexao', 'Conecte este também', { cls: 'lk' })}. Quer ver antes? <a href="?exemplo">Abra um exemplo</a>.</p></form></div>`;
 }
