@@ -14,6 +14,7 @@ const D = {
   ant: 'M15 5l-7 7 7 7', prox: 'M9 5l7 7-7 7', fechar: 'M6 6l12 12M18 6 6 18', telefone: 'M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4c0 1-1 2-2 2C11 21 3 13 3 5c0-1 1-2 2-2z',
   anexo: 'M20 11l-8 8a5 5 0 0 1-7-7l9-9a3.5 3.5 0 0 1 5 5l-9 9a2 2 0 0 1-3-3l8-8', link: 'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1', nuvem: 'M7 18a4 4 0 0 1 0-8 5.5 5.5 0 0 1 10.5-1A4.5 4.5 0 0 1 17 18zM12 16v-5M10 13l2-2 2 2',
   Vistoriar: 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.5 15.5 21 21', 'Fechar fornecedor': 'M4 20h16M5 15c4-10 7-10 6-4s1 5 3 1 3-1 5-1', Comprar: 'M3 4h3l2 11h10l2-8H7M9 20h.01M17 20h.01', Pagar: 'M3 6h18v12H3zM3 10h18M7 15h3', Agendar: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v4l3 2', Resolver: 'M5 12l5 5L20 7',
+  conferir: 'M9 4h6v3H9zM9 5H5v16h14V5h-4M8 14l3 3 5-6',
   doc: 'M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6', imagem: 'M4 5h16v14H4zM4 16l5-5 4 4 2-2 5 4M15 9h.01',
 };
 export const icone = (n) => cru(`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${D[n] || D.Resolver}"/></svg>`);

@@ -93,7 +93,25 @@ export function situacao(e, dia = hoje()) {
   if (e.progresso > 0) return 'andamento';
   return e.inicio && e.inicio <= dia ? 'comecar' : 'fazer';
 }
-export const ordemEtapas = (l) => [...l].sort((a, b) => (a.inicio || '9999').localeCompare(b.inicio || '9999') || (a.ordem ?? 99) - (b.ordem ?? 99) || a.nome.localeCompare(b.nome));
+export const ordemEtapas = (l) => [...l].sort((a, b) => (a.inicio || a.fim || '9999').localeCompare(b.inicio || b.fim || '9999') || (a.ordem ?? 99) - (b.ordem ?? 99) || a.nome.localeCompare(b.nome));
+/* Dia de conferir um item: uma data própria, ou o começo/fim da etapa (sem etapa, da obra toda). */
+export function diaDeConferir(s, y) {
+  if (y.quando === 'data') return y.data || '';
+  if (y.quando !== 'inicio' && y.quando !== 'fim') return '';
+  const e = y.etapaId ? s.etapas.find((x) => x.id === y.etapaId) : s.config;
+  return e?.[y.quando] || '';
+}
+/* Aplica só os campos informados, sem mexer no resto do registro (marcações, anotações…). */
+export function remendar(s, remendos, agora) {
+  for (const c of COLECOES) for (const r of remendos?.[c] || []) {
+    const x = s[c].find((y) => y.id === r.id);
+    if (!x) continue; // foi apagado neste aparelho: continua apagado
+    Object.assign(x, r, { u: agora(x.u) });
+    if (x.etapaId && !s.etapas.some((e) => e.id === x.etapaId)) x.etapaId = '';
+  }
+  if (remendos?.config) s.config = { ...s.config, ...remendos.config, u: agora(s.config.u) };
+  return s;
+}
 /* Destaques de uma comparação; só valem quando há pelo menos dois para comparar. */
 export function destaques(props) {
   const melhor = (k, f) => { const v = props.map((p) => p[k]).filter((x) => x > 0); return v.length > 1 && new Set(v).size > 1 ? f(...v) : null; };

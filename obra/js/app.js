@@ -9,7 +9,7 @@ const e = () => S.estado;
 const achar = (col, id) => e()[col].find((x) => x.id === id);
 const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 const TIPOS = ['Vistoriar', 'Fechar fornecedor', 'Comprar', 'Pagar', 'Agendar', 'Resolver'];
-const TIPOS_ARQ = ['Contrato', 'Escopo', 'Planta', 'Orçamento', 'Nota fiscal', 'Foto', 'Garantia', 'Outro'];
+const TIPOS_ARQ = ['Contrato', 'Escopo', 'Cronograma', 'Planta', 'Orçamento', 'Nota fiscal', 'Foto', 'Garantia', 'Outro'];
 const ABAS = [['inicio', 'Início'], ['semana', 'Semana'], ['etapas', 'Etapas'], ['gastos', 'Gastos'], ['cotacoes', 'Cotações'], ['arquivos', 'Arquivos']];
 // Estado só da tela (filtros, semana visível).
 const v = { semana: N.segunda(hoje()), gStatus: '', gCat: '', gBusca: '', cVer: 'comparar', fBusca: '', aTipo: '', aBusca: '', tTipo: 'Resolver', tDia: '' };
@@ -44,6 +44,25 @@ function tarefa(t, { dia } = {}) {
 const pagamento = (g) => html`<li class="tar"><input type="checkbox" data-c="pago" data-id="${g.id}" ${g.pago && cru('checked')} aria-label="Marcar como pago: ${g.descricao}">
   <button type="button" class="corpo" data-a="gasto" data-id="${g.id}"><span>${g.descricao}</span><small>${icone('Pagar')}${g.data && g.data < hoje() ? 'Venceu' : 'Vence'} ${fmtData(g.data)}${nomeForn(g.fornecedorId) && ' · ' + nomeForn(g.fornecedorId)}</small></button><b class="num">${reais(g.valor)}</b></li>`;
 
+/* Conferências pendentes num intervalo de dias, juntas por etapa. */
+function aConferir(de, ate) {
+  const m = new Map();
+  for (const y of e().verificacoes) {
+    if (y.feito) continue;
+    const d = N.diaDeConferir(e(), y);
+    if (!d || d < de || d > ate) continue;
+    const k = d + '|' + (y.etapaId || ''); m.set(k, { dia: d, etapaId: y.etapaId || '', n: (m.get(k)?.n || 0) + 1 });
+  }
+  return [...m.values()].sort((a, b) => a.dia.localeCompare(b.dia));
+}
+const linhaConf = (g, dia) => html`<li class="marco"><a class="corpo" href="#etapas/${g.etapaId || 'geral'}"><span>${icone('conferir')}Conferir ${plural(g.n, 'item', 'itens')}: ${g.etapaId ? nomeEtapa(g.etapaId) : 'durante toda a obra'}</span>${dia && html`<small>${g.dia < hoje() ? 'Era para' : 'Até'} ${fmtData(g.dia, { weekday: 'short', day: 'numeric', month: 'short' })}</small>`}</a></li>`;
+/* O que começa, termina e precisa ser conferido num dia, uma linha por etapa. */
+function marcos(d) {
+  const conf = aConferir(d, d), n = (id) => conf.find((g) => g.etapaId === id)?.n || 0;
+  const l = N.ordemEtapas(e().etapas).map((x) => [[x.inicio === d && !(x.progresso > 0) && 'Começa', x.fim === d && x.progresso < 100 && 'Termina'].filter(Boolean).join(' e '), x]);
+  return [...l.filter(([t, x]) => t || n(x.id)).map(([t, x]) => html`<li class="marco"><a class="corpo" href="#etapas/${x.id}"><span>${icone(t ? 'etapas' : 'conferir')}${t || 'Conferir'}: ${x.nome}</span>${n(x.id) > 0 && html`<small>${plural(n(x.id), 'item', 'itens')} para conferir</small>`}</a></li>`), ...conf.filter((g) => !nomeEtapa(g.etapaId)).map((g) => linhaConf(g))];
+}
+
 const planta = cru(`<svg class="planta" viewBox="0 0 560 330" aria-hidden="true"><g class="piso"><path d="M20 20h210v130H20z"/></g><g class="movel"><path d="M44 44h70v34H44zM44 52h70M150 20h80v26h-80zM204 46v50h26M166 33h10M186 33h10M60 176h64v92H60zM60 196h64M68 181h20v10H68zM96 181h20v10H96zM300 44h34v72h-34zM300 56h34M352 62a22 22 0 1 0 44 0 22 22 0 1 0-44 0zM346 130h60v22h-60zM450 40h70v92h-70zM450 62h70M456 45h26v12h-26zM488 45h26v12h-26zM268 236h54v60h-54zM295 250a10 10 0 1 0 .1 0M350 276h24v20h-24zM362 262a9 11 0 1 0 .1 0M430 210h90v24h-90zM430 270h90v26h-90z"/></g><g class="parede"><path d="M20 20h520v290H20zM230 20v84M230 150H20M180 150v40M180 232v78M430 20v56M430 122v28h110M250 190h150v120M250 190v44M250 276v34M400 190h20M462 190h78"/></g><g class="porta"><path d="M230 104a46 46 0 0 1-46 46M180 190a42 42 0 0 0-42 42h42M430 76a46 46 0 0 0-46 46h46M250 234a42 42 0 0 0-42 42h42M420 190a42 42 0 0 1 42 42v-42"/></g></svg>`);
 
 function trena() {
@@ -57,17 +76,19 @@ function trena() {
 /* ---------- telas ---------- */
 const telas = {
   inicio() {
-    const s = e(), h = hoje(), r = N.resumo(s), fimSem = somarDias(N.segunda(h), 6);
+    const s = e(), h = hoje(), r = N.resumo(s), fimSem = somarDias(h, 7);
     const tar = s.tarefas.filter((t) => !t.feito && t.data && t.data <= fimSem).sort((a, b) => a.data.localeCompare(b.data));
     const pag = s.gastos.filter((g) => !g.pago && g.data).sort((a, b) => a.data.localeCompare(b.data)).slice(0, 4);
     const abertas = s.cotacoes.filter((c) => !c.escolhida);
     const et = N.ordemEtapas(s.etapas).filter((x) => ['andamento', 'atrasada', 'comecar'].includes(N.situacao(x)));
+    const conf = aConferir('', fimSem), prox = N.ordemEtapas(s.etapas).find((x) => x.inicio > h && !x.progresso);
     const falta = s.config.fim ? N.entre(h, s.config.fim) : null;
     return html`<section class="capa"><div class="txt"><h1>${s.config.nome}</h1>
       <p>${falta === null ? 'Defina a data de entrega nos ajustes para acompanhar o prazo.' : falta > 0 ? `${falta === 1 ? 'Falta 1 dia' : `Faltam ${falta} dias`} para a entrega, em ${fmtData(s.config.fim, { day: 'numeric', month: 'long' })}.` : falta === 0 ? 'A entrega é hoje.' : `A entrega era ${fmtData(s.config.fim, { day: 'numeric', month: 'long' })}.`}</p>${trena()}</div>${planta}</section>
     <div class="duas"><div>
-      <section><h2>Esta semana <a href="#semana">Ver a semana</a></h2>${tar.length ? html`<ul class="lista">${tar.map((t) => tarefa(t, { dia: true }))}</ul>` : vazio('Nada pendente esta semana', 'Anote o que precisa vistoriar, comprar ou fechar.', bt('tarefa', 'Nova tarefa', { ic: 'mais' }))}</section>
-      <section><h2>Etapas em curso <a href="#etapas">Ver todas</a></h2>${et.length ? html`<ul class="lista">${et.map((x) => html`<li><a class="corpo linha tres" href="#etapas/${x.id}"><span>${x.nome}</span><span class="barra"><i style="width:${x.progresso}%"></i></span><b class="num">${x.progresso}%</b></a></li>`)}</ul>` : html`<p class="suave">Nenhuma etapa começou ainda.</p>`}</section>
+      <section><h2>Próximos 7 dias <a href="#semana">Ver a semana</a></h2>${tar.length ? html`<ul class="lista">${tar.map((t) => tarefa(t, { dia: true }))}</ul>` : vazio('Nenhuma tarefa nos próximos 7 dias', 'Anote o que precisa vistoriar, comprar ou fechar.', bt('tarefa', 'Nova tarefa', { ic: 'mais' }))}</section>
+      ${conf.length > 0 && html`<section><h2>Conferir na obra</h2><ul class="lista">${conf.map((g) => linhaConf(g, true))}</ul></section>`}
+      <section><h2>Etapas em curso <a href="#etapas">Ver todas</a></h2>${et.length ? html`<ul class="lista">${et.map((x) => html`<li><a class="corpo linha tres" href="#etapas/${x.id}"><span>${x.nome}</span><span class="barra"><i style="width:${x.progresso}%"></i></span><b class="num">${x.progresso}%</b></a></li>`)}</ul>` : html`<p class="suave">${prox ? html`Nenhuma etapa em curso. A próxima é <a href="#etapas/${prox.id}">${prox.nome}</a>, ${fmtData(prox.inicio)}.` : 'Nenhuma etapa começou ainda.'}</p>`}</section>
     </div><div>
       <section class="din"><h2>Dinheiro <a href="#gastos">Ver gastos</a></h2>${dinheiro(r)}</section>
       <section><h2>Próximos pagamentos</h2>${pag.length ? html`<ul class="lista">${pag.map(pagamento)}</ul>` : html`<p class="suave">Nenhum pagamento em aberto.</p>`}</section>
@@ -79,15 +100,16 @@ const telas = {
     const s = e(), h = hoje(), ini = v.semana, dias = Array.from({ length: 7 }, (_, i) => somarDias(ini, i)), fim = dias[6];
     const atual = ini === N.segunda(h);
     const doDia = (d) => s.tarefas.filter((t) => t.data === d).sort((a, b) => !!a.feito - !!b.feito || (a.u || 0) - (b.u || 0));
-    const atras = s.tarefas.filter((t) => !t.feito && t.data && t.data < (atual ? h : ini) && !dias.includes(t.data)).sort((a, b) => a.data.localeCompare(b.data));
+    const atras = s.tarefas.filter((t) => !t.feito && t.data && t.data < (ini < h ? ini : h) && !dias.includes(t.data)).sort((a, b) => a.data.localeCompare(b.data));
     const sem = s.tarefas.filter((t) => !t.data), todas = s.tarefas.filter((t) => dias.includes(t.data)), feitas = todas.filter((t) => t.feito).length;
+    const confAtras = aConferir('', somarDias(ini < h ? ini : h, -1));
     return html`${titulo(atual ? 'O que fazer esta semana' : `Semana de ${fmtData(ini)}`, `${fmtData(ini)} a ${fmtData(fim)}${todas.length ? ` · ${feitas} de ${plural(todas.length, 'tarefa feita', 'tarefas feitas')}` : ''}`,
       html`${bt('sem-ant', '', { cls: 'so', ic: 'ant', rotulo: 'Semana anterior' })}${!atual && bt('sem-hoje', 'Hoje')}${bt('sem-prox', '', { cls: 'so', ic: 'prox', rotulo: 'Próxima semana' })}`)}
     <form class="rapida" data-f="tarefa"><label class="oculto" for="r-t">O que precisa ser feito?</label><input id="r-t" name="titulo" required placeholder="O que precisa ser feito?" autocomplete="off">
       <label class="oculto" for="r-k">Tipo</label><select id="r-k" name="tipo">${TIPOS.map((t) => html`<option ${t === v.tTipo && cru('selected')}>${t}</option>`)}</select>
       <label class="oculto" for="r-d">Dia</label><input id="r-d" name="data" type="date" value="${v.tDia || (atual ? h : ini)}"><button class="b p">${icone('mais')}Anotar</button></form>
-    <div class="duas larga"><div class="dias">${dias.map((d) => { const ts = doDia(d), gs = s.gastos.filter((g) => !g.pago && g.data === d); return html`<section class="dia ${d === h && 'hoje'}"><h2><b>${N.data(d).getDate()}</b><span>${d === h ? 'Hoje' : fmtData(d, { weekday: 'long' }).replace('-feira', '')}</span></h2><div>${ts.length + gs.length ? html`<ul class="lista">${ts.map((t) => tarefa(t))}${gs.map(pagamento)}</ul>` : html`<p class="suave">Livre</p>`}</div>${bt('tarefa-dia', '', { id: d, cls: 'so', ic: 'mais', rotulo: 'Nova tarefa em ' + fmtData(d) })}</section>`; })}</div>
-    <div>${atras.length > 0 && html`<section><h2>Ficou para trás</h2><ul class="lista">${atras.map((t) => tarefa(t, { dia: true }))}</ul></section>`}
+    <div class="duas larga"><div class="dias">${dias.map((d) => { const ts = doDia(d), gs = s.gastos.filter((g) => !g.pago && g.data === d), ms = marcos(d); return html`<section class="dia ${d === h && 'hoje'}"><h2><b>${N.data(d).getDate()}</b><span>${d === h ? 'Hoje' : fmtData(d, { weekday: 'long' }).replace('-feira', '')}</span></h2><div>${ts.length + gs.length + ms.length ? html`<ul class="lista">${ts.map((t) => tarefa(t))}${gs.map(pagamento)}${ms}</ul>` : html`<p class="suave">Livre</p>`}</div>${bt('tarefa-dia', '', { id: d, cls: 'so', ic: 'mais', rotulo: 'Nova tarefa em ' + fmtData(d) })}</section>`; })}</div>
+    <div>${atras.length + confAtras.length > 0 && html`<section><h2>Ficou para trás</h2><ul class="lista">${atras.map((t) => tarefa(t, { dia: true }))}${confAtras.map((g) => linhaConf(g, true))}</ul></section>`}
       <section><h2>Sem dia marcado</h2>${sem.length ? html`<ul class="lista">${sem.map((t) => tarefa(t))}</ul>` : html`<p class="suave">Tarefas sem data aparecem aqui.</p>`}</section></div></div>`;
   },
 
@@ -97,14 +119,15 @@ const telas = {
     const s = e(), h = hoje(), l = N.ordemEtapas(s.etapas), ds = l.flatMap((x) => [x.inicio, x.fim]).filter(Boolean).sort();
     const a = ds[0], b = ds.at(-1), tot = a && a < b ? N.entre(a, b) + 1 : 0, pos = (d) => N.entre(a, d) / tot * 100;
     const meses = []; if (tot) for (let m = a.slice(0, 8) + '01'; m <= b; m = N.somarMeses(m, 1)) if (m >= a) meses.push(m);
+    if (tot && a.slice(8) > '01' && (!meses[0] || pos(meses[0]) > 10)) meses.unshift(a); // primeiro mês, começado no meio
     const passo = Math.ceil(meses.length / 6);
     const ROT = { concluida: 'Concluída', atrasada: 'Atrasada', andamento: 'Em andamento', comecar: 'Era para ter começado', fazer: 'A fazer' };
     return html`${titulo('Andamento da obra', `${l.filter((x) => x.progresso >= 100).length} de ${plural(l.length, 'etapa concluída', 'etapas concluídas')}`, bt('etapa', 'Nova etapa', { cls: 'b p', ic: 'mais' }))}
     <section class="faixa-cor">${trena()}</section>
     <a class="geral" href="#etapas/geral"><span><b>Durante toda a obra</b><small>Regras e cuidados que valem em todas as etapas</small></span>${contagem('')}${icone('prox')}</a>
     ${l.length ? html`<div class="gantt">${tot > 0 && html`<div class="eixo" aria-hidden="true"><div>${meses.filter((_, i) => i % passo === 0).map((m) => html`<span style="left:${pos(m)}%">${fmtData(m, { month: 'short' })}</span>`)}</div></div>`}
-    ${l.map((x) => { const st = N.situacao(x), ok = !!(tot && x.inicio && x.fim); return html`<article class="etapa ${st}"><a class="corpo" href="#etapas/${x.id}"><span>${x.nome}</span><small>${ROT[st]}${x.inicio && ` · ${fmtData(x.inicio)}${x.fim ? ` a ${fmtData(x.fim)}` : ''}`}${nomeForn(x.fornecedorId) && ' · ' + nomeForn(x.fornecedorId)}</small>${contagem(x.id)}</a>
-      <div class="tempo">${ok ? html`<span class="bar" style="left:${pos(x.inicio)}%;width:${(N.entre(x.inicio, x.fim) + 1) / tot * 100}%"><i style="width:${x.progresso}%"></i></span>` : html`<small>Sem datas marcadas</small>`}${ok && h >= a && h <= b && html`<i class="agora" style="left:${pos(h)}%"></i>`}</div>
+    ${l.map((x) => { const st = N.situacao(x), ok = !!(tot && x.inicio && x.fim); return html`<article class="etapa ${st}"><a class="corpo" href="#etapas/${x.id}"><span>${x.nome}</span><small>${ROT[st]}${periodo(x) && ' · ' + periodo(x)}</small>${contagem(x.id)}</a>
+      <div class="tempo">${ok ? html`<span class="bar" style="left:${pos(x.inicio)}%;width:${(N.entre(x.inicio, x.fim) + 1) / tot * 100}%"><i style="width:${x.progresso}%"></i></span>` : html`<small>${periodo(x) ? '' : 'Sem datas marcadas'}</small>`}${ok && h >= a && h <= b && html`<i class="agora" style="left:${pos(h)}%"></i>`}</div>
       <span class="faixa"><input type="range" min="0" max="100" step="5" value="${x.progresso}" data-c="progresso" data-id="${x.id}" aria-label="Andamento de ${x.nome}"><output>${x.progresso}%</output></span></article>`; })}</div><p class="suave">O total é a média das etapas. A linha vertical marca hoje.</p>` : vazio('Nenhuma etapa', 'Divida a obra em partes, como demolição, elétrica e pintura.', bt('etapa', 'Nova etapa', { ic: 'mais' }))}`;
   },
 
@@ -162,13 +185,14 @@ function gastosFiltrados() {
   return e().gastos.filter((g) => (!v.gStatus || (v.gStatus === 'pago') === !!g.pago) && (!v.gCat || g.categoriaId === v.gCat) && contem(g.descricao + ' ' + nomeForn(g.fornecedorId), v.gBusca)).sort((a, b) => (b.data || '').localeCompare(a.data || '') || (b.u || 0) - (a.u || 0));
 }
 
+const periodo = (x) => x.inicio && x.fim ? `${fmtData(x.inicio)} a ${fmtData(x.fim)}` : x.inicio ? `começa ${fmtData(x.inicio)}` : x.fim ? `até ${fmtData(x.fim)}` : '';
 const verifs = (etapaId) => e().verificacoes.filter((x) => (x.etapaId || '') === etapaId).sort((a, b) => (a.ordem ?? 1e9) - (b.ordem ?? 1e9) || (a.id < b.id ? -1 : 1));
 const contagem = (etapaId) => { const l = verifs(etapaId), n = l.filter((x) => x.feito).length; return l.length > 0 && html`<small class="conta ${n === l.length && 'tudo'}">${n} de ${l.length} conferidos</small>`; };
 /* Página de uma etapa (ou das regras gerais, sem etapa) com o que conferir. */
 function conferencia(x) {
-  const eid = x?.id || '', l = verifs(eid), falta = l.filter((y) => !y.feito), ok = l.filter((y) => y.feito), tarefas = x ? e().tarefas.filter((t) => t.etapaId === eid && !t.feito) : [];
-  const item = (y) => html`<li class="tar ${y.feito && 'feito'}"><input type="checkbox" data-c="verificacao" data-id="${y.id}" ${y.feito && cru('checked')} aria-label="Conferido: ${y.texto}"><button type="button" class="corpo" data-a="verificacao" data-id="${y.id}"><span>${y.texto}</span>${y.obs && html`<small>${y.obs}</small>`}${y.feito && y.feitoEm && html`<small>Conferido em ${fmtData(y.feitoEm)}</small>`}</button>${!y.feito && bt('verif-tarefa', '', { id: y.id, cls: 'so', ic: 'semana', rotulo: 'Pôr na agenda da semana' })}</li>`;
-  return html`<a class="volta" href="#etapas">${icone('ant')}Etapas</a>${titulo(x ? x.nome : 'Durante toda a obra', x ? [x.inicio && fmtData(x.inicio) + (x.fim ? ` a ${fmtData(x.fim)}` : ''), nomeForn(x.fornecedorId)].filter(Boolean).join(' · ') : 'Regras e cuidados que valem em todas as etapas', x && bt('etapa', 'Editar etapa', { id: x.id, ic: 'editar' }))}
+  const eid = x?.id || '', dia = (y) => N.diaDeConferir(e(), y), l = verifs(eid).sort((a, b) => (dia(a) || '9999').localeCompare(dia(b) || '9999')), falta = l.filter((y) => !y.feito), ok = l.filter((y) => y.feito), tarefas = x ? e().tarefas.filter((t) => t.etapaId === eid && !t.feito) : [];
+  const item = (y) => html`<li class="tar ${y.feito && 'feito'}"><input type="checkbox" data-c="verificacao" data-id="${y.id}" ${y.feito && cru('checked')} aria-label="Conferido: ${y.texto}"><button type="button" class="corpo" data-a="verificacao" data-id="${y.id}"><span>${y.texto}</span>${!y.feito && dia(y) && html`<small class="${dia(y) < hoje() && 'tarde'}">${icone('semana')}${y.quando === 'inicio' ? 'Antes de começar: ' : 'Até '}${fmtData(dia(y), { weekday: 'short', day: 'numeric', month: 'short' })}</small>`}${y.obs && html`<small>${y.obs}</small>`}${y.feito && y.feitoEm && html`<small>Conferido em ${fmtData(y.feitoEm)}</small>`}</button>${!y.feito && bt('verif-tarefa', '', { id: y.id, cls: 'so', ic: 'semana', rotulo: 'Pôr na agenda da semana' })}</li>`;
+  return html`<a class="volta" href="#etapas">${icone('ant')}Etapas</a>${titulo(x ? x.nome : 'Durante toda a obra', x ? [periodo(x), nomeForn(x.fornecedorId)].filter(Boolean).join(' · ') : 'Regras e cuidados que valem em todas as etapas', x && bt('etapa', 'Editar etapa', { id: x.id, ic: 'editar' }))}
   ${x && html`<div class="anda"><b>Andamento</b><span class="faixa"><input type="range" min="0" max="100" step="5" value="${x.progresso || 0}" data-c="progresso" data-id="${x.id}" aria-label="Andamento de ${x.nome}"><output>${x.progresso || 0}%</output></span></div>`}${x?.obs && html`<p class="nota">${x.obs}</p>`}
   <section><h2>Conferir ${l.length > 0 && html`<small>${ok.length} de ${l.length}</small>`}</h2>
   <form class="rapida curta" data-f="verificar" data-id="${eid}"><label class="oculto" for="v-t">Novo item para conferir</label><input id="v-t" name="texto" required placeholder="Novo item para conferir" autocomplete="off"><button class="b p">${icone('mais')}Adicionar</button></form>
@@ -246,7 +270,7 @@ const abrir = {
   },
   verificacao(id) {
     const t = achar('verificacoes', id);
-    formulario({ titulo: 'Item para conferir', val: t, lista: [{ k: 'texto', l: 'O que conferir', t: 'texto', linhas: 3, obr: true }, { k: 'obs', l: 'Anotações', t: 'texto', dica: 'O que viram, o que falta corrigir, com quem falaram.' }, { k: 'etapaId', l: 'Etapa', t: 'escolha', op: op(N.ordemEtapas(e().etapas), 'Durante toda a obra') }], salvar: (x) => { S.guardar('verificacoes', { id, ...x }); }, apagar: apagarReg('verificacoes', id, t.texto) });
+    formulario({ titulo: 'Item para conferir', val: t, lista: [{ k: 'texto', l: 'O que conferir', t: 'texto', linhas: 3, obr: true }, { k: 'obs', l: 'Anotações', t: 'texto', dica: 'O que viram, o que falta corrigir, com quem falaram.' }, { k: 'etapaId', l: 'Etapa', t: 'escolha', op: op(N.ordemEtapas(e().etapas), 'Durante toda a obra') }, { k: 'quando', l: 'Quando conferir', t: 'escolha', op: [['', 'Sem data'], ['inicio', 'Antes de a etapa começar'], ['fim', 'Até o fim da etapa'], ['data', 'Num dia específico']], meio: true }, { k: 'data', l: 'Dia específico', t: 'data', meio: true }], salvar: (x) => { if (x.quando === 'data' && !x.data) throw new Error('Escolha o dia.'); if (x.data && x.data !== (t.data || '')) x.quando = 'data'; S.guardar('verificacoes', { id, ...x }); }, apagar: apagarReg('verificacoes', id, t.texto) });
   },
   categoria(id) {
     const t = achar('categorias', id);
@@ -363,7 +387,7 @@ async function verArquivo(a) {
 const acoes = {
   ...abrir,
   'tarefa-dia': (d) => abrir.tarefa('', { data: d }),
-  'verif-tarefa': (id) => { const y = achar('verificacoes', id); abrir.tarefa('', { titulo: y.texto, tipo: 'Vistoriar', etapaId: y.etapaId || '' }); },
+  'verif-tarefa': (id) => { const y = achar('verificacoes', id); abrir.tarefa('', { titulo: y.texto, tipo: 'Vistoriar', etapaId: y.etapaId || '', data: [N.diaDeConferir(e(), y), hoje()].sort().at(-1) }); },
   'tarefa-hoje': (id) => S.guardar('tarefas', { id, data: hoje() }),
   'sem-ant': () => { v.semana = somarDias(v.semana, -7); v.tDia = ''; desenhar(); }, 'sem-prox': () => { v.semana = somarDias(v.semana, 7); v.tDia = ''; desenhar(); }, 'sem-hoje': () => { v.semana = N.segunda(hoje()); v.tDia = ''; desenhar(); },
   ver: (x) => { v.cVer = x; desenhar(); }, 'tipo-arq': (x) => { v.aTipo = x; desenhar(); },
@@ -389,8 +413,8 @@ document.addEventListener('change', async (ev) => {
   if (c === 'restaurar' && t.files[0]) {
     try {
       const d = JSON.parse(await t.files[0].text());
-      if (!d?.config || !Array.isArray(d.gastos)) throw 0;
-      if (await confirmar('Restaurar esta cópia?', 'Ela é somada ao que já existe. Em cada item, vale a edição mais recente.', 'Restaurar')) { await S.importar(d); aviso('Cópia restaurada'); }
+      if (!d?.remendos && (!d?.config || !Array.isArray(d.gastos))) throw 0;
+      if (await confirmar(d.resumo ? 'Atualizar a obra?' : 'Restaurar esta cópia?', d.resumo || 'Ela é somada ao que já existe. Em cada item, vale a edição mais recente.', d.resumo ? 'Atualizar' : 'Restaurar')) { await S.importar(d); aviso(d.resumo ? 'Obra atualizada' : 'Cópia restaurada'); }
     } catch { aviso('Esse arquivo não é uma cópia da obra.', true); }
     t.value = '';
   }
@@ -410,7 +434,7 @@ document.addEventListener('submit', async (ev) => {
   }
   if (k === 'verificar') {
     const { texto } = lerCampos(f, [{ k: 'texto' }]);
-    if (texto) S.guardar('verificacoes', { texto, etapaId: f.dataset.id, feito: false, ordem: Date.now() });
+    if (texto) S.guardar('verificacoes', { texto, etapaId: f.dataset.id, feito: false, quando: 'fim', ordem: Date.now() });
   }
   if (k === 'comecar') {
     try {

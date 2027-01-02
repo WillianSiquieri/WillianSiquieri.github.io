@@ -35,3 +35,17 @@ test('orçamento e destaques', () => {
   assert.equal(N.porCategoria(s).find((c) => c.nome === 'Sem categoria').aPagar, 80.2);
   assert.deepEqual(N.destaques([{ valor: 5, nota: 3 }, { valor: 9, nota: 3 }, {}]), { valor: 5, prazo: null, nota: null });
 });
+test('dia de conferir acompanha a etapa', () => {
+  const s = N.normalizar({ config: { inicio: '2027-01-04', fim: '2027-05-04' }, etapas: [{ id: 'a', inicio: '2027-01-08', fim: '2027-01-30' }] });
+  assert.equal(N.diaDeConferir(s, { etapaId: 'a', quando: 'inicio' }), '2027-01-08');
+  assert.equal(N.diaDeConferir(s, { etapaId: 'a', quando: 'fim' }), '2027-01-30');
+  assert.equal(N.diaDeConferir(s, { etapaId: '', quando: 'fim' }), '2027-05-04');
+  assert.equal(N.diaDeConferir(s, { etapaId: 'x', quando: 'data', data: '2027-02-02' }), '2027-02-02');
+  assert.equal(N.diaDeConferir(s, { etapaId: 'sumiu', quando: 'fim' }), '');
+});
+test('remendo preserva marcações e não ressuscita apagados', () => {
+  const s = N.normalizar({ config: { nome: 'x', u: 5 }, verificacoes: [{ id: '1', u: 9, feito: true, obs: 'oi', etapaId: 'sumiu' }] });
+  N.remendar(s, { config: { fim: '2027-05-04' }, verificacoes: [{ id: '1', quando: 'fim' }, { id: '2', quando: 'fim' }] }, (u) => u + 1);
+  assert.deepEqual(s.verificacoes, [{ id: '1', u: 10, feito: true, obs: 'oi', etapaId: '', quando: 'fim' }]);
+  assert.deepEqual(s.config, { nome: 'x', u: 6, fim: '2027-05-04' });
+});

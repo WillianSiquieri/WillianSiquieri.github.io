@@ -1,5 +1,5 @@
 /* Guarda tudo no aparelho e, quando conectado, num repositório PRIVADO do GitHub. */
-import { normalizar, mesclar, canon } from './nucleo.js';
+import { normalizar, mesclar, canon, remendar } from './nucleo.js';
 
 const K = { dados: 'obra_dados', conn: 'obra_conn', lixo: 'obra_lixo' };
 const ARQ = 'dados.json';
@@ -59,7 +59,7 @@ export async function importar(d) {
     const blob = new Blob([Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))]);
     if (demo) memoria.set(id, blob); else await bdFazer('readwrite', (st) => st.put(blob, id));
   }
-  estado = mesclar(estado, d); mudou();
+  estado = remendar(mesclar(estado, d), d.remendos, agora); mudou();
 }
 export function trocarEstado(d) { estado = normalizar(d); mudou(); }
 
