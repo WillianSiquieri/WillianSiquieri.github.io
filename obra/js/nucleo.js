@@ -1,6 +1,6 @@
 /* Regras puras (sem tela e sem rede): datas, dinheiro, mesclagem e contas. */
 
-export const COLECOES = ['etapas', 'tarefas', 'categorias', 'gastos', 'cotacoes', 'propostas', 'fornecedores', 'arquivos'];
+export const COLECOES = ['etapas', 'tarefas', 'categorias', 'gastos', 'cotacoes', 'propostas', 'fornecedores', 'arquivos', 'verificacoes'];
 
 /* ---------- estado ---------- */
 export function normalizar(d) {
