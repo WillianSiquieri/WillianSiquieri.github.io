@@ -1,90 +1,47 @@
 {
-  "geradoEm": "2027-01-02T04:44:54.095Z",
-  "amostra": 147,
+  "geradoEm": "2027-01-02T12:58:13.093Z",
+  "amostra": 151,
   "achados": [
-    {
-      "variavel": "numeros",
-      "rotulo": "números destacados na tela",
-      "contexto": "31-40s",
-      "melhor": {
-        "braco": "1 na tela",
-        "n": 8,
-        "views": 28,
-        "retencao": 57.55,
-        "idade": 17.451175121527776
-      },
-      "pior": {
-        "braco": "3 na tela",
-        "n": 10,
-        "views": 9,
-        "retencao": 56.25,
-        "idade": 13.895644774305556
-      },
-      "razao": 3.111111111111111,
-      "linhas": [
-        {
-          "braco": "1 na tela",
-          "n": 8,
-          "views": 28,
-          "retencao": 57.55,
-          "idade": 17.451175121527776
-        },
-        {
-          "braco": "2 na tela",
-          "n": 17,
-          "views": 15,
-          "retencao": 60,
-          "idade": 10.912365810185186
-        },
-        {
-          "braco": "3 na tela",
-          "n": 10,
-          "views": 9,
-          "retencao": 56.25,
-          "idade": 13.895644774305556
-        }
-      ]
-    },
     {
       "variavel": "duracao",
       "rotulo": "duração do short",
       "contexto": null,
       "melhor": {
         "braco": "até 30s",
-        "n": 31,
-        "views": 24,
-        "retencao": 59.3,
-        "idade": 15.839256747685186
+        "n": 32,
+        "views": 24.5,
+        "retencao": 59.9,
+        "idade": 15.684522453703703
       },
       "pior": {
         "braco": "41s+",
-        "n": 43,
+        "n": 45,
         "views": 8,
-        "retencao": 54.650000000000006,
-        "idade": 26.37478326388889
+        "retencao": 54.6,
+        "idade": 25.496060381944446
       },
-      "razao": 3,
+      "razao": 3.0625,
       "linhas": [
         {
           "braco": "até 30s",
-          "n": 31,
-          "views": 24,
-          "retencao": 59.3,
-          "idade": 15.839256747685186
+          "n": 32,
+          "views": 24.5,
+          "retencao": 59.9,
+          "idade": 15.684522453703703
         },
         {
           "braco": "31-40s",
-          "n": 73,
+          "n": 74,
           "views": 15,
-          "retencao": 57.6,
-          "idade": 24.242726724537036
+          "retencao": 57.7,
+          "idade": 23.57404821759259
         },
         {
           "braco": "41s+",
-          "n": 43,
+          "n": 45,
           "views": 8,
-          "retencao": 54.650000000000006,
-          "idade": 26.37478326388889
+          "retencao": 54.6,
+          "idade": 25.496060381944446
         }
       ]
     },
@@ -94,40 +51,76 @@
       "contexto": "41s+",
       "melhor": {
         "braco": "pt-BR-AntonioNeural",
-        "n": 18,
+        "n": 20,
         "views": 16.5,
-        "retencao": 50.75,
-        "idade": 23.686843564814815
+        "retencao": 48.7,
+        "idade": 21.972320329861112
       },
       "pior": {
         "braco": "pt-BR-ThalitaNeural",
         "n": 8,
         "views": 5.5,
         "retencao": 77.8,
-        "idade": 22.640998836805558
+        "idade": 22.98357984375
       },
       "razao": 3,
       "linhas": [
         {
           "braco": "pt-BR-AntonioNeural",
-          "n": 18,
+          "n": 20,
           "views": 16.5,
-          "retencao": 50.75,
-          "idade": 23.686843564814815
+          "retencao": 48.7,
+          "idade": 21.972320329861112
         },
         {
           "braco": "pt-BR-FranciscaNeural",
           "n": 11,
           "views": 8,
           "retencao": 42,
-          "idade": 27.374640590277778
+          "idade": 27.71722159722222
         },
         {
           "braco": "pt-BR-ThalitaNeural",
           "n": 8,
           "views": 5.5,
           "retencao": 77.8,
-          "idade": 22.640998836805558
+          "idade": 22.98357984375
+        }
+      ]
+    },
+    {
+      "variavel": "numeros",
+      "rotulo": "números destacados na tela",
+      "contexto": "até 30s",
+      "melhor": {
+        "braco": "1 na tela",
+        "n": 9,
+        "views": 37,
+        "retencao": 57,
+        "idade": 14.203108981481481
+      },
+      "pior": {
+        "braco": "2 na tela",
+        "n": 8,
+        "views": 16.5,
+        "retencao": 63.1,
+        "idade": 13.248861377314814
+      },
+      "razao": 2.242424242424242,
+      "linhas": [
+        {
+          "braco": "1 na tela",
+          "n": 9,
+          "views": 37,
+          "retencao": 57,
+          "idade": 14.203108981481481
+        },
+        {
+          "braco": "2 na tela",
+          "n": 8,
+          "views": 16.5,
+          "retencao": 63.1,
+          "idade": 13.248861377314814
         }
       ]
     },
@@ -140,14 +133,14 @@
         "n": 27,
         "views": 16,
         "retencao": 57.4,
-        "idade": 12.977595046296296
+        "idade": 13.320176053240742
       },
       "pior": {
         "braco": "educativo",
-        "n": 9,
+        "n": 10,
         "views": 8,
-        "retencao": 83.7,
-        "idade": 12.977595046296296
+        "retencao": 75.9,
+        "idade": 12.807394913194445
       },
       "razao": 2,
       "linhas": [
@@ -156,14 +149,14 @@
           "n": 27,
           "views": 16,
           "retencao": 57.4,
-          "idade": 12.977595046296296
+          "idade": 13.320176053240742
         },
         {
           "braco": "educativo",
-          "n": 9,
+          "n": 10,
           "views": 8,
-          "retencao": 83.7,
-          "idade": 12.977595046296296
+          "retencao": 75.9,
+          "idade": 12.807394913194445
         }
       ]
     }
@@ -171,8 +164,9 @@
   "descartados": [
     "formato: ainda não há 8 shorts em dois braços para comparar",
     "cta (41s+): efeito fraco (1.19x)",
-    "cta (31-40s): efeito fraco (1.23x)",
-    "voz (até 30s): efeito fraco (1.32x)",
-    "numeros: vencedor é 1.3x mais velho — pode ser só tempo de exibição"
+    "cta (31-40s): efeito fraco (1.28x)",
+    "voz (31-40s): efeito fraco (1.07x)",
+    "numeros: vencedor é 1.4x mais velho — pode ser só tempo de exibição",
+    "numeros (31-40s): vencedor é 1.4x mais velho — pode ser só tempo de exibição"
   ]
 }
