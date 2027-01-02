@@ -52,7 +52,15 @@ export function apagar(col, id) {
   }
   mudou();
 }
-export function importar(d) { estado = mesclar(estado, d); mudou(); }
+/* Uma cópia pode trazer arquivos embutidos em `anexos` ({ id: base64 }). */
+export async function importar(d) {
+  for (const [id, b64] of Object.entries(d.anexos || {})) {
+    if (estado.apagados[id] || estado.arquivos.find((a) => a.id === id)?.sha) continue; // já enviado ou apagado
+    const blob = new Blob([Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))]);
+    if (demo) memoria.set(id, blob); else await bdFazer('readwrite', (st) => st.put(blob, id));
+  }
+  estado = mesclar(estado, d); mudou();
+}
 export function trocarEstado(d) { estado = normalizar(d); mudou(); }
 
 /* ---------- arquivos ainda não enviados (IndexedDB) ---------- */

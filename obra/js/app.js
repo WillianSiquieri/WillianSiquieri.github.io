@@ -366,14 +366,14 @@ document.addEventListener('change', async (ev) => {
     try {
       const d = JSON.parse(await t.files[0].text());
       if (!d?.config || !Array.isArray(d.gastos)) throw 0;
-      if (await confirmar('Restaurar esta cópia?', 'Ela é somada ao que já existe. Em cada item, vale a edição mais recente.', 'Restaurar')) { S.importar(d); aviso('Cópia restaurada'); }
+      if (await confirmar('Restaurar esta cópia?', 'Ela é somada ao que já existe. Em cada item, vale a edição mais recente.', 'Restaurar')) { await S.importar(d); aviso('Cópia restaurada'); }
     } catch { aviso('Esse arquivo não é uma cópia da obra.', true); }
     t.value = '';
   }
   if (t.dataset.v && t.tagName === 'SELECT') { v[t.dataset.v] = t.value; desenhar(); }
 });
 document.addEventListener('input', (ev) => { const k = ev.target.dataset?.v; if (k && ev.target.type === 'search') { v[k] = ev.target.value; desenhar(); } });
-document.addEventListener('submit', (ev) => {
+document.addEventListener('submit', async (ev) => {
   const f = ev.target, k = f.dataset.f;
   if (!k) return;
   ev.preventDefault();
@@ -388,7 +388,7 @@ document.addEventListener('submit', (ev) => {
     try {
       const { sug, ...x } = lerCampos(f, [...CAMPOS_OBRA, { k: 'sug', t: 'sim' }]);
       conferirObra(x);
-      if (sug) S.importar(N.sugestoes());
+      if (sug) await S.importar(N.sugestoes());
       S.guardarConfig(x);
       scrollTo(0, 0);
     } catch (er) { f.querySelector('.msg').textContent = er.message; }
