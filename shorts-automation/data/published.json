@@ -9557,5 +9557,300 @@
     "avgViewPct": null,
     "avgViewSec": null,
     "analyticsUpdatedAt": "2027-01-02T04:44:54.060Z"
+  },
+  {
+    "id": "sh_mye24lmz4zn8",
+    "status": "published",
+    "createdAt": "2027-01-02T06:45:09.899Z",
+    "theme": "educativo",
+    "title": "Por que o dólar sobe e desce todo dia? Veja o exemplo de R$ 5 e R$ 6",
+    "hook": "Já se perguntou por que o dólar varia a cada dia?",
+    "script": "O dólar muda porque o mercado compra e vende a moeda. Se o Banco Central compra dólares, a oferta cai e o preço sobe. Imagine que R$ 5,00 compra US$ 1,00 hoje. Amanhã, com mais demanda, o mesmo US$ 1,00 passa a custar R$ 6,00. Seu poder de compra cai.",
+    "cta": "Quer entender como o câmbio afeta seu bolso? Inscreva‑se e receba explicações simples todos os dias.",
+    "destaques": [
+      {
+        "quando": "R$ 5,00 compra US$ 1,00 hoje",
+        "mostrar": "R$ 5"
+      },
+      {
+        "quando": "passa a custar R$ 6,00",
+        "mostrar": "R$ 6"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": {
+      "titulo": "Custo de US$ 1,00 em reais",
+      "quando": "Imagine que R$ 5,00 compra US$ 1,00 hoje. Amanhã, com mais demanda, o mesmo US$ 1,00 passa a custar R$ 6,00.",
+      "itens": [
+        {
+          "rotulo": "Hoje",
+          "valor": 5,
+          "nota": "R$ 5"
+        },
+        {
+          "rotulo": "Amanhã",
+          "valor": 6,
+          "nota": "R$ 6"
+        }
+      ]
+    },
+    "educativo": true,
+    "visual": [
+      "currency exchange office",
+      "traveler airport counter",
+      "cargo port container",
+      "hands counting cash"
+    ],
+    "tags": [
+      "cambio",
+      "dolar",
+      "financas",
+      "economia",
+      "brasil"
+    ],
+    "captionKeywords": [
+      "câmbio",
+      "dólar",
+      "como funciona",
+      "preço do dólar"
+    ],
+    "sourceLink": "edu:cambio",
+    "rationale": "Explicação clara do mecanismo de variação cambial usando exemplo numérico, conecta ao bolso do espectador e cumpre formato educativo solicitado.",
+    "aiProvider": "groq",
+    "formato": "educativo",
+    "duracaoPedida": null,
+    "video": {
+      "rendered": true,
+      "durationSec": 22,
+      "previewFile": "data/previews/sh_mye24lmz4zn8.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "5C63TCpkQ1w",
+    "previewUrl": "https://youtube.com/shorts/5C63TCpkQ1w",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-02T06:45:09.899Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mye254abjcpc",
+    "status": "published",
+    "createdAt": "2027-01-02T06:45:09.899Z",
+    "theme": "política e economia",
+    "title": "Abono salarial de 2027: R$ 1.200 chegam ao bolso de milhões",
+    "hook": "Um milhão de brasileiros vão receber R$ 1.200 cada neste janeiro",
+    "script": "O Governo liberou o abono de R$ 1.200 por pessoa. São mais de 30 milhões de beneficiários, totalizando cerca de R$ 36 bilhões. Esse dinheiro entra direto na conta, aumentando o consumo imediato e impulsionando a economia local.",
+    "cta": "Quer saber como esses pagamentos mexem no seu orçamento? Inscreva‑se e acompanhe as novidades econômicas do Brasil.",
+    "destaques": [
+      {
+        "quando": "R$ 1.200 por pessoa",
+        "mostrar": "R$ 1.200"
+      },
+      {
+        "quando": "cerca de R$ 36 bilhões",
+        "mostrar": "R$ 36 bi"
+      }
+    ],
+    "visualNoticia": [
+      "Banco Central do Brasil"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "people receiving money at bank",
+      "close up of government document",
+      "city street shopping",
+      "cash register receipt"
+    ],
+    "tags": [
+      "abono",
+      "pispasep",
+      "economia",
+      "brasil",
+      "financas"
+    ],
+    "captionKeywords": [
+      "abono salarial",
+      "pispasep",
+      "2027",
+      "impacto econômico"
+    ],
+    "sourceLink": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+    "rationale": "Número impactante apresentado primeiro, segue formato 'número que choca' e destaca efeito direto no bolso, tema de política/economia com alta visualização.",
+    "aiProvider": "groq",
+    "formato": "número que choca",
+    "duracaoPedida": "22–32s",
+    "video": {
+      "rendered": true,
+      "durationSec": 22,
+      "previewFile": "data/previews/sh_mye254abjcpc.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-ThalitaNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [
+        {
+          "titulo": "Edifício sede do Banco Central do Brasil (16011635094).jpg",
+          "autor": "Senado Federal",
+          "licenca": "CC BY 2.0",
+          "pagina": "https://commons.wikimedia.org/?curid=40450474"
+        }
+      ],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "nNzppGGkhKM",
+    "previewUrl": "https://youtube.com/shorts/nNzppGGkhKM",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-02T06:45:09.899Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mye25oro32cn",
+    "status": "published",
+    "createdAt": "2027-01-02T06:45:09.899Z",
+    "theme": "preços de energia",
+    "title": "Petrobras corta 20,9% no preço do querosene de aviação: quanto isso salva?",
+    "hook": "Por que a redução no preço do querosene afeta seu bolso?",
+    "script": "A Petrobras anunciou queda de 20,9% no preço do QAV. Antes, o litro custava R$ 6,00; agora paga‑se R$ 4,75. As companhias aéreas repassam parte da economia nas tarifas, reduzindo o custo das passagens.",
+    "cta": "Quer entender como mudanças nos combustíveis impactam suas viagens? Inscreva‑se para receber análises rápidas.",
+    "destaques": [
+      {
+        "quando": "corte de 20,9%",
+        "mostrar": "▼ 20,9%"
+      },
+      {
+        "quando": "R$ 6,00",
+        "mostrar": "R$ 6"
+      },
+      {
+        "quando": "R$ 4,75",
+        "mostrar": "R$ 4,75"
+      }
+    ],
+    "visualNoticia": [
+      "Petrobras"
+    ],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "airplane refueling at airport",
+      "fuel pump nozzle close up",
+      "airline ticket price screen",
+      "pilot checking fuel gauge"
+    ],
+    "tags": [
+      "petrobras",
+      "combustivel",
+      "aviacao",
+      "economia",
+      "brasil"
+    ],
+    "captionKeywords": [
+      "querosene de aviação",
+      "preço combustível",
+      "Petrobras",
+      "tarifa aérea"
+    ],
+    "sourceLink": "https://www.seudinheiro.com/2027/economia/petrobras-anuncia-reducao-de-209-no-preco-do-qav-para-distribuidoras-davs/",
+    "rationale": "Formato 'pergunta e resposta direta' com dados claros, conecta preço de combustível ao custo das passagens, tema de economia com alta engajamento.",
+    "aiProvider": "groq",
+    "formato": "pergunta e resposta direta",
+    "duracaoPedida": "20–28s",
+    "video": {
+      "rendered": true,
+      "durationSec": 19,
+      "previewFile": "data/previews/sh_mye25oro32cn.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-FranciscaNeural",
+      "ttsRate": "+12%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 4,
+      "cortes": 4
+    },
+    "youtubeId": "fDg_Yg7GZig",
+    "previewUrl": "https://youtube.com/shorts/fDg_Yg7GZig",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-02T06:45:09.899Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
+  },
+  {
+    "id": "sh_mye2657vl54e",
+    "status": "published",
+    "createdAt": "2027-01-02T06:45:09.899Z",
+    "theme": "cripto e geopolítica",
+    "title": "O Estado retém parte",
+    "hook": "Todo mundo acha que todo Bitcoin que nasce fica livre para vender",
+    "script": "O governo do Cazaquistão lançou um programa que prende 30% do Bitcoin extraído no país para reservas estaduais. A medida visa controlar a oferta e ganhar dólares. A confusão vem porque a mineração ainda ocorre, mas parte da produção não circula no mercado.",
+    "cta": "Quer saber como decisões governamentais afetam seus cripto investimentos? Inscreva‑se e fique por dentro.",
+    "destaques": [
+      {
+        "quando": "30% do Bitcoin",
+        "mostrar": "30 %"
+      }
+    ],
+    "visualNoticia": [],
+    "grafico": null,
+    "educativo": false,
+    "visual": [
+      "bitcoin mining rigs close up",
+      "kazakhstan map outline",
+      "government building interior",
+      "digital wallet screen"
+    ],
+    "tags": [
+      "bitcoin",
+      "criptomoedas",
+      "cazaquistao",
+      "economia",
+      "financas"
+    ],
+    "captionKeywords": [
+      "bitcoin",
+      "cazaquistão",
+      "mineração estatal",
+      "cripto",
+      "geopolítica"
+    ],
+    "sourceLink": "https://portaldobitcoin.uol.com.br/cazaquistao-passa-a-reter-parte-do-bitcoin-minerado-no-pais-para-reserva-estatal/",
+    "rationale": "Formato 'mito contra realidade' desfaz ideia comum, usa dado concreto (30%) e tem relevância política/econômica, atendendo preferência por temas de finanças.",
+    "aiProvider": "groq",
+    "formato": "mito contra realidade",
+    "duracaoPedida": "25–33s",
+    "video": {
+      "rendered": true,
+      "durationSec": 23,
+      "previewFile": "data/previews/sh_mye2657vl54e.mp4",
+      "ttsProvider": "edge",
+      "ttsVoice": "pt-BR-AntonioNeural",
+      "ttsRate": "-4%",
+      "comCta": false,
+      "creditos": [],
+      "brollClips": 5,
+      "cortes": 5
+    },
+    "youtubeId": "vOxfYZnAN24",
+    "previewUrl": "https://youtube.com/shorts/vOxfYZnAN24",
+    "privacyStatus": "public",
+    "publishedAt": "2027-01-02T06:45:09.899Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "score": 0
   }
 ]
